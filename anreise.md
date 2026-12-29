@@ -87,9 +87,7 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
   <figcaption><strong>Parkplatz 2 «bei der Linde»:</strong> Der zweite Parkplatz liegt an der Strasse, direkt vor dem Haus bei der Linde. Bitte parkiert so, dass die Strasse und die Zufahrt zum Haus frei bleiben.</figcaption>
 </figure>
 
-**Weitere Parkplätze nur nach Absprache:** Braucht ihr mehr als zwei Plätze, [meldet euch bitte vorab bei uns]({{ site.baseurl }}/kontakt/). Ohne Absprache bitte nirgends sonst parkieren.
-
-Nur nach unserer Zusage: Zusätzliche Parkplätze befinden sich beim Nachbarhaus «Zaun» auf der rechten Seite, wenn ihr die Strasse weiterfahrt. Es gibt dort keine Beschriftung. Bitte parkiert die Fahrzeuge von links nach rechts, sodass die Stellplätze neben dem Haus frei für die Anwohner:innen bleiben.
+**Zusätzliche Option:** Braucht ihr mehr Plätze, könnt ihr auch beim Nachbarhaus «Zaun» parkieren. Fahrt die Strasse weiter, die Plätze liegen auf der rechten Seite und sind nicht beschriftet. Bitte parkiert die Fahrzeuge von links nach rechts, sodass die Stellplätze neben dem Haus frei für die Anwohner:innen bleiben.
 
 <figure class="bild">
   <img src="{{ site.baseurl }}/assets/images/parkplatz-nachbar-nicht-erlaubt.jpg" alt="Parkplätze am Weg – diese gehören zum Nachbarsferienhaus und dürfen nicht genutzt werden" loading="lazy">
