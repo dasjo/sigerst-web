@@ -8,24 +8,30 @@ description: Check-out, Checkliste und Abfallentsorgung – Ferienhaus Sigerst, 
 
 Wir hoffen, ihr hattet eine schöne Zeit im Sigerst! Damit die Abreise reibungslos klappt, geht bitte diese Checkliste durch:
 
-### Heizung, Boiler & Strom
+### Store / Werkstatt
 
-- **Heizung 2. Stock** (Zimmer links): ausschalten und Thermostat auf **Stufe 4** drehen
-- **Elektroöfen:** alle ausschalten und ausstecken
 - **Boiler:** unteren Heizstab ausschalten (auf Strich stellen)
-- **Stromkasten:** Heizungsschalter (Drehschalter) auf **Null**, Hauptschalter Heizung **aus**
-- **Kontrolle:** Der Stromzähler zeigt danach **unter 1 kW** an
-- **Holzkorb** füllen und kleines Holz zum Anfeuern bereitlegen
+- Im **Store** nur **Konserven und Glas** lassen, keine Tetrapaks oder offenen Lebensmittel
 
-### Küche & Store
+### 2. Stock
+
+- **Heizung im oberen Zimmer links:** ausschalten und Thermostat auf **Stufe 4** drehen
+- **Elektroöfen:** alle ausschalten und ausstecken (auch den im Bad)
+
+### Küche
 
 - Küche sauber hinterlassen, Geschirr und Besteck ordentlich verstauen
 - Geschirrspüler ausräumen
 - Kühlschrank und Gefrierfach vollständig leeren – der Kühlschrank bleibt eingeschaltet
 - Wassertank und Kaffeekapselbehälter der Kaffeemaschine leeren
-- Im **Store** nur **Konserven und Glas** lassen, keine Tetrapaks oder offenen Lebensmittel
 - Offene Lebensmittel, die bleiben dürfen, in Kisten oder im Backofen verstauen, andere in den Schubladen
 - Abfall gemäss Abfallplan entsorgen (siehe unten), auch die Mülleimer in den Bädern leeren
+
+### 1. Stock: Stromkasten (im Flur)
+
+- **Heizungsschalter** (Drehschalter) auf **Null**
+- **Hauptschalter Heizung** **aus**
+- **Kontrolle:** Der Stromzähler zeigt danach **unter 1 kW** an
 
 ### Zimmer
 
@@ -37,6 +43,7 @@ Wir hoffen, ihr hattet eine schöne Zeit im Sigerst! Damit die Abreise reibungsl
 - Fenster schliessen und Lichter ausschalten, Vorhänge offen lassen
 - Alle Türen schliessen, die **Türen zur Werkstatt** (von draussen und von der Küche) abschliessen
 - Schlitten, Liegestühle usw. wieder versorgen
+- **Holzkorb** füllen und kleines Holz zum Anfeuern bereitlegen
 
 ---
 

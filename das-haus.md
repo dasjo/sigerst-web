@@ -58,6 +58,8 @@ Das **Ferienhaus Sigerst** ist ein traditionelles, liebevoll saniertes Toggenbur
 ## Heizung & Nachhaltigkeit
 
 - Holz- und Solarenergie
+- Die Solaranlage heizt das Wasser, den Küchenboden sowie den Boden im Eingangsbereich und im Bad
+- Im Bad gibt es zusätzlich einen Elektroofen
 - Sanierung mit Rücksicht auf den historischen Charakter des Hauses
 
 ## Zugang (wichtig)
