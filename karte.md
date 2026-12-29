@@ -273,6 +273,18 @@ body_class: karte-fullscreen
     function trackStyleAn(eintrag, outlineListe) {
       eintrag.linien.forEach(function (linie, i) {
         var istAccess = eintrag.istAccessArr[i];
+        var stil = eintrag.stilArr[i];
+        // Pisten und Lifte (Skigebiete): viele Linien auf engem Raum. Darum ohne weisse
+        // Aussenlinie, Pisten bleiben ruhig, nur die Lifte laufen (bergwärts).
+        if (stil) {
+          linie.setStyle({ weight: stil.weight + 1, opacity: 1 });
+          linie.bringToFront();
+          if (stil.lift) {
+            var liftEl = pfadElement(linie);
+            if (liftEl) liftEl.classList.add("track-aktiv");
+          }
+          return;
+        }
         var outline = L.polyline(eintrag.trkSegments[i], {
           color: "#fff",
           weight: istAccess ? 6 : 10,
@@ -291,7 +303,9 @@ body_class: karte-fullscreen
     function trackStyleAus(eintrag, outlineListe) {
       eintrag.linien.forEach(function (linie, i) {
         var istAccess = eintrag.istAccessArr[i];
-        linie.setStyle({ weight: istAccess ? 2 : 4, opacity: istAccess ? 0.5 : 0.75 });
+        var stil = eintrag.stilArr[i];
+        if (stil) linie.setStyle({ weight: stil.weight, opacity: 0.9 });
+        else linie.setStyle({ weight: istAccess ? 2 : 4, opacity: istAccess ? 0.5 : 0.75 });
         var el = pfadElement(linie);
         if (el) el.classList.remove("track-aktiv");
       });
@@ -446,6 +460,7 @@ body_class: karte-fullscreen
         li: null,
         linien: [],
         istAccessArr: [],
+        stilArr: [],
         trkSegments: [],
         trkpts: []
       };
@@ -521,6 +536,7 @@ body_class: karte-fullscreen
             layerGroup.addLayer(hitLinie);
             eintrag.linien.push(linie);
             eintrag.istAccessArr.push(istAccess);
+            eintrag.stilArr.push(stil);
             eintrag.trkSegments.push(seg.pts);
             allePts = allePts.concat(seg.pts);
           });
