@@ -55,6 +55,12 @@ layout: default
       {% if page.gpx_quelle %}<br><span class="quelle">{{ page.gpx_quelle }}</span>{% endif %}
     </dd>
     {% endif %}
+    {% if page.links and page.links.size > 0 %}
+    <dt>Weitere Infos</dt>
+    <dd>
+      {% for l in page.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.titel }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}
+    </dd>
+    {% endif %}
   </dl>
 
   {% if page.gpx and page.start.koordinaten %}
@@ -129,14 +135,6 @@ layout: default
   </script>
   {% endif %}
 
-  {% if page.links %}
-  <h2>Weitere Infos</h2>
-  <ul class="aktivitaet-links">
-    {% for l in page.links %}
-    <li><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.titel }}</a></li>
-    {% endfor %}
-  </ul>
-  {% endif %}
 
   {% if page.bild_quelle %}<p class="bild-quelle">Bild: {{ page.bild_quelle }}</p>{% endif %}
 
