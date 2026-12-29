@@ -107,7 +107,7 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200954, 9.371110]  # aus dem Luftbild geschätzt: neben der Linde
-    text: "Rechts vom Haus, neben der Linde."
+    text: "Rechts vom Haus, neben der Linde. Die Utensilien für den Pizzaofen findet ihr auf der Südseite des Schuppens."
   - id: schuppen-klein
     name: "Kleiner Schuppen (Motorkarette)"
     thema: haus
@@ -140,12 +140,14 @@ orte:
     text: "Kleiner Streichelzoo beim Brüggli."
   # Essen & Einkaufen: Koordinaten aus OpenStreetMap, swisstopo-Adresssuche und Google Maps (29.12.2026)
   - id: alpenrose
+    website: "https://www.stumps-alpenrose.ch/"  # aus OpenStreetMap
     name: "Stump's Alpenrose Wildhaus"
     thema: essen
     typ: essen
     koordinaten: [47.19007, 9.32832]
     web: "https://www.google.com/maps/search/?api=1&query=Stump%27s+Alpenrose+Wildhaus"
   - id: hirschen
+    website: "https://www.hirschen-wildhaus.ch/"  # aus OpenStreetMap
     name: "Hirschen Stube Gourmet & Beiz Wildhaus"
     thema: essen
     typ: essen
@@ -174,20 +176,23 @@ orte:
     thema: essen
     typ: essen
     koordinaten: [47.20536, 9.37941]
-    web: "https://www.google.com/maps/place/Br%C3%BCggli+372,+9658+Wildhaus/data=!4m2!3m1!1s0x479b2f491d6aee2b:0xb1d32152a0fb3a25"
+    text: "Besenbeiz, geführt von Lisa und Köbi Hofstetter. Öffnungszeiten: im Sommer zumeist am Wochenende."
   - id: saentis-lodge
+    website: "https://www.bergundbett.ch"  # aus OpenStreetMap
     name: "Restaurant Säntis Lodge Unterwasser"
     thema: essen
     typ: essen
     koordinaten: [47.19633, 9.31332]
     web: "https://www.google.com/maps/search/?api=1&query=Restaurant+S%C3%A4ntis+Lodge+Unterwasser"
   - id: sternen
+    website: "http://www.sternen.biz"  # aus OpenStreetMap
     name: "Hotel Restaurant Sternen Unterwasser"
     thema: essen
     typ: essen
     koordinaten: [47.19709, 9.31138]
     web: "https://www.google.com/maps/search/?api=1&query=Hotel+Restaurant+Sternen+Unterwasser"
   - id: fortuna
+    website: "https://www.cafefortuna.ch/"  # aus OpenStreetMap
     name: "Café Fortuna Unterwasser"
     thema: essen
     typ: essen
@@ -200,6 +205,7 @@ orte:
     koordinaten: [47.19490, 9.30913]
     web: "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9-Bar+Bahnhof+Unterwasser"
   - id: gade
+    website: "https://www.gadelodge.ch"  # aus OpenStreetMap
     name: "Restaurant Gade – mini Beiz Unterwasser"
     thema: essen
     typ: essen
@@ -218,6 +224,7 @@ orte:
     koordinaten: [47.20221, 9.34427]
     web: "https://www.google.com/maps/search/?api=1&query=Bankk+Bar"
   - id: spar-wildhaus
+    website: "https://www.spar.ch/standorte/detail/sm-wildhaus"  # aus OpenStreetMap
     name: "SPAR Supermarkt Wildhaus"
     thema: essen
     typ: laden
