@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus nach Wildhaus, mit der Gondel auf Gamplüt"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/1256/skitouren/3406
-bild: null
+bild: /assets/images/aktivitaeten/commons-mutschen.jpg
+bild_quelle: "Reto Beer, gemeinfrei, Wikimedia Commons: Mutschen.jpg"
 ---
 
 Skitour von Gamplüt auf den Mutschen (2122 m).

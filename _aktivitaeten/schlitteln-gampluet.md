@@ -17,7 +17,8 @@ seite: /winteraktivitaeten/#schlitteln
 links:
   - titel: Gamplüt Winter
     url: https://www.gamplüt.ch/erlebnisse/winter/
-bild: null
+bild: /assets/images/aktivitaeten/commons-gampluet.jpg
+bild_quelle: "Ark001, CC BY-SA 4.0, Wikimedia Commons: Wildhaus Gamplüt vonO.jpg"
 ---
 
 Ca. 6 km präparierter Schlittelweg zurück ins Dorf. Hoch mit der Gondelbahn, Verleih an der Bergstation.

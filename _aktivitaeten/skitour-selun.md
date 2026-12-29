@@ -25,7 +25,8 @@ links:
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/1772/skitouren/2604
   - titel: Outdooractive
     url: https://www.outdooractive.com/de/route/wintertouren/toggenburg/skitour-auf-den-selun/34921093/
-bild: null
+bild: /assets/images/aktivitaeten/commons-selun.jpg
+bild_quelle: "Manuae, CC BY-SA 3.0, Wikimedia Commons: Churfirsten im Winter.jpg"
 ---
 
 Lange Skitour auf den Selun (2204 m), den westlichsten der Churfirsten, über einen sanft ansteigenden Rücken. Schlüsselstelle ist der steile, schmale Alpweg oberhalb von Starkenbach, der in der Abfahrt sicheres Skifahren in engem Gelände verlangt.

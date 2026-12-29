@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus auf die Schwägalp und mit der Säntisbahn auf den Sänt
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/1638/skitouren/2617
-bild: null
+bild: /assets/images/aktivitaeten/commons-saentis.jpg
+bild_quelle: "Anidaat, CC BY-SA 4.0, Wikimedia Commons: 1976 Säntis 01.JPG"
 ---
 
 Überschreitung vom Säntis über Meglisalp und Rotsteinpass nach Unterwasser mit rund 600 Höhenmetern Aufstieg.

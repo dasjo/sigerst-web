@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto nach Alt St. Johann, Start bei Ho
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/243/skitouren/2951
-bild: null
+bild: /assets/images/aktivitaeten/commons-brisi.jpg
+bild_quelle: "Roland Zumbühl (Picswiss), CC BY-SA 3.0, Wikimedia Commons: Picswiss SG-37-02.jpg"
 ---
 
 Lange, anspruchsvolle Skitour ab Horb auf den Churfirsten Brisi (2277 m).

@@ -24,8 +24,8 @@ seite: /wandern-ausflugsziele/#altmann
 links:
   - titel: Altmann auf outdooractive.com
     url: https://www.outdooractive.com/de/route/wanderung/wildhaus-alt-st.-johann/altmann/106942153/
-bild: null
-bild_quelle: null
+bild: /assets/images/aktivitaeten/commons-altmann.jpg
+bild_quelle: "Roland Zumbühl (Picswiss), CC BY-SA 3.0, Wikimedia Commons: Picswiss AI-04-22.jpg"
 ---
 
 Ausgedehnte, anspruchsvolle Rundtour auf den Altmann (2435 m) über Zehespitz und Gulme, mit Kletterstellen und grandioser Aussicht auf Säntis und Alpstein. Kombinierbar mit [[zwinglipasshuette]] als Basisstation.

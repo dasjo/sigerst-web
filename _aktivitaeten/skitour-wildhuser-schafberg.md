@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus nach Wildhaus, mit der Gondel auf Gamplüt"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/2216/skitouren/2941
-bild: null
+bild: /assets/images/aktivitaeten/commons-schafberg.jpg
+bild_quelle: "Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
 ---
 
 Schwierige Skitour von Gamplüt auf den Wildhauser Schafberg (2373 m), nur für sehr erfahrene Tourengängerinnen und Tourengänger.

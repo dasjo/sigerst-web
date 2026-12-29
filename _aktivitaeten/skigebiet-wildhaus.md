@@ -17,7 +17,8 @@ seite: /skifahren/
 links:
   - titel: wildhaus.ch
     url: https://wildhaus.ch
-bild: null
+bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
+bild_quelle: "Hansueli Krapf, CC BY-SA 3.0, Wikimedia Commons: 2015-01-01 11-38-30 1027.0 Switzerland Kanton St. Gallen Wildhaus Wildhaus SG.JPG"
 ---
 
 Skigebiet am Gamserrugg (1020–2076 m) mit 23 Pistenkilometern, 6 Anlagen, drei Funparks und Klangslope.

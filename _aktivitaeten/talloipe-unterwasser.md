@@ -18,7 +18,8 @@ seite: /winteraktivitaeten/#langlauf
 links:
   - titel: Toggenburg Langlauf
     url: https://toggenburg.swiss/de/langlaufen.html
-bild: null
+bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
+bild_quelle: "Hansueli Krapf, CC BY-SA 3.0, Wikimedia Commons: 2015-01-01 11-38-30 1027.0 Switzerland Kanton St. Gallen Wildhaus Wildhaus SG.JPG"
 ---
 
 Flache Talloipe, abends teilweise beleuchtet (5 km), tagsüber bis Starkenbach verlängerbar.

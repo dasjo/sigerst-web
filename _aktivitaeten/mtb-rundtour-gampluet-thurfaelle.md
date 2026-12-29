@@ -24,8 +24,8 @@ seite: /mountainbike/#touren
 links:
   - titel: Mountainbike-Rundtour auf outdooractive.com
     url: https://www.outdooractive.com/de/route/mountainbike/wildhaus-alt-st.-johann/mountainbike-rundtour-wildhaus-gampluet-thurfaelle-schwendisee-und/260998504/
-bild: null
-bild_quelle: null
+bild: /assets/images/aktivitaeten/commons-thurfaelle.jpg
+bild_quelle: "Adrian Michael, CC BY 2.5, Wikimedia Commons: Thurfälle.jpg"
 ---
 
 Abwechslungsreiche Mountainbike-Rundtour ab Wildhaus über Gamplüt, die Thurwasserfälle und den Schwendisee zurück. 19,8 km, 618 Hm.

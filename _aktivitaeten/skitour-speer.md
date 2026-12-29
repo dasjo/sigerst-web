@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto talabwärts nach Stein SG"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/1839/skitouren/3112
-bild: null
+bild: /assets/images/aktivitaeten/commons-speer.jpg
+bild_quelle: "Mgloor, CC BY-SA 3.0, Wikimedia Commons: Speer.jpg"
 ---
 
 Lange, anspruchsvolle Skitour von Stein auf den Speer (1951 m).

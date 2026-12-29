@@ -17,7 +17,8 @@ seite: /skifahren/
 links:
   - titel: Chäserrugg
     url: https://www.chaeserrugg.ch
-bild: null
+bild: /assets/images/aktivitaeten/commons-iltios.jpg
+bild_quelle: "Adrian Michael, CC BY 2.5, Wikimedia Commons: Iltios mit Gondel2.jpeg"
 ---
 
 Skifahren über Unterwasser mit Panorama und Gipfelrestaurant auf dem Chäserrugg.

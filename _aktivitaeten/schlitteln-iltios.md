@@ -18,7 +18,8 @@ seite: /winteraktivitaeten/#schlitteln
 links:
   - titel: Schlitteln Toggenburg
     url: https://toggenburg.swiss/de/schlitteln.html
-bild: null
+bild: /assets/images/aktivitaeten/commons-iltios.jpg
+bild_quelle: "Adrian Michael, CC BY 2.5, Wikimedia Commons: Iltios mit Gondel2.jpeg"
 ---
 
 Familienfreundliche 3,6 km über verschneite Alpwiesen, Schlitten- und Helmverleih auf dem Iltios.

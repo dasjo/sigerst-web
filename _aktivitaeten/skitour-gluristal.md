@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto nach Alt St. Johann, mit der Bahn
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/8609/skitouren/2952
-bild: null
+bild: /assets/images/aktivitaeten/commons-sellamatt.jpg
+bild_quelle: "Patrick Nouhailler, CC BY-SA 3.0, Wikimedia Commons: Sellamatt - Zinggen ( Alt St. Johann ) - panoramio (64).jpg"
 ---
 
 Kürzere Skitour von der Sellamatt durchs Gluristal Richtung Glurissattel (2045 m).
