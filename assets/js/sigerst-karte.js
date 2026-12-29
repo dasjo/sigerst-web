@@ -5,7 +5,7 @@
   var QUELLE_ST = '&copy; <a href="https://www.swisstopo.admin.ch/">swisstopo</a>';
   var QUELLE_OSM = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende';
   var WINTERMONATE = [12, 1, 2, 3];
-  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "P", bus: "H", info: "i", abfall: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6\"/></svg>", recycling: "\u267B\uFE0E", hotpot: "\u2668\uFE0E", holz: "<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"currentColor\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"16\" r=\"4.2\"/><circle cx=\"17\" cy=\"16\" r=\"4.2\"/><circle cx=\"12\" cy=\"7.5\" r=\"4.2\"/></svg>", ausflug: "★", essen: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.2-3.2 4-3.2 7.5H17\"/></svg>", bar: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h14l-7 8zM12 12v8M8 20h8\"/></svg>", laden: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2\"/></svg>" };
+  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "P", bus: "H", info: "i", abfall: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6\"/></svg>", recycling: "\u267B\uFE0E", hotpot: "\u2668\uFE0E", trampolin: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"10\" rx=\"8\" ry=\"4\"/><path d=\"M5 12v6M19 12v6M12 14v6\"/></svg>", feuer: "<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.2 1-3.6 2.2-4.6 0 2 .9 3 2 3 .2-3-1-5.4 1.3-9.4z\"/></svg>", baum: "<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a6.5 6.5 0 0 1 2 12.7V21h-4v-6.3A6.5 6.5 0 0 1 12 2z\"/></svg>", pizza: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 6c6-3 12-3 18 0L12 21z\"/><circle cx=\"10\" cy=\"9\" r=\"1\"/><circle cx=\"14\" cy=\"11\" r=\"1\"/></svg>", schuppen: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 11l8-6 8 6v9H4zM10 20v-5h4v5\"/></svg>", holz: "<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"currentColor\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"16\" r=\"4.2\"/><circle cx=\"17\" cy=\"16\" r=\"4.2\"/><circle cx=\"12\" cy=\"7.5\" r=\"4.2\"/></svg>", ausflug: "★", essen: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.2-3.2 4-3.2 7.5H17\"/></svg>", bar: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h14l-7 8zM12 12v8M8 20h8\"/></svg>", laden: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2\"/></svg>" };
   var THEMA_FARBE = { anreise: "#1f5f8b", haus: "#6b4c3a", essen: "#a3752c" };
 
   function esc(s) {
@@ -59,6 +59,15 @@
     };
   }
 
+  // Gäste-Modus wie in assets/js/guest-access.js (Gäste-Link oder gemerkt in der Sitzung).
+  function istGast() {
+    try {
+      if (sessionStorage.getItem("sigerst_guest") === "1") return true;
+      var cfg = window.SIGERST_GUEST;
+      return !!(cfg && cfg.param && cfg.token && new URLSearchParams(location.search).get(cfg.param) === cfg.token);
+    } catch (e) { return false; }
+  }
+
   function routeLink(k) {
     return "https://www.google.com/maps/dir/?api=1&destination=" + k[0] + "," + k[1];
   }
@@ -79,7 +88,9 @@
       L.polyline(w.punkte, { color: THEMA_FARBE[w.thema] || "#444", weight: 4, opacity: 0.95, dashArray: "2 8", lineCap: "round", className: "weg-linie" })
         .bindTooltip(w.name, { sticky: true }).addTo(gruppe(w.thema));
     });
+    var naheOrte = []; // Orte, die erst ab einer Zoomstufe erscheinen (dicht am Haus)
     (daten.orte || []).forEach(function (o) {
+      if (o.gast && !istGast()) return;
       var v = o.versatz || [0, 0]; // Symbol leicht verschieben, wenn zwei Orte fast aufeinander liegen
       var icon = L.divIcon({
         className: "",
@@ -95,9 +106,19 @@
           (o.route !== false ? '<a href="' + routeLink(o.koordinaten) + '" target="_blank" rel="noopener">Route hierhin</a>' : "") +
           "</p>" : "") + "</div>";
       var m = L.marker(o.koordinaten, { icon: icon, title: o.name, zIndexOffset: o.typ === "haus" ? 1000 : 500 }).bindPopup(html);
-      m.addTo(gruppe(o.thema));
-      marker[o.id] = { marker: m, thema: o.thema };
+      if (o.ab_zoom) naheOrte.push({ m: m, thema: o.thema, ab: o.ab_zoom });
+      else m.addTo(gruppe(o.thema));
+      marker[o.id] = { marker: m, thema: o.thema, ab: o.ab_zoom || 0 };
     });
+    function zeigeNahe() {
+      var z = map.getZoom();
+      naheOrte.forEach(function (n) {
+        var g = gruppe(n.thema);
+        if (z >= n.ab && !g.hasLayer(n.m)) g.addLayer(n.m);
+        if (z < n.ab && g.hasLayer(n.m)) g.removeLayer(n.m);
+      });
+    }
+    map.on("zoomend", zeigeNahe);
     if (gruppen.immer) gruppen.immer.addTo(map);
     var api = {
       themen: Object.keys(gruppen).filter(function (t) { return t !== "immer"; }),
@@ -119,7 +140,8 @@
         var e = marker[id];
         if (!e) return false;
         api.zeige(e.thema, true);
-        map.setView(e.marker.getLatLng(), 17);
+        map.setView(e.marker.getLatLng(), Math.max(17, e.ab ? e.ab + 1 : 0), { animate: false });
+        zeigeNahe();
         e.marker.openPopup();
         return e.thema;
       }

@@ -1,5 +1,5 @@
 # Orte und Wege für die Sigerst-Karte (Seite /karte/ und eingebettete Ausschnitte).
-# thema: anreise | haus | essen  ·  typ: haus | parkplatz | verboten | bus | info | abfall | recycling | hotpot | holz | ausflug | essen | bar | laden
+# thema: anreise | haus | essen  ·  typ: haus | parkplatz | verboten | bus | info | abfall | recycling | hotpot | holz | trampolin | feuer | baum | pizza | schuppen | ausflug | essen | bar | laden
 # Koordinaten aus der früheren Google-My-Maps-Karte «Sigerst Wildhaus» übernommen (29.12.2026).
 orte:
   - id: haus
@@ -63,7 +63,7 @@ orte:
     thema: haus
     typ: hotpot
     route: false
-    versatz: [-20, 10]  # Pixel; liegt nur rund 13 m vom Haus-Symbol entfernt
+    ab_zoom: 18
     koordinaten: [47.200956, 9.370732]  # aus dem Luftbild swisstopo abgelesen
     text: "Unterhalb des Hauses, links. Vorbereitung, Anfeuern und Rückbau sind auf der Hotpot-Seite beschrieben."
     link: /hotpot/
@@ -72,10 +72,52 @@ orte:
     thema: haus
     typ: holz
     route: false
-    versatz: [20, 14]  # Pixel; liegt nur rund 16 m vom Haus-Symbol entfernt
+    ab_zoom: 18
     koordinaten: [47.200882, 9.371013]  # aus dem Luftbild swisstopo abgelesen
     text: "Unterhalb des Hauses, rechts. Das trockene Brennholz liegt im rechten Abschnitt."
     link: /heizung/
+  - id: trampolin
+    name: Trampolin
+    thema: haus
+    typ: trampolin
+    route: false
+    ab_zoom: 18
+    koordinaten: [47.200993, 9.370715]  # aus dem Luftbild swisstopo abgelesen
+    text: "Oberhalb des Hotpots. Die Nutzung des Trampolins erfolgt auf eigene Gefahr."
+  - id: feuerstelle
+    name: Feuerstelle
+    thema: haus
+    typ: feuer
+    route: false
+    ab_zoom: 18
+    koordinaten: [47.201065, 9.370757]  # aus dem Luftbild swisstopo abgelesen
+    text: "Links oberhalb des Hauses. Ein Dreibein gibt es in der Werkstatt."
+  - id: linde
+    name: Linde
+    thema: haus
+    typ: baum
+    route: false
+    ab_zoom: 18
+    koordinaten: [47.200954, 9.371037]  # aus dem Luftbild swisstopo abgelesen
+    text: "Der grosse Baum rechts vom Haus."
+  - id: pizzaofen
+    name: Pizzaofen
+    thema: haus
+    typ: pizza
+    route: false
+    ab_zoom: 18
+    koordinaten: [47.200954, 9.371110]  # aus dem Luftbild geschätzt: neben der Linde
+    text: "Rechts vom Haus, neben der Linde."
+  - id: schuppen-klein
+    name: "Kleiner Schuppen (Motorkarette)"
+    thema: haus
+    typ: schuppen
+    route: false
+    gast: true  # nur im Gäste-Modus sichtbar
+    ab_zoom: 18
+    koordinaten: [47.201015, 9.370771]  # aus dem Luftbild swisstopo abgelesen
+    text: "Links am Haus. Hier steht die Motorkarette für private Gäste."
+    link: /raupenfahrzeug/
   - id: molok
     name: "Molok (Hauskehricht)"
     thema: haus

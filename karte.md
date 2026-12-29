@@ -72,6 +72,7 @@ body_class: karte-fullscreen
 </div>
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+{% include guest.html %}
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="{{ site.baseurl }}/assets/js/sigerst-karte.js?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
 

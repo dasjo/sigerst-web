@@ -697,6 +697,11 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 .ort-marker.ort-abfall { background: #444; }
 .ort-marker.ort-hotpot { background: #c2571a; font-size: 17px; }
 .ort-marker.ort-holz { background: #7a5230; }
+.ort-marker.ort-trampolin { background: #1f6f8b; }
+.ort-marker.ort-feuer { background: #c0392b; }
+.ort-marker.ort-baum { background: #2e8b57; }
+.ort-marker.ort-pizza { background: #b8562f; }
+.ort-marker.ort-schuppen { background: #555; }
 .ort-marker.ort-essen { background: #a3752c; }
 .ort-marker.ort-bar { background: #7a4fa0; }
 .ort-marker.ort-laden { background: #0f8b8d; }
