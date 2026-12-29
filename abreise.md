@@ -13,11 +13,6 @@ Wir hoffen, ihr hattet eine schöne Zeit im Sigerst! Damit die Abreise reibungsl
 - **Boiler:** unteren Heizstab ausschalten (auf Strich stellen)
 - Im **Store** nur **Konserven und Glas** lassen, keine Tetrapaks oder offenen Lebensmittel
 
-### 2. Stock
-
-- **Heizung im oberen Zimmer links:** ausschalten und Thermostat auf **Stufe 4** drehen
-- **Elektroöfen:** alle ausschalten und ausstecken (auch den im Bad)
-
 ### Küche
 
 - Küche sauber hinterlassen, Geschirr und Besteck ordentlich verstauen
@@ -26,6 +21,11 @@ Wir hoffen, ihr hattet eine schöne Zeit im Sigerst! Damit die Abreise reibungsl
 - Wassertank und Kaffeekapselbehälter der Kaffeemaschine leeren
 - Offene Lebensmittel, die bleiben dürfen, in Kisten oder im Backofen verstauen, andere in den Schubladen
 - Abfall gemäss Abfallplan entsorgen (siehe unten), auch die Mülleimer in den Bädern leeren
+
+### 2. Stock
+
+- **Heizung im oberen Zimmer links:** ausschalten und Thermostat auf **Stufe 4** drehen
+- **Elektroöfen:** alle ausschalten und ausstecken (auch den im Bad)
 
 ### 1. Stock: Stromkasten (im Flur)
 
