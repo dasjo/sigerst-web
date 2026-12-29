@@ -14,15 +14,15 @@ saison:
 gpx: /assets/gpx/rundlauf-wildhaus.gpx
 gpx_quelle: "Echter GPX-Export von Komoot-Tour 3118123341 (95 Punkte, downgesamplet)"
 start:
-  name: Wildhaus (Rundlauf, Start = Ziel)
-  koordinaten: [47.20572, 9.37541]  # aus Komoot-GPX-Export (Trackstart)
+  name: Ferienhaus Sigerst
+  koordinaten: [47.201, 9.37096]  # Gebäude Nr. 469 (GWR)
 distanz_km: 8.32
 hoehenmeter: 310
 familienfreundlich: false
 anreise: "Ab Ferienhaus: zu Fuß/laufend direkt erreichbar"
 seite: /wandern-ausflugsziele/#laufrunde-wildhaus
 links:
-  - titel: Komoot-Tour (privat – Sichtbarkeit prüfen)
+  - titel: Komoot-Tour
     url: https://www.komoot.com/de-de/tour/3118123341
 bild: null
 bild_quelle: "Kein Foto auf Komoot-Tour vorhanden"

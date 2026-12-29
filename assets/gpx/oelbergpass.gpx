@@ -3,6 +3,18 @@
   <trk>
     <name>oelbergpass</name>
     <trkseg>
+      <trkpt lat="47.20100" lon="9.37096"></trkpt>
+      <trkpt lat="47.20102" lon="9.37100"></trkpt>
+      <trkpt lat="47.20109" lon="9.37080"></trkpt>
+      <trkpt lat="47.20110" lon="9.37074"></trkpt>
+      <trkpt lat="47.20101" lon="9.37060"></trkpt>
+      <trkpt lat="47.20080" lon="9.37039"></trkpt>
+      <trkpt lat="47.20062" lon="9.37016"></trkpt>
+      <trkpt lat="47.20050" lon="9.37002"></trkpt>
+      <trkpt lat="47.20035" lon="9.36997"></trkpt>
+      <trkpt lat="47.20015" lon="9.37000"></trkpt>
+      <trkpt lat="47.20000" lon="9.36997"></trkpt>
+      <trkpt lat="47.19981" lon="9.37031"></trkpt>
       <trkpt lat="47.19978" lon="9.37040"></trkpt>
       <trkpt lat="47.19851" lon="9.37536"></trkpt>
       <trkpt lat="47.19787" lon="9.37835"></trkpt>
@@ -49,6 +61,14 @@
       <trkpt lat="47.20293" lon="9.36955"></trkpt>
       <trkpt lat="47.20304" lon="9.37179"></trkpt>
       <trkpt lat="47.20193" lon="9.37234"></trkpt>
+      <trkpt lat="47.20186" lon="9.37226"></trkpt>
+      <trkpt lat="47.20184" lon="9.37228"></trkpt>
+      <trkpt lat="47.20181" lon="9.37234"></trkpt>
+      <trkpt lat="47.20092" lon="9.37188"></trkpt>
+      <trkpt lat="47.20091" lon="9.37135"></trkpt>
+      <trkpt lat="47.20099" lon="9.37114"></trkpt>
+      <trkpt lat="47.20102" lon="9.37100"></trkpt>
+      <trkpt lat="47.20100" lon="9.37096"></trkpt>
     </trkseg>
   </trk>
 </gpx>

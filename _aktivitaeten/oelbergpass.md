@@ -14,15 +14,15 @@ saison:
 gpx: /assets/gpx/oelbergpass.gpx
 gpx_quelle: "Echter GPX-Export von Komoot-Tour 3142026104 (46 Punkte, downgesamplet)"
 start:
-  name: Wildhaus-Alt St. Johann, Richtung Ölbergpass
-  koordinaten: [47.19978, 9.3704]  # aus Komoot-GPX-Export (Trackstart)
+  name: Ferienhaus Sigerst
+  koordinaten: [47.201, 9.37096]  # Gebäude Nr. 469 (GWR)
 distanz_km: 15
 hoehenmeter: 610
 familienfreundlich: false
 anreise: "Ab Ferienhaus: mit dem Bike direkt erreichbar"
 seite: /mountainbike/#touren
 links:
-  - titel: Komoot-Tour (privat – Sichtbarkeit prüfen)
+  - titel: Komoot-Tour
     url: https://www.komoot.com/de-de/tour/3142026104
 bild: /assets/images/aktivitaeten/oelbergpass.jpg
 bild_quelle: "Foto aus Komoot-Tour 3142026104"

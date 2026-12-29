@@ -14,8 +14,8 @@ saison:
 gpx: /assets/gpx/gulmen.gpx
 gpx_quelle: "Echter GPX-Export von Komoot-Tour 3049213133 (96 Punkte, downgesamplet)"
 start:
-  name: Wildhaus Dorf (Parkplatz bei Kirche) oder Gamplüt-Talstation
-  koordinaten: [47.20187, 9.37244]  # aus Komoot-GPX-Export (Trackstart)
+  name: Ferienhaus Sigerst
+  koordinaten: [47.201, 9.37096]  # Gebäude Nr. 469 (GWR)
 distanz_km: null
 hoehenmeter: 900
 familienfreundlich: false

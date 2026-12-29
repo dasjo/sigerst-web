@@ -15,15 +15,15 @@ saison:
 gpx: /assets/gpx/mutschen.gpx
 gpx_quelle: "Echter GPX-Export von Komoot-Tour 2735563480 (139 Punkte, downgesamplet)"
 start:
-  name: Wildhaus (genaue Route via Mutschensattel, siehe auch Zwinglipasshütte-Route)
-  koordinaten: [47.20173, 9.37269]  # aus Komoot-GPX-Export (Trackstart)
+  name: Ferienhaus Sigerst
+  koordinaten: [47.201, 9.37096]  # Gebäude Nr. 469 (GWR)
 distanz_km: 16.9
 hoehenmeter: 1200
 familienfreundlich: false
 anreise: "Ab Ferienhaus: zu Fuß direkt erreichbar (Ganztages- bzw. Mehrtagestour)"
 seite: /wandern-ausflugsziele/#mutschen
 links:
-  - titel: Komoot-Tour (privat – Sichtbarkeit prüfen)
+  - titel: Komoot-Tour
     url: https://www.komoot.com/de-de/tour/2735563480
 bild: /assets/images/aktivitaeten/mutschen.jpg
 bild_quelle: "Foto aus Komoot-Tour 2735563480"

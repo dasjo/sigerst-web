@@ -22,7 +22,7 @@ familienfreundlich: false
 anreise: "Ab Ferienhaus: ca. 5–10 Min Fussweg zum Parkplatz, dann 5 Min Auto zur Talstation Wildhaus Bergbahnen, mit der Gondel zur Bergstation Gamsalp"
 seite: /wandern-ausflugsziele/#gamsalp-chäserrugg
 links:
-  - titel: Komoot-Tour (privat – Sichtbarkeit prüfen)
+  - titel: Komoot-Tour
     url: https://www.komoot.com/de-de/tour/3126539767
 bild: /assets/images/aktivitaeten/gamsalp-chaeserrugg.jpg
 bild_quelle: "Foto aus Komoot-Tour 3126539767"

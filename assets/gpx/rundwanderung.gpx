@@ -6,7 +6,11 @@
   <trk>
     <name>Alte Landstrasse</name>
     <trkseg>
-      <trkpt lat="47.19997" lon="9.37002"></trkpt>
+      <trkpt lat="47.20100" lon="9.37096"></trkpt>
+      <trkpt lat="47.20101" lon="9.37060"></trkpt>
+      <trkpt lat="47.20035" lon="9.36997"></trkpt>
+      <trkpt lat="47.20000" lon="9.36997"></trkpt>
+      <trkpt lat="47.19986" lon="9.37023"></trkpt>
       <trkpt lat="47.20015" lon="9.37000"></trkpt>
       <trkpt lat="47.20050" lon="9.37002"></trkpt>
       <trkpt lat="47.20110" lon="9.37074"></trkpt>
@@ -89,10 +93,7 @@
       <trkpt lat="47.20186" lon="9.37226"></trkpt>
       <trkpt lat="47.20092" lon="9.37188"></trkpt>
       <trkpt lat="47.20102" lon="9.37100"></trkpt>
-      <trkpt lat="47.20101" lon="9.37060"></trkpt>
-      <trkpt lat="47.20035" lon="9.36997"></trkpt>
-      <trkpt lat="47.20000" lon="9.36997"></trkpt>
-      <trkpt lat="47.19986" lon="9.37023"></trkpt>
+      <trkpt lat="47.20100" lon="9.37096"></trkpt>
     </trkseg>
   </trk>
 </gpx>

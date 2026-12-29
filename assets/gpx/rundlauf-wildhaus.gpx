@@ -6,20 +6,6 @@
   <trk>
     <name>Rundlauf Wildhaus</name>
     <trkseg>
-      <trkpt lat="47.20572" lon="9.37541"></trkpt>
-      <trkpt lat="47.20559" lon="9.37523"></trkpt>
-      <trkpt lat="47.20505" lon="9.37486"></trkpt>
-      <trkpt lat="47.20455" lon="9.37637"></trkpt>
-      <trkpt lat="47.20411" lon="9.37666"></trkpt>
-      <trkpt lat="47.20392" lon="9.37523"></trkpt>
-      <trkpt lat="47.20360" lon="9.37367"></trkpt>
-      <trkpt lat="47.20345" lon="9.37236"></trkpt>
-      <trkpt lat="47.20338" lon="9.37124"></trkpt>
-      <trkpt lat="47.20312" lon="9.37078"></trkpt>
-      <trkpt lat="47.20304" lon="9.37179"></trkpt>
-      <trkpt lat="47.20256" lon="9.37189"></trkpt>
-      <trkpt lat="47.20193" lon="9.37234"></trkpt>
-      <trkpt lat="47.20092" lon="9.37188"></trkpt>
       <trkpt lat="47.20099" lon="9.37095"></trkpt>
       <trkpt lat="47.20092" lon="9.37188"></trkpt>
       <trkpt lat="47.20193" lon="9.37234"></trkpt>
@@ -101,6 +87,20 @@
       <trkpt lat="47.20580" lon="9.37737"></trkpt>
       <trkpt lat="47.20579" lon="9.37606"></trkpt>
       <trkpt lat="47.20572" lon="9.37541"></trkpt>
+      <trkpt lat="47.20559" lon="9.37523"></trkpt>
+      <trkpt lat="47.20505" lon="9.37486"></trkpt>
+      <trkpt lat="47.20455" lon="9.37637"></trkpt>
+      <trkpt lat="47.20411" lon="9.37666"></trkpt>
+      <trkpt lat="47.20392" lon="9.37523"></trkpt>
+      <trkpt lat="47.20360" lon="9.37367"></trkpt>
+      <trkpt lat="47.20345" lon="9.37236"></trkpt>
+      <trkpt lat="47.20338" lon="9.37124"></trkpt>
+      <trkpt lat="47.20312" lon="9.37078"></trkpt>
+      <trkpt lat="47.20304" lon="9.37179"></trkpt>
+      <trkpt lat="47.20256" lon="9.37189"></trkpt>
+      <trkpt lat="47.20193" lon="9.37234"></trkpt>
+      <trkpt lat="47.20092" lon="9.37188"></trkpt>
+      <trkpt lat="47.20099" lon="9.37095"></trkpt>
     </trkseg>
   </trk>
 </gpx>
