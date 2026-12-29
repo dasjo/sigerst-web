@@ -1,8 +1,10 @@
 ---
 layout: default
 ---
+{% assign kat = site.data.kategorien.kategorien | where: "id", page.kategorie | first %}
+{% assign kat_info = kat.id %}{% unless kat.info %}{% assign kat_info = kat.info_von %}{% endunless %}
 <article class="aktivitaet-detail">
-  <p class="breadcrumb"><a href="{{ site.baseurl }}/karte/">← Karte</a> · <a href="{{ site.baseurl }}/aktivitaeten/">Aktivitäten</a></p>
+  <p class="breadcrumb"><a href="{{ site.baseurl }}/karte/{% if kat %}?kategorie={{ kat.id }}{% endif %}">← Karte</a> · <a href="{{ site.baseurl }}/aktivitaeten/">Aktivitäten</a>{% if kat_info %} · <a href="{{ site.baseurl }}/aktivitaeten/#info-{{ kat_info }}">Gut zu wissen</a>{% endif %}</p>
 
   {% if page.bild %}
   <img class="aktivitaet-hero" src="{{ site.baseurl }}{{ page.bild }}" alt="{{ page.title }}" loading="lazy">
@@ -11,7 +13,7 @@ layout: default
   <h1>{{ page.title }}</h1>
 
   <div class="aktivitaet-badges">
-    {% if page.kategorie %}<span class="badge badge-kategorie">{{ page.kategorie | capitalize | replace: "Winterwanderung", "Winterwandern / Schneeschuh" | replace: "Huette", "Hütte" | replace: "Bergtour", "Bergtouren" | replace: "Klettern", "Bouldern &amp; Klettern" }}</span>{% endif %}
+    {% if page.kategorie %}<span class="badge badge-kategorie">{{ kat.name | default: page.kategorie | capitalize }}</span>{% endif %}
     {% if page.schwierigkeit.wert %}<span class="badge">{{ page.schwierigkeit.wert }}</span>{% endif %}
     {% if page.dauer.von %}<span class="badge">{{ page.dauer.von }}{% if page.dauer.bis != page.dauer.von %}–{{ page.dauer.bis }}{% endif %} h</span>{% endif %}
     {% if page.distanz_km %}<span class="badge">{{ page.distanz_km }} km</span>{% endif %}
@@ -74,7 +76,7 @@ layout: default
     var GPX = {{ page.gpx | jsonify }};
     var START = {{ page.start.koordinaten | jsonify }};
     var FARBEN = { spazieren: "#7cb342", bergtour: "#37474f", wandern: "#2d5a27", klettern: "#b8562f", baden: "#1f6f8b", mountainbike: "#7a4fa0", gravel: "#b07d2b", rennvelo: "#d81b60", skitour: "#3a6ea5", skifahren: "#c0392b", langlauf: "#0f8b8d", winterwanderung: "#5b7fbf", weitere: "#777777", schlitteln: "#c2571a", huette: "#6b4c3a", kulinarik: "#a3752c" };
-    var farbe = FARBEN[{{ page.kategorie | jsonify }}] || "#555";
+    var farbe = {{ kat.farbe | jsonify }} || FARBEN[{{ page.kategorie | jsonify }}] || "#555"; // Farbe aus _data/kategorien.yml
 
     function init() {
       if (typeof L === "undefined") return;

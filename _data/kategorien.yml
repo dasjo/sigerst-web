@@ -1,0 +1,196 @@
+# Eine Ordnung für die Aktivitätenseite und die Karte.
+# Namen, Reihenfolge, Farben, Kachel-Texte und «Gut zu wissen» stehen nur hier.
+# gruppe: sommer | winter | allgemein  ·  auch_winter: erscheint auf der Karte auch im Winter-Filter
+# info: Markdown für «Gut zu wissen»  ·  info_von: Info einer anderen Kategorie mitbenutzen
+
+kategorien:
+  - id: spazieren
+    name: Spazieren
+    gruppe: sommer
+    auch_winter: true
+    farbe: "#7cb342"
+    einheit: Spaziergänge
+    satz: Kurze, einfache Wege rund ums Dorf.
+    bild: /assets/images/aktivitaeten/wildenburg.jpg
+    info_von: wandern
+  - id: wandern
+    name: Wandern
+    gruppe: sommer
+    auch_winter: true
+    farbe: "#2d5a27"
+    einheit: Wanderungen
+    satz: Halbtages- und Tagestouren auf markierten Wegen.
+    bild: /assets/images/aktivitaeten/gampluet.jpg
+    info_titel: Spazieren, Wandern und Bergtouren
+    info: |
+      - **Karten:** [SchweizMobil Wanderland](https://www.schweizmobil.ch/de/wanderland) und die [Karte von swisstopo](https://map.geo.admin.ch) zeigen die signalisierten Wanderwege.
+      - **Wetter:** vor Bergtouren das [Bergwetter von MeteoSchweiz](https://www.meteoschweiz.ch/home/wetter/bergwetter.html) ansehen.
+      - **Bahnen und Verhältnisse:** Betriebszeiten und Webcams auf [wildhaus.ch](https://wildhaus.ch).
+      - **Bergtouren** verlangen Trittsicherheit; die Schwierigkeit steht bei jeder Tour.
+      - **Gästekarte:** Übernachtungsgäste in Wildhaus fahren mit dem ÖV im Obertoggenburg gratis.
+  - id: bergtour
+    name: Bergtouren
+    gruppe: sommer
+    farbe: "#37474f"
+    einheit: Bergtouren
+    satz: Gipfel und Übergänge im Alpstein, in den Churfirsten und am Alvier.
+    bild: /assets/images/aktivitaeten/commons-altmann.jpg
+    info_von: wandern
+  - id: mountainbike
+    name: Mountainbike
+    gruppe: sommer
+    farbe: "#7a4fa0"
+    einheit: Touren
+    satz: Trails und Rundtouren ab Oberdorf und im Tal.
+    bild: /assets/images/aktivitaeten/bike-trails-oberdorf.jpg
+    info_titel: Mountainbike, Gravel und Rennvelo
+    info: |
+      - **Trails:** Zustand und Karten der Trails rund um Wildhaus auf [Trailforks](https://www.trailforks.com/region/wildhaus-22602/).
+      - **Offizielle Routen:** [SchweizMobil Mountainbikeland](https://www.schweizmobil.ch/de/mountainbikeland).
+      - **Bike-Transport:** Ob und wann die Bergbahnen Velos mitnehmen, steht auf [wildhaus.ch](https://wildhaus.ch) und [chaeserrugg.ch](https://www.chaeserrugg.ch).
+      - **Unterwegs:** Wandernde haben Vortritt; Helm tragen.
+  - id: gravel
+    name: Gravel
+    gruppe: sommer
+    farbe: "#b07d2b"
+    einheit: Touren
+    satz: Alpstrassen und Kieswege abseits des Verkehrs.
+    bild: /assets/images/aktivitaeten/gravel-gamperfin.jpg
+    info_von: mountainbike
+  - id: rennvelo
+    name: Rennvelo
+    gruppe: sommer
+    farbe: "#d81b60"
+    einheit: Touren
+    satz: Pässe und Bergstrassen ab Wildhaus.
+    bild: /assets/images/aktivitaeten/schwaegalp.jpg
+    info_von: mountainbike
+  - id: laufen
+    name: Laufen
+    gruppe: sommer
+    farbe: "#555555"
+    einheit: Laufstrecken
+    satz: Signalisierte Laufstrecken und Trailrun-Routen.
+    bild: /assets/images/aktivitaeten/commons-schwendisee.jpg
+  - id: baden
+    name: Baden
+    gruppe: sommer
+    farbe: "#1f6f8b"
+    einheit: Badeorte
+    satz: Bergseen und das Freibad Unterwasser.
+    bild: /assets/images/aktivitaeten/schoenenbodensee.jpg
+  - id: klettern
+    name: "Bouldern & Klettern"
+    kachel: "Weiteres: Bouldern & Klettern"
+    gruppe: sommer
+    farbe: "#b8562f"
+    einheit: Orte
+    satz: Klettergarten Stoss und die Boulderhalle in Unterwasser.
+    bild: /assets/images/aktivitaeten/klettergarten-stoss.jpg
+
+  - id: skifahren
+    name: Skifahren
+    gruppe: winter
+    farbe: "#c0392b"
+    einheit: Skigebiete
+    satz: Die Skigebiete Wildhaus und Chäserrugg mit Pisten und Liften.
+    bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
+    info: |
+      - **Postauto:** ab Haltestelle «Wildhaus, Bären» mit der Linie 797 bis «Wildhaus, Dorf», dann mit der Linie 790 bis «Wildhaus, Lisighaus»; von dort rund 5 Minuten zu Fuss zur Talstation. Verbindungen im [SBB-Fahrplan](https://www.sbb.ch/de).
+      - **Skibus:** in der Skisaison zwischen dem Dorf und der Talstation; nächste Haltestellen sind «Hof» und «Zentrum». Mit Skipass gratis. [Fahrplan Skibus](https://www.abderhalden.net/busbetrieb/skibus).
+      - **Zu Fuss oder mit dem Auto:** vom Dorfzentrum 10 bis 15 Minuten zu Fuss; an der Talstation kostenpflichtige Parkplätze.
+      - **Chäserrugg:** mit der Linie 790 nach Unterwasser (Iltiosbahn) oder Alt St. Johann (Sellamattbahn).
+      - **Gästekarte:** Übernachtungsgäste in Wildhaus fahren mit dem ÖV im Obertoggenburg gratis, auch mit dem Postauto zur Talstation.
+      - **Letzte Rückfahrt** von Skibus und Postauto am Abend beachten.
+      - Pistenbericht, Öffnungszeiten und Skipässe: [wildhaus.ch](https://wildhaus.ch) und [chaeserrugg.ch](https://www.chaeserrugg.ch).
+  - id: skitour
+    name: Skitouren
+    gruppe: winter
+    farbe: "#3a6ea5"
+    einheit: Skitouren
+    satz: Touren im Alpstein und in den Churfirsten.
+    bild: /assets/images/aktivitaeten/commons-brisi.jpg
+    info: |
+      - Vor jeder Tour das [Lawinenbulletin des SLF](https://www.slf.ch) prüfen.
+      - Die Linien auf der Karte sind grob und ersetzen weder Karte noch Tourenplanung.
+  - id: winterwanderung
+    name: "Winterwandern / Schneeschuh"
+    gruppe: winter
+    farbe: "#5b7fbf"
+    einheit: Wege
+    satz: Präparierte Winterwanderwege und Schneeschuh-Trails.
+    bild: /assets/images/aktivitaeten/commons-schwendisee-winter.jpg
+    info: |
+      - Auf den markierten Wegen bleiben und früh starten, es dämmert früh.
+      - Abseits der markierten Wege das [Lawinenbulletin des SLF](https://www.slf.ch) prüfen.
+      - Alle Routen und ihr Zustand: [Toggenburg Tourismus, Winterwandern und Schneeschuhlaufen](https://toggenburg.swiss/de/winterwandern-schneeschuhlaufen.html).
+  - id: schlitteln
+    name: Schlitteln
+    gruppe: winter
+    farbe: "#c2571a"
+    einheit: Schlittelwege
+    satz: Schlittelwege am Gamplüt, im Oberdorf und am Iltios.
+    bild: /assets/images/aktivitaeten/commons-schafberg.jpg
+    info: |
+      - **Gamplüt:** Schlitten und andere Geräte gibt es im Verleih an der Bergstation.
+      - **Iltios:** Schlitten- und Helmverleih im Sportshop auf dem Iltios.
+      - Zustand der Schlittelwege: [Toggenburg Tourismus, Schlitteln](https://toggenburg.swiss/de/schlitteln.html).
+  - id: langlauf
+    name: Langlauf
+    gruppe: winter
+    farbe: "#0f8b8d"
+    einheit: Loipen
+    satz: Loipen in Wildhaus, im Tal und auf der Alp Sellamatt.
+    bild:
+    info: |
+      - Loipenbericht: [Toggenburg Tourismus, Langlaufen](https://toggenburg.swiss/de/langlaufen.html).
+      - Langlaufschule: [loipen-toggenburg.ch](https://loipen-toggenburg.ch).
+  - id: weitere
+    name: Eissport
+    kachel: "Weiteres: Eissport"
+    gruppe: winter
+    farbe: "#777777"
+    einheit: Orte
+    einheit_1: Ort
+    satz: Eislaufen und Curling im Eissportzentrum Wildhaus.
+    bild:
+
+  - id: huette
+    name: Hütten
+    gruppe: allgemein
+    farbe: "#6b4c3a"
+    einheit: Hütten
+    satz: Berghütten in der Umgebung, je mit einem Zustieg.
+    bild: /assets/images/aktivitaeten/zwinglipasshuette.jpg
+    info: |
+      - Übernachtungen im Voraus reservieren, besonders an Wochenenden und im Hochsommer.
+      - Die Hütten sind nur in der Saison bewartet; Öffnungszeiten stehen auf den Seiten der Hütten.
+      - Hütten und Touren: [Portal des SAC](https://www.sac-cas.ch/de/huetten-und-touren/).
+
+# Orte auf der Karte. gruppe: allgemein (auch als Kachel) | haus (gehört zu den Seiten «Das Haus» und «Anreise»)
+themen:
+  - id: kulinarik
+    name: Kulinarik
+    gruppe: allgemein
+    url: /kulinarik/
+    einheit: Lokale
+    satz: Restaurants, Berggasthäuser und unser Geheimtipp.
+    bild: /assets/images/kulinarik/gampluet.jpg
+  - id: einkaufen
+    name: "Einkaufen & Entsorgen"
+    gruppe: allgemein
+    einheit: Orte
+    satz: Läden im Dorf, Molok und Sammelstelle.
+    bild: /assets/images/kulinarik/spar-wildhaus.jpg
+  - id: ausflug
+    name: Ausflüge
+    gruppe: allgemein
+    einheit: Ziele
+    satz: Streichelzoo, Zwinglis Geburtshaus und Klanghaus.
+    bild:
+  - id: haus
+    name: Das Haus
+    gruppe: haus
+  - id: anreise
+    name: "Anreise & Parken"
+    gruppe: haus

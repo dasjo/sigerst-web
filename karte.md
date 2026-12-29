@@ -9,6 +9,7 @@ body_class: karte-fullscreen
 <div class="karte-app" id="karte-app">
   <aside class="karte-sidebar" id="karte-sidebar">
     <div class="karte-sidebar-scroll">
+      <p class="kat-info" id="kat-info" hidden></p>
       <ul class="aktivitaeten-liste" id="aktivitaeten-liste"></ul>
     </div>
   </aside>
@@ -19,9 +20,8 @@ body_class: karte-fullscreen
       <div class="pill-dropdown">
         <fieldset class="filter-saison" data-saison="sommer">
           <legend>Sommer</legend>
-          {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
-          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,schlitteln,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == false %}
-          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize | replace: "Winterwanderung", "Winterwandern / Schneeschuh" | replace: "Huette", "Hütte" | replace: "Bergtour", "Bergtouren" | replace: "Klettern", "Bouldern &amp; Klettern" }}</label>{% endif %}{% endfor %}
+          {% for k in site.data.kategorien.kategorien %}{% if k.gruppe == "sommer" %}
+          <label><input type="checkbox" class="filter-kat" value="{{ k.id }}" autocomplete="off"> {{ k.name | escape }}</label>{% endif %}{% endfor %}
         </fieldset>
         <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
       </div>
@@ -32,9 +32,10 @@ body_class: karte-fullscreen
       <div class="pill-dropdown">
         <fieldset class="filter-saison" data-saison="winter">
           <legend>Winter</legend>
-          {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
-          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,schlitteln,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == true or k == "huette" or k == "wandern" or k == "spazieren" %}
-          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize | replace: "Winterwanderung", "Winterwandern / Schneeschuh" | replace: "Huette", "Hütte" | replace: "Bergtour", "Bergtouren" | replace: "Klettern", "Bouldern &amp; Klettern" }}</label>{% endif %}{% endfor %}
+          {% for k in site.data.kategorien.kategorien %}{% if k.gruppe == "winter" %}
+          <label><input type="checkbox" class="filter-kat" value="{{ k.id }}" autocomplete="off"> {{ k.name | escape }}</label>{% endif %}{% endfor %}
+          {% for k in site.data.kategorien.kategorien %}{% if k.auch_winter %}
+          <label><input type="checkbox" class="filter-kat" value="{{ k.id }}" autocomplete="off"> {{ k.name | escape }}</label>{% endif %}{% endfor %}
         </fieldset>
         <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
       </div>
@@ -53,16 +54,27 @@ body_class: karte-fullscreen
       </div>
     </div>
 
-    <div class="pill" data-filter="orte">
-      <button type="button" class="pill-btn">Orte <span class="pill-count" id="pill-count-orte"></span></button>
+    <div class="pill" data-filter="allgemein">
+      <button type="button" class="pill-btn">Allgemein <span class="pill-count"></span></button>
       <div class="pill-dropdown">
-        <fieldset id="filter-orte">
-          <legend>Orte</legend>
-          <label><input type="checkbox" class="filter-thema" value="anreise" autocomplete="off"> Anreise &amp; Parken</label>
-          <label><input type="checkbox" class="filter-thema" value="haus" autocomplete="off"> Das Haus</label>
-          <label><input type="checkbox" class="filter-thema" value="kulinarik" autocomplete="off"> Kulinarik</label>
-          <label><input type="checkbox" class="filter-thema" value="einkaufen" autocomplete="off"> Einkaufen &amp; Entsorgen</label>
-          <label><input type="checkbox" class="filter-thema" value="ausflug" autocomplete="off"> Ausflüge</label>
+        <fieldset class="filter-orte">
+          <legend>Allgemein</legend>
+          {% assign orte_sichtbar = site.data.karte.orte | where_exp: "o", "o.gast != true" %}
+          {% for t in site.data.kategorien.themen %}{% if t.gruppe == "allgemein" %}{% assign n = orte_sichtbar | where: "thema", t.id | size %}
+          <label><input type="checkbox" class="filter-thema" value="{{ t.id }}" autocomplete="off"> {{ t.name | escape }}<span class="filter-anzahl"> ({{ n }})</span></label>{% endif %}{% endfor %}
+          {% assign n = site.aktivitaeten | where: "kategorie", "huette" | size %}
+          <label><input type="checkbox" class="filter-huette" autocomplete="off" checked> Hütten<span class="filter-anzahl"> ({{ n }})</span></label>
+        </fieldset>
+      </div>
+    </div>
+
+    <div class="pill" data-filter="haus">
+      <button type="button" class="pill-btn">Haus &amp; Anreise <span class="pill-count"></span></button>
+      <div class="pill-dropdown">
+        <fieldset class="filter-orte">
+          <legend>Haus &amp; Anreise</legend>
+          {% for t in site.data.kategorien.themen %}{% if t.gruppe == "haus" %}{% assign n = orte_sichtbar | where: "thema", t.id | size %}
+          <label><input type="checkbox" class="filter-thema" value="{{ t.id }}" autocomplete="off"> {{ t.name | escape }}<span class="filter-anzahl"> ({{ n }})</span></label>{% endif %}{% endfor %}
         </fieldset>
       </div>
     </div>
@@ -81,6 +93,7 @@ body_class: karte-fullscreen
 <script>
   window.SIGERST_BASEURL = {{ site.baseurl | jsonify }};
   window.SIGERST_KARTE = {{ site.data.karte | jsonify }};
+  window.SIGERST_KATEGORIEN = {{ site.data.kategorien | jsonify }};
   window.SIGERST_AKTIVITAETEN = [
     {% for a in site.aktivitaeten %}
     {
@@ -129,6 +142,14 @@ body_class: karte-fullscreen
     schlitteln: "#c2571a",
     kulinarik: "#a3752c"
   };
+  // Namen, Farben und «Gut zu wissen» kommen aus _data/kategorien.yml
+  var KAT = {};
+  ((window.SIGERST_KATEGORIEN || {}).kategorien || []).forEach(function (k) {
+    KAT[k.id] = k;
+    if (k.farbe) FARBEN[k.id] = k.farbe;
+  });
+  function katName(id) { return KAT[id] ? KAT[id].name : (id ? id.charAt(0).toUpperCase() + id.slice(1) : ""); }
+  function katInfo(id) { var k = KAT[id]; if (!k) return null; return k.info ? k.id : (k.info_von || null); }
   function farbe(kat) { return FARBEN[kat] || "#555"; }
 
   function escapeHtml(s) {
@@ -526,8 +547,7 @@ body_class: karte-fullscreen
 
       layerGroup.addTo(map);
 
-      var KAT_LABEL = { winterwanderung: "Winterwandern / Schneeschuh", huette: "Hütte", bergtour: "Bergtouren", klettern: "Bouldern & Klettern" };
-      var kategorieLabel = a.kategorie ? (KAT_LABEL[a.kategorie] || a.kategorie.charAt(0).toUpperCase() + a.kategorie.slice(1)) : "";
+      var kategorieLabel = katName(a.kategorie);
       var badges =
         '<span class="badge badge-kategorie">' + escapeHtml(kategorieLabel) + "</span>" +
         (a.schwierigkeit_wert ? '<span class="badge">' + escapeHtml(a.schwierigkeit_wert) + "</span>" : "") +
@@ -627,6 +647,9 @@ body_class: karte-fullscreen
     var saisonButtons = Array.prototype.slice.call(document.querySelectorAll(".saison-toggle"));
     var SAISON_MONATE = { sommer: [6, 7, 8, 9], winter: [12, 1, 2] };
     var saison = null;
+    var huetteBox = document.querySelector(".filter-huette"); // Hütten: eigener Schalter unter «Allgemein»
+    var nurHuetten = false; // true bei Direktlink /karte/?kategorie=huette
+    var katInfoEl = document.getElementById("kat-info");
 
     function anwendenFilter() {
       var aktiveKategorien = katCheckboxen.filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
@@ -634,10 +657,12 @@ body_class: karte-fullscreen
 
       eintraege.forEach(function (e) {
         var a = e.data;
-        var sichtbar = !nurOrte &&
-          (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
-          (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&
-          (saison === null || a.kategorie === "huette" || (a.saison_monate || []).some(function (m) { return SAISON_MONATE[saison].indexOf(m) !== -1; }));
+        var sichtbar = a.kategorie === "huette"
+          ? (!nurOrte && (!huetteBox || huetteBox.checked) && (nurHuetten || aktiveKategorien.length === 0)) // Hütten nicht zwischen eine gewählte Kategorie mischen
+          : (!nurOrte && !nurHuetten &&
+            (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
+            (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&
+            (saison === null || (a.saison_monate || []).some(function (m) { return SAISON_MONATE[saison].indexOf(m) !== -1; })));
 
         if (sichtbar) {
           if (!map.hasLayer(e.layerGroup)) e.layerGroup.addTo(map);
@@ -659,6 +684,16 @@ body_class: karte-fullscreen
           }
         }
       });
+
+      // Genau eine Kategorie gewählt: Link auf «Gut zu wissen» der Aktivitätenseite
+      var infoKat = nurHuetten ? "huette" : (aktiveKategorien.length === 1 ? aktiveKategorien[0] : null);
+      var infoId = infoKat ? katInfo(infoKat) : null;
+      if (katInfoEl) {
+        katInfoEl.hidden = !infoId;
+        katInfoEl.innerHTML = infoId
+          ? '<a href="' + BASEURL + "/aktivitaeten/#info-" + infoId + '">Gut zu wissen: ' + escapeHtml(KAT[infoId].info_titel || KAT[infoId].name) + "</a>"
+          : "";
+      }
 
       aktualisierePillCounts();
     }
@@ -722,13 +757,15 @@ body_class: karte-fullscreen
     function setzeSaison(neu) {
       saison = neu;
       nurOrte = false;
+      nurHuetten = false;
       document.getElementById("karte-sidebar").style.display = "";
       hintergrund.setSaison(neu);
       katCheckboxen.forEach(function (c) { c.checked = false; });
       saisonButtons.forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.saison === saison)); });
       anwendenFilter();
     }
-    katCheckboxen.forEach(function (c) { c.addEventListener("change", anwendenFilter); });
+    katCheckboxen.forEach(function (c) { c.addEventListener("change", function () { nurHuetten = false; anwendenFilter(); }); });
+    if (huetteBox) huetteBox.addEventListener("change", anwendenFilter);
     schwierigkeitRadios.forEach(function (r) { r.addEventListener("change", anwendenFilter); });
     saisonButtons.forEach(function (b) {
       b.addEventListener("click", function (ev) {
@@ -755,8 +792,11 @@ body_class: karte-fullscreen
     var themaBoxen = Array.prototype.slice.call(document.querySelectorAll(".filter-thema"));
     function anwendenThemen() {
       themaBoxen.forEach(function (c) { orte.zeige(c.value, c.checked); });
-      var n = themaBoxen.filter(function (c) { return c.checked; }).length;
-      document.getElementById("pill-count-orte").textContent = n ? "(" + n + ")" : "";
+      Array.prototype.forEach.call(document.querySelectorAll(".filter-orte"), function (fs) {
+        var n = fs.querySelectorAll(".filter-thema:checked").length;
+        var sp = fs.closest(".pill").querySelector(".pill-count");
+        if (sp) sp.textContent = n ? "(" + n + ")" : "";
+      });
     }
     themaBoxen.forEach(function (c) { c.addEventListener("change", anwendenThemen); });
     var params = new URLSearchParams(window.location.search);
@@ -776,6 +816,27 @@ body_class: karte-fullscreen
         var grenzen = orte.grenzen(wunschThemen);
         if (grenzen.isValid()) map.fitBounds(grenzen, { padding: [60, 60], maxZoom: 17 });
       }
+    }
+
+    // Direktlink /karte/?kategorie=wandern (Kacheln der Aktivitätenseite)
+    var wunschKat = (params.get("kategorie") || "").split(",").filter(function (k) { return KAT[k]; });
+    if (wunschKat.length && !nurOrte) {
+      if (wunschKat[0] === "huette") {
+        setzeSaison(null);
+        nurHuetten = true;
+        if (huetteBox) huetteBox.checked = true;
+      } else {
+        setzeSaison(KAT[wunschKat[0]].gruppe === "winter" ? "winter" : "sommer");
+        var wunschFs = document.querySelector('.filter-saison[data-saison="' + saison + '"]');
+        katCheckboxen.forEach(function (c) {
+          if (wunschFs && wunschFs.contains(c) && wunschKat.indexOf(c.value) !== -1) c.checked = true;
+        });
+      }
+      anwendenFilter();
+      var wunschPts = eintraege.filter(function (e) {
+        return !e.li.classList.contains("is-hidden") && e.data.start_koordinaten;
+      }).map(function (e) { return e.data.start_koordinaten; });
+      if (wunschPts.length) fitBoundsMitPadding(L.latLngBounds(wunschPts));
     }
   }
 
