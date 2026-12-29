@@ -109,22 +109,12 @@ Nur nach unserer Zusage: Zusätzliche Parkplätze befinden sich beim Nachbarhaus
 </figure>
 
 
-<a class="foto foto-halb" href="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg"><img src="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg" alt="Eingang zum Ferienhaus Sigerst" loading="lazy"></a>
+<a class="foto foto-breit" href="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg"><img src="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg" alt="Eingang zum Ferienhaus Sigerst" loading="lazy"></a>
+
+**Ihr seid im Sigerst angekommen, weiter zum [Check-in]({{ site.baseurl }}/checkin/).**
 
 Weitere Infos zur Anreise und Mobilität vor Ort: [Anreise & Mobilität – Toggenburg Tourismus](https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html)
 
-
-## Ankunft im Haus
-
-So nehmt ihr das Haus nach der Ankunft in Betrieb:
-
-- **Stromkasten:** Heizungsschalter (Drehschalter) auf **Nacht**, Hauptschalter Heizung **ein**
-- **Boiler:** unteren Heizstab bei Bedarf auf **40 Grad** stellen (für die Fussbodenheizung)
-- **Feuer machen:** Der Schwedenofen heizt die Stube und hilft beim Warmwasser mit
-- **Holz:** Im Holzschuppen unterhalb links vom Hauseingang
-- **Im Winter:** Liegt Schnee auf dem Wintergarten, kehrt ihn mit dem Besen herunter – darüber liegt die Solarthermie, die so besser arbeitet
-
-Das Haus wird vor allem mit Holz und Sonnenenergie beheizt. Wenn etwas nicht funktioniert, [meldet euch bei uns]({{ site.baseurl }}/kontakt/).
 
 **Einkaufs-Tipp:** Vor dem Check-in im **Spar Wildhaus** Lebensmittel besorgen und gleich mitnehmen. In Unterwasser gibt es zudem einen Coop.
 
