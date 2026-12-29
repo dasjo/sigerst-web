@@ -6,21 +6,19 @@ description: So findet ihr zu unserem Ferienhaus in Wildhaus – mit ÖV oder Au
 
 # Anreise
 
-Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Blick ins Grüne und die umliegende Berglandschaft. Der letzte Abschnitt führt zu Fuss über einen schmalen Weg durchs Grüne: **300 Meter bergauf** von der Bushaltestelle Wildhaus Bären oder **200 Meter bergab** vom Parkplatz zum Haus. Genau das macht den Ort so ruhig und besonders.
+Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Blick ins Grüne und die umliegende Berglandschaft. Der letzte Abschnitt führt zu Fuss über einen schmalen Weg durchs Grüne: **300 Meter bergauf** von der Bushaltestelle Wildhaus Bären oder **200 Meter bergab** vom Parkplatz zum Haus. Der Weg kann Kraft kosten, dafür seid ihr dann für euch abseits vom Trubel.
 
 
 ---
 
 ## Gut zu wissen
 
-
-
 - **Busstation 300 m unterhalb**, Weg führt durch freies Gelände am Bach bergauf 
 - **Keine Zufahrt** direkt ans Haus – Parkplatz ca. 300 m oberhalb
 - **Fussweg ist abschüssig** und führt über die Wiese
 - **Feste Schuhe** einpacken (bei Nässe oder Schnee kann der Weg rutschig sein)
-- **Hausschuhe oder warme Socken** für im Haus – der Boden kann kühl sein
-- Lieber **Rucksack als Koffer** – das macht den Weg leichter
+- **Hausschuhe oder warme Socken** (im Haus der Boden kann kühl sein)
+- **Rucksack statt Koffer** (leichter zu tragen)
 
 
 <div class="map-embed">
@@ -31,10 +29,9 @@ Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Bli
 
 ## Mit dem ÖV
 
-**Anreise mit dem ÖV** – Das Haus ist über Buchs SG bequem und direkt mit dem Postauto erreichbar (knapp 30 Minuten mit der Linie 797 bis Haltestelle Bären). Von Nesslau benötigt ihr 40 Minuten mit dem Bus.
-
-
 Wildhaus ist gut an den öffentlichen Verkehr angebunden. Euer Ausstiegspunkt ist die Haltestelle **Wildhaus, Bären**.
+
+Das Haus ist über Buchs SG bequem und direkt mit dem Postauto erreichbar (knapp 30 Minuten mit der Linie 797 bis Haltestelle Bären). Von Nesslau benötigt ihr 40 Minuten mit dem Bus. Von der Busstation sind es 300 Meter leicht bergauf zum Haus.
 
 ### Von Westen (über Buchs SG – direkt)
 
@@ -65,19 +62,15 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
 - **Aus dem Raum Zürich / Innerschweiz:** A3 bis Reichenburg, dann Richtung Rapperswil und über den **Rickenpass** nach Wattwil, weiter durchs Toggenburg nach Wildhaus.
 - **Aus dem süddeutschen Raum:** Via Bregenz und St. Margrethen auf der A13 bis **Haag**, Ausfahrt Richtung Toggenburg/Wildhaus. Oder via Konstanz bis Wil und dann ins Toggenburg.
 
-
-
 - **Aus der Ostschweiz / St. Gallen:** St. Gallen nach Herisau und über die Wasserfluh bis Lichtensteig, oder nach Wil und ins Toggenburg.
 
 ### Parken
 
-
-
 [Route zum Parkplatz (Google Maps)](https://maps.app.goo.gl/[Link zu ergänzen])
 
-**Bitte beachtet die Parkplatzordnung** – es stehen nur bestimmte Plätze für Sigerst-Gäste zur Verfügung:
+**Bitte beachtet die Parkplatzordnung**:
 
-**Parkplatz «Sigerst»:** Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Parkplätze daneben sind Anwohner:innen vorbehalten und dürfen nicht genutzt werden.
+**Parkplatz «Sigerst»:** Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Parkplätze daneben sind Anwohner:innen vorbehalten und dürfen ohne Absprache nicht genutzt werden.
 
 ![Erster Parkplatz – der Platz ganz rechts mit Beschriftung «Sigerst» gehört zum Ferienhaus]({{ site.baseurl }}/assets/images/parkplatz-sigerst-hauptplatz.jpg)
 
