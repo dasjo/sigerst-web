@@ -24,4 +24,4 @@ bild: /assets/images/aktivitaeten/commons-schafberg.jpg
 bild_quelle: "Umgebungsbild Wildhaus – Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
 ---
 
-Ca. 6 km präparierter Schlittelweg zurück ins Dorf. Hoch mit der Gondelbahn, Verleih an der Bergstation.
+Ca. 4,2 km präparierter Schlittelweg zurück ins Dorf. Hoch mit der Gondelbahn, Verleih an der Bergstation.

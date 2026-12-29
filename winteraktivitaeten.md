@@ -24,7 +24,7 @@ Alle Routen: [Toggenburg Winterwandern & Schneeschuhlaufen](https://toggenburg.s
 
 ## Schlitteln
 
-- **Gamplüt–Wildhaus:** Ca. **6 km** präparierter Schlittelweg über Lisigweid und Steinrüti zurück ins Dorf. Mit der Gondelbahn hoch, runter mit Schlitten, Bob, **Zipflracer**, Airboard oder Snowscooter – Verleih an der Bergstation (Barzahlung/Twint). Auch Holzschlitten mit Kindersitz verfügbar.
+- **Gamplüt–Wildhaus:** Ca. **4,2 km** präparierter Schlittelweg über Lisigweid und Steinrüti zurück ins Dorf. Mit der Gondelbahn hoch, runter mit Schlitten, Bob, **Zipflracer**, Airboard oder Snowscooter – Verleih an der Bergstation (Barzahlung/Twint). Auch Holzschlitten mit Kindersitz verfügbar.
 - **Oberdorf–Wildhaus:** Schlittelpiste im Skigebiet, ideal in Kombination mit einem Skitag.
 - **Iltios–Unterwasser:** Familienfreundliche **3,6 km** über verschneite Alpwiesen, Schlitten- und Helmverleih im Sportshop auf dem Iltios. Sportlicher: ab Mittelstation Stöfeli (ca. 6 km).
 
