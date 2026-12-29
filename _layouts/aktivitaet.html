@@ -13,7 +13,7 @@ layout: default
   <div class="aktivitaet-badges">
     {% if page.kategorie %}<span class="badge badge-kategorie">{{ page.kategorie | capitalize }}</span>{% endif %}
     {% if page.schwierigkeit.wert %}<span class="badge">{{ page.schwierigkeit.wert }}</span>{% endif %}
-    {% if page.dauer.von %}<span class="badge">{{ page.dauer.von }}–{{ page.dauer.bis }} h</span>{% endif %}
+    {% if page.dauer.von %}<span class="badge">{{ page.dauer.von }}{% if page.dauer.bis != page.dauer.von %}–{{ page.dauer.bis }}{% endif %} h</span>{% endif %}
     {% if page.distanz_km %}<span class="badge">{{ page.distanz_km }} km</span>{% endif %}
     {% if page.hoehenmeter %}<span class="badge">{{ page.hoehenmeter }} Hm</span>{% endif %}
     {% if page.familienfreundlich %}<span class="badge badge-familie">Familienfreundlich</span>{% endif %}

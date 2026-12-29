@@ -459,7 +459,7 @@ body_class: karte-fullscreen
       var badges =
         '<span class="badge badge-kategorie">' + escapeHtml(kategorieLabel) + "</span>" +
         (a.schwierigkeit_wert ? '<span class="badge">' + escapeHtml(a.schwierigkeit_wert) + "</span>" : "") +
-        (a.dauer_von ? '<span class="badge">' + a.dauer_von + "–" + a.dauer_bis + " h</span>" : "") +
+        (a.dauer_von ? '<span class="badge">' + a.dauer_von + (a.dauer_bis !== a.dauer_von ? "–" + a.dauer_bis : "") + " h</span>" : "") +
         (a.hoehenmeter ? '<span class="badge">' + a.hoehenmeter + " Hm</span>" : "") +
         (a.familienfreundlich ? '<span class="badge badge-familie">Familienfreundlich</span>' : "");
 

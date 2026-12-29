@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sigerst-web" xmlns="http://www.topografix.com/GPX/1/1">
+<!-- © swisstopo / SAC, Skirouten, vereinfacht -->
+<trk><name>Skitour Wildhauser Schafberg</name><trkseg>
+<trkpt lat="47.21315" lon="9.34374"></trkpt>
+<trkpt lat="47.21439" lon="9.34629"></trkpt>
+<trkpt lat="47.21663" lon="9.34644"></trkpt>
+<trkpt lat="47.21779" lon="9.34529"></trkpt>
+<trkpt lat="47.22183" lon="9.35229"></trkpt>
+<trkpt lat="47.22498" lon="9.35479"></trkpt>
+<trkpt lat="47.22724" lon="9.35450"></trkpt>
+<trkpt lat="47.22763" lon="9.35391"></trkpt>
+<trkpt lat="47.22760" lon="9.35234"></trkpt>
+<trkpt lat="47.22906" lon="9.35178"></trkpt>
+<trkpt lat="47.22942" lon="9.35206"></trkpt>
+</trkseg></trk>
+</gpx>
