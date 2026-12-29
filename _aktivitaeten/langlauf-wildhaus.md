@@ -1,5 +1,5 @@
 ---
-title: Langlaufloipen Wildhaus
+title: Langlaufloipen Wildhaus (Munzenriet)
 kategorie: langlauf
 schwierigkeit:
   skala: keine
@@ -22,4 +22,4 @@ bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
 bild_quelle: "Hansueli Krapf, CC BY-SA 3.0, Wikimedia Commons: 2015-01-01 11-38-30 1027.0 Switzerland Kanton St. Gallen Wildhaus Wildhaus SG.JPG"
 ---
 
-Kurze 2-km-Rundloipe und leicht wellige 5-km-Loipe im Dorf, ideal zum Einsteigen.
+Loipen im Munzenriet, klassisch und Skating: kurze 2-km-Rundloipe und leicht wellige 5-km-Loipe im Dorf, ideal zum Einsteigen. Dazu eine 2 km lange Hundeloipe.

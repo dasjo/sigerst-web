@@ -150,6 +150,19 @@ orte:
     typ: ausflug
     koordinaten: [47.20539, 9.37908]
     text: "Kleiner Streichelzoo beim Brüggli."
+  - id: zwingli-geburtshaus
+    name: "Geburtshaus Huldrych Zwingli"
+    thema: ausflug
+    typ: ausflug
+    koordinaten: [47.20097, 9.34005]  # OpenStreetMap (Zwingli-Haus)
+    text: "Geburtshaus des Reformators Huldrych Zwingli (1484–1531), heute Gedenkstätte mit Stube, Küche und Bibeln aus dem 16. bis 18. Jahrhundert. In der Saison Dienstag bis Sonntag 14 bis 16 Uhr, Eintritt frei – Öffnungszeiten vor dem Besuch prüfen."
+    website: "https://www.zwingli-zentrum-toggenburg.ch"
+  - id: klanghaus
+    name: "Klanghaus Toggenburg"
+    thema: ausflug
+    typ: ausflug
+    koordinaten: [47.18879, 9.32912]  # OpenStreetMap
+    text: "Das Klanghaus am Vorderen Schwendisee, 2025 eröffnet: ein Haus, das wie ein begehbares Instrument gebaut ist. Gut zu verbinden mit dem Rundweg um die Schwendiseen."
   # Essen & Einkaufen: Koordinaten aus OpenStreetMap, swisstopo-Adresssuche und Google Maps (29.12.2026)
   - id: alpenrose
     gruppe: "Wildhaus"

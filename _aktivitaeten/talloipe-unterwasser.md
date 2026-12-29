@@ -1,5 +1,5 @@
 ---
-title: Talloipe Unterwasser – Alt St. Johann
+title: Talloipe Unterwasser – Alt St. Johann (mit Nachtloipe)
 kategorie: langlauf
 schwierigkeit:
   skala: keine
@@ -18,8 +18,10 @@ seite: /winteraktivitaeten/#langlauf
 links:
   - titel: Toggenburg Langlauf
     url: https://toggenburg.swiss/de/langlaufen.html
+  - titel: Aktueller Loipenbericht
+    url: https://loipen-toggenburg.ch/
 bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
 bild_quelle: "Hansueli Krapf, CC BY-SA 3.0, Wikimedia Commons: 2015-01-01 11-38-30 1027.0 Switzerland Kanton St. Gallen Wildhaus Wildhaus SG.JPG"
 ---
 
-Flache Talloipe, abends teilweise beleuchtet (5 km), tagsüber bis Starkenbach verlängerbar.
+Flache Talloipe, tagsüber bis Starkenbach verlängerbar. Eine Schlaufe von 5 km ist die Nachtloipe: beleuchtet am Dienstag, Donnerstag, Freitag und Samstag bis 21.30 Uhr. Ob sie offen ist, steht im aktuellen Loipenbericht.

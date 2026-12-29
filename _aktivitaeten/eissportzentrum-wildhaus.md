@@ -1,5 +1,5 @@
 ---
-title: Eissportzentrum Wildhaus
+title: Eissportzentrum Wildhaus (Eislaufen, Curling)
 kategorie: weitere
 schwierigkeit:
   skala: keine
@@ -20,4 +20,4 @@ links:
 bild: null
 ---
 
-Ausseneisfeld, Curling und Eisstockschiessen, Mietmaterial vor Ort und Restaurant Eisbärstübli.
+Ausseneisfeld zum Eislaufen, Curlinghalle mit vier Rinks und Eisstockschiessen. Für Curling gibt es zweistündige Schnupperkurse mit Instruktoren. Mietmaterial vor Ort und Restaurant Eisbärstübli.
