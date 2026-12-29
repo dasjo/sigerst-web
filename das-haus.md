@@ -43,7 +43,7 @@ Das **Ferienhaus Sigerst** ist ein traditionelles, liebevoll saniertes Toggenbur
 
 ## Außenbereich & Highlights
 
-- **Hotpot** – Entspannung unter dem Sternenhimmel
+- **[Hotpot]({{ site.baseurl }}/hotpot/)** – Entspannung unter dem Sternenhimmel
 - **Feuerstelle**
 - **Pizza-Holzofen**
 - **Natürlicher Bach** angrenzend zum Grundstück

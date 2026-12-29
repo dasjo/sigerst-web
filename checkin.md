@@ -21,6 +21,10 @@ Willkommen im Sigerst! So nehmt ihr das Haus nach der Ankunft in Betrieb.
 
 - Holz, Anfeuern und Schwedenofen: siehe **[Heizung & Ofen]({{ site.baseurl }}/heizung/)**
 
+## Hotpot
+
+- Vorbereitung, Anfeuern und Rückbau: siehe **[Hotpot]({{ site.baseurl }}/hotpot/)**
+
 ## Abfall & Recycling
 
 - Siehe **[Abfall & Recycling]({{ site.baseurl }}/abfall/)**
