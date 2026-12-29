@@ -2,7 +2,7 @@
 title: Skitour Stockberg
 kategorie: winter
 dauer:
-  von: 3
+  von: 2.75
   bis: 3
 schwierigkeit:
   skala: SAC-Ski

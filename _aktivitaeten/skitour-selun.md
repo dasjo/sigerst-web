@@ -2,7 +2,7 @@
 title: Skitour Selun
 kategorie: winter
 dauer:
-  von: 4
+  von: 3.75
   bis: 4
 schwierigkeit:
   skala: SAC-Ski
