@@ -23,12 +23,13 @@
   function hintergrund(map, opts) {
     opts = opts || {};
     function st(layer) {
-      return L.tileLayer(SWISSTOPO.replace("{layer}", layer), { maxZoom: 19, maxNativeZoom: 18, attribution: QUELLE_ST });
+      return L.tileLayer(SWISSTOPO.replace("{layer}", layer), { maxZoom: 20, maxNativeZoom: 18, attribution: QUELLE_ST });
     }
     var ebenen = {
       sommer: st("ch.swisstopo.pixelkarte-farbe"),
       winter: st("ch.swisstopo.pixelkarte-farbe-winter"),
-      osm: L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: QUELLE_OSM })
+      luft: L.tileLayer(SWISSTOPO.replace("{layer}", "ch.swisstopo.swissimage"), { maxZoom: 20, maxNativeZoom: 20, attribution: QUELLE_ST }),
+      osm: L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 20, maxNativeZoom: 19, attribution: QUELLE_OSM })
     };
     var vonHand = false;
     var aktiv = null;
@@ -41,7 +42,7 @@
     setze(istWinter() ? "winter" : "sommer");
     if (opts.auswahl !== false) {
       L.control.layers(
-        { "Landeskarte": ebenen.sommer, "Winterkarte": ebenen.winter, "OpenStreetMap": ebenen.osm },
+        { "Landeskarte": ebenen.sommer, "Winterkarte": ebenen.winter, "Luftbild": ebenen.luft, "OpenStreetMap": ebenen.osm },
         null,
         { position: opts.position || "bottomright", collapsed: true }
       ).addTo(map);
@@ -140,7 +141,7 @@
         var e = marker[id];
         if (!e) return false;
         api.zeige(e.thema, true);
-        map.setView(e.marker.getLatLng(), Math.max(17, e.ab ? e.ab + 1 : 0), { animate: false });
+        map.setView(e.marker.getLatLng(), Math.max(17, e.ab ? e.ab + 2 : 0), { animate: false });
         zeigeNahe();
         e.marker.openPopup();
         return e.thema;
