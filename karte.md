@@ -626,7 +626,20 @@ body_class: karte-fullscreen
       if (ev.key === "Escape") schliesseAllePills();
     });
 
-    katCheckboxen.forEach(function (c) { c.addEventListener("change", anwendenFilter); });
+    katCheckboxen.forEach(function (c) {
+      c.addEventListener("change", function () {
+        // Gibt es eine gewählte Kategorie in der aktiven Saison nicht (z.B. Hütten im Winter),
+        // wird die Saison abgewählt, damit die Liste nicht leer bleibt.
+        if (c.checked && saison && !eintraege.some(function (e) {
+          return e.data.kategorie === c.value &&
+            (e.data.saison_monate || []).some(function (m) { return SAISON_MONATE[saison].indexOf(m) !== -1; });
+        })) {
+          saison = null;
+          saisonButtons.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+        }
+        anwendenFilter();
+      });
+    });
     schwierigkeitRadios.forEach(function (r) { r.addEventListener("change", anwendenFilter); });
     saisonButtons.forEach(function (b) {
       b.addEventListener("click", function () {

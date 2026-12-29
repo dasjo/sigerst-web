@@ -88,24 +88,24 @@ Weiterführung ab dem **[Gamplüt](#-gamplüt)** für ambitionierte Wanderer: ei
 
 ---
 
-## ⛰️ Wildhuser Schafberg (2'216 m)
+## ⛰️ Wildhuser Schafberg (2'373 m)
 
 ### Beschreibung
 
-Der **Wildhuser Schafberg** (auch Schofberg) ist ein imposanter Aussichtsberg in den Churfirsten auf 2'216 m ü.M. Die Bergwanderung bietet grandioses Panorama über das ganze Toggenburg und die umliegenden Alpenketten.
+Der **Wildhuser Schafberg** (auch Schofberg) ist ein imposanter Aussichtsberg im Alpstein auf 2'373 m ü.M. Die Bergwanderung bietet grandioses Panorama über das ganze Toggenburg und die umliegenden Alpenketten.
 
 ### Wanderung
 
 - **Start:** Lisighaus oder Wildhaus
-- **Ziel:** Wildhuser Schafberg (2'216 m)
-- **Höhenmeter:** Ca. 900-1'000 Hm Aufstieg
+- **Ziel:** Wildhuser Schafberg (2'373 m)
+- **Höhenmeter:** Ca. 1'300 Hm Aufstieg
 - **Dauer:** Ca. 3-4 Stunden Aufstieg
 - **Schwierigkeit:** T3 (Bergwanderung)
 - **Anforderung:** Trittsicherheit, Schwindelfreiheit
 - **Highlights:**
   - Grandioser 360°-Gipfelblick
   - Aussicht auf Churfirsten, Alpstein, Glarner Alpen
-  - Wilder Berggipfel der Churfirsten-Kette
+  - Wilder Berggipfel im Alpstein
   - Ideal für Sonnenaufgang (mit Übernachtung)
 
 ### Von unserem Ferienhaus
@@ -115,7 +115,7 @@ Der **Wildhuser Schafberg** (auch Schofberg) ist ein imposanter Aussichtsberg in
 → 🚏 Wildhaus (ÖV möglich)
 → 🚗 Nach Lisighaus (oder zu Fuß)
 → 🥾 Aufstieg Wildhuser Schafberg
-→ ⛰️ Gipfel 2'216 m
+→ ⛰️ Gipfel 2'373 m
 ```
 
 **Achtung:** Alpine Wanderung - gute Ausrüstung & Kondition erforderlich!

@@ -1,5 +1,5 @@
 ---
-title: Wildhuser Schafberg (2'216 m)
+title: Wildhuser Schafberg (2'373 m)
 kategorie: wandern
 dauer:
   von: 5
@@ -17,10 +17,10 @@ start:
   name: Lisighaus, Wildhaus
   koordinaten: [47.2013, 9.342]  # swisstopo, verifiziert
 distanz_km: null
-hoehenmeter: 950
+hoehenmeter: 1300
 familienfreundlich: false
 anreise: "Ab Ferienhaus: ca. 5–10 Min Fussweg zum Parkplatz, dann 5 Min Auto zur Gamplütbahn-Talstation in Lisighaus (oder ÖV bis Wildhaus)"
-seite: /wandern-ausflugsziele/#wildhuser-schafberg-2216-m
+seite: /wandern-ausflugsziele/#wildhuser-schafberg-2373-m
 links:
   - titel: SAC Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/wildhuser-schofberg-schafberg-2216/berg-und-alpinwandern/
@@ -28,4 +28,4 @@ bild: null
 bild_quelle: "Kein Foto auf SAC-Tourenportal gefunden (nur Kartenansicht)"
 ---
 
-Imposanter Aussichtsberg der Churfirsten mit 360°-Gipfelblick auf Toggenburg, Alpstein und Glarner Alpen. Alpine Bergwanderung.
+Imposanter Aussichtsberg im Alpstein mit 360°-Gipfelblick auf Toggenburg, Alpstein und Glarner Alpen. Alpine Bergwanderung.
