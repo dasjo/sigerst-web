@@ -83,7 +83,7 @@
       var icon = L.divIcon({
         className: "",
         html: '<span class="ort-marker ort-' + esc(o.typ) + '">' + (ZEICHEN[o.typ] || "•") + "</span>",
-        iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -14]
+        iconSize: [34, 34], iconAnchor: [17, 17], popupAnchor: [0, -17]
       });
       var html = '<div class="ort-popup"><strong>' + esc(o.name) + "</strong>" +
         (o.text ? "<p>" + esc(o.text) + "</p>" : "") +

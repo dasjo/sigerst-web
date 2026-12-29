@@ -677,11 +677,11 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 /* Sigerst-Karte: Orte, Wege und eingebettete Ausschnitte */
 .ort-marker {
   display: flex; align-items: center; justify-content: center;
-  width: 28px; height: 28px; border-radius: 50%;
-  background: #1f5f8b; color: #fff; font: 700 14px/1 system-ui, sans-serif;
-  border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  width: 34px; height: 34px; border-radius: 50%; box-sizing: border-box;
+  background: #1f5f8b; color: #fff; font: 700 16px/1 system-ui, sans-serif;
+  border: 3px solid #fff; box-shadow: 0 0 0 1.5px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.5);
 }
-.ort-marker.ort-haus { background: #2d5a27; font-size: 17px; }
+.ort-marker.ort-haus { background: #2d5a27; font-size: 20px; }
 .ort-marker.ort-verboten { background: #c0392b; }
 .ort-marker.ort-bus { background: #f2b600; color: #222; }
 .ort-marker.ort-info { background: #555; }
