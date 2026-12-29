@@ -59,9 +59,10 @@ body_class: karte-fullscreen
         <fieldset id="filter-orte">
           <legend>Orte</legend>
           <label><input type="checkbox" class="filter-thema" value="anreise" autocomplete="off"> Anreise &amp; Parken</label>
-          <label><input type="checkbox" class="filter-thema" value="haus" autocomplete="off"> Rund ums Haus</label>
+          <label><input type="checkbox" class="filter-thema" value="haus" autocomplete="off"> Das Haus</label>
           <label><input type="checkbox" class="filter-thema" value="kulinarik" autocomplete="off"> Kulinarik</label>
           <label><input type="checkbox" class="filter-thema" value="einkaufen" autocomplete="off"> Einkaufen &amp; Entsorgen</label>
+          <label><input type="checkbox" class="filter-thema" value="ausflug" autocomplete="off"> Ausflüge</label>
         </fieldset>
       </div>
     </div>
