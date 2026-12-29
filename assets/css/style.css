@@ -705,4 +705,4 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 /* Fusswege: Punkte laufen in Gehrichtung zum Haus */
 .weg-linie { animation: weg-laufen 1.2s linear infinite; }
 @keyframes weg-laufen { from { stroke-dashoffset: 10; } to { stroke-dashoffset: 0; } }
-@media (prefers-reduced-motion: reduce) { .weg-linie { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .weg-linie, .track-aktiv { animation: none; } }

@@ -104,11 +104,15 @@ layout: default
         var allePts = [];
         segmente.forEach(function (seg) {
           var istAccess = /access|connector/i.test(seg.name || "");
+          // Wie auf der Kartenseite bei der Auswahl: weisse Aussenlinie, darüber der
+          // Track mit fliessender Strich-Animation (.track-aktiv) in Laufrichtung.
+          L.polyline(seg.pts, { color: "#fff", weight: istAccess ? 6 : 10, opacity: 0.85, interactive: false }).addTo(map);
           L.polyline(seg.pts, {
             color: farbe,
-            weight: istAccess ? 2 : 4,
-            opacity: istAccess ? 0.5 : 0.85,
-            dashArray: istAccess ? "2 6" : null
+            weight: istAccess ? 3 : 6,
+            opacity: istAccess ? 0.6 : 1,
+            dashArray: istAccess ? "2 6" : null,
+            className: istAccess ? "" : "track-aktiv"
           }).addTo(map);
           allePts = allePts.concat(seg.pts);
         });
