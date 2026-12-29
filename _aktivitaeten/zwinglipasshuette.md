@@ -1,5 +1,5 @@
 ---
-title: Zwinglipasshütte (SAC, Mehrtagestour)
+title: Zwinglipasshütte SAC
 kategorie: wandern
 dauer:
   von: 5     # Hüttenaufstieg hin & zurück

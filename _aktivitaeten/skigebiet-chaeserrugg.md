@@ -1,5 +1,5 @@
 ---
-title: Skigebiet Chäserrugg (Iltios)
+title: Skigebiet Chäserrugg
 kategorie: skifahren
 schwierigkeit:
   skala: keine

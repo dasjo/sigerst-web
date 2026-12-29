@@ -21,7 +21,7 @@ body_class: karte-fullscreen
           <legend>Sommer</legend>
           {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
           {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,schlitteln,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == false %}
-          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize | replace: "Winterwanderung", "Winterwandern / Schneeschuh" | replace: "Huette", "Hütte" | replace: "Bergtour", "Bergtouren" }}</label>{% endif %}{% endfor %}
+          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize | replace: "Winterwanderung", "Winterwandern / Schneeschuh" | replace: "Huette", "Hütte" | replace: "Bergtour", "Bergtouren" | replace: "Klettern", "Bouldern &amp; Klettern" }}</label>{% endif %}{% endfor %}
         </fieldset>
         <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
       </div>
@@ -34,7 +34,7 @@ body_class: karte-fullscreen
           <legend>Winter</legend>
           {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
           {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,schlitteln,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == true or k == "huette" or k == "wandern" or k == "spazieren" %}
-          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize | replace: "Winterwanderung", "Winterwandern / Schneeschuh" | replace: "Huette", "Hütte" | replace: "Bergtour", "Bergtouren" }}</label>{% endif %}{% endfor %}
+          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize | replace: "Winterwanderung", "Winterwandern / Schneeschuh" | replace: "Huette", "Hütte" | replace: "Bergtour", "Bergtouren" | replace: "Klettern", "Bouldern &amp; Klettern" }}</label>{% endif %}{% endfor %}
         </fieldset>
         <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
       </div>
@@ -526,7 +526,7 @@ body_class: karte-fullscreen
 
       layerGroup.addTo(map);
 
-      var KAT_LABEL = { winterwanderung: "Winterwandern / Schneeschuh", huette: "Hütte", bergtour: "Bergtouren" };
+      var KAT_LABEL = { winterwanderung: "Winterwandern / Schneeschuh", huette: "Hütte", bergtour: "Bergtouren", klettern: "Bouldern & Klettern" };
       var kategorieLabel = a.kategorie ? (KAT_LABEL[a.kategorie] || a.kategorie.charAt(0).toUpperCase() + a.kategorie.slice(1)) : "";
       var badges =
         '<span class="badge badge-kategorie">' + escapeHtml(kategorieLabel) + "</span>" +

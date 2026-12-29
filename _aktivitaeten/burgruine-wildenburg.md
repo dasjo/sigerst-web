@@ -1,5 +1,5 @@
 ---
-title: Wanderung zur Burgruine Wildenburg
+title: Zur Burgruine Wildenburg
 kategorie: spazieren
 dauer:
   von: 0.75
@@ -28,4 +28,4 @@ bild: /assets/images/aktivitaeten/wildenburg.jpg
 bild_quelle: "Foto aus Komoot-Tour 3142015414"
 ---
 
-Kurze, einfache Wanderung zur Burgruine Wildenburg (erbaut um 1200 von den Freiherren von Sax, später Besitz der Grafen von Toggenburg). 2,5 km, 130 Hm, für alle Fitnesslevel geeignet.
+Kurzer, einfacher Spaziergang zur Burgruine Wildenburg (erbaut um 1200 von den Freiherren von Sax, später Besitz der Grafen von Toggenburg). 2,5 km, 130 Hm, für alle Fitnesslevel geeignet.
