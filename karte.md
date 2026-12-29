@@ -17,16 +17,29 @@ body_class: karte-fullscreen
   </aside>
 
   <div class="filter-pills" id="filter-pills">
-    <div class="pill" data-filter="kategorie">
-      <button type="button" class="pill-btn">Kategorie <span class="pill-count" id="pill-count-kategorie"></span></button>
+    <div class="pill" data-filter="sommer">
+      <button type="button" class="pill-btn saison-toggle" data-saison="sommer" aria-pressed="false">Sommer <span class="pill-count"></span> ▾</button>
       <div class="pill-dropdown">
-        <fieldset id="filter-kategorie">
-          <legend>Kategorie</legend>
+        <fieldset class="filter-saison" data-saison="sommer">
+          <legend>Sommer</legend>
           {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
-          {% for k in kategorien %}
-          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize }}</label>
-          {% endfor %}
+          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == false %}
+          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize }}</label>{% endif %}{% endfor %}
         </fieldset>
+        <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
+      </div>
+    </div>
+
+    <div class="pill" data-filter="winter">
+      <button type="button" class="pill-btn saison-toggle" data-saison="winter" aria-pressed="false">Winter <span class="pill-count"></span> ▾</button>
+      <div class="pill-dropdown">
+        <fieldset class="filter-saison" data-saison="winter">
+          <legend>Winter</legend>
+          {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
+          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == true %}
+          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize }}</label>{% endif %}{% endfor %}
+        </fieldset>
+        <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
       </div>
     </div>
 
@@ -42,9 +55,6 @@ body_class: karte-fullscreen
         </fieldset>
       </div>
     </div>
-
-    <button type="button" class="pill-btn saison-toggle" data-saison="sommer" aria-pressed="false">Sommer</button>
-    <button type="button" class="pill-btn saison-toggle" data-saison="winter" aria-pressed="false">Winter</button>
   </div>
 
   <div class="karte-mapwrap">
@@ -592,9 +602,10 @@ body_class: karte-fullscreen
     // Zeigt im Pill-Button an, wie stark ein Filter vom Standard (kein Filter)
     // abweicht, z.B. "Kategorie (2)" bei 2 gewählten. Keine Auswahl = alle Kategorien.
     function aktualisierePillCounts() {
-      var kategorieCount = document.getElementById("pill-count-kategorie");
-      var aktiveKategorien = katCheckboxen.filter(function (c) { return c.checked; });
-      kategorieCount.textContent = aktiveKategorien.length > 0 ? "(" + aktiveKategorien.length + ")" : "";
+      var anzahl = katCheckboxen.filter(function (c) { return c.checked; }).length;
+      saisonButtons.forEach(function (b) {
+        b.querySelector(".pill-count").textContent = b.dataset.saison === saison && anzahl ? "(" + anzahl + ")" : "";
+      });
 
       var schwierigkeitCount = document.getElementById("pill-count-schwierigkeit");
       var schwierigkeit = schwierigkeitRadios.filter(function (r) { return r.checked; })[0].value;
@@ -626,34 +637,30 @@ body_class: karte-fullscreen
       if (ev.key === "Escape") schliesseAllePills();
     });
 
-    katCheckboxen.forEach(function (c) {
-      c.addEventListener("change", function () {
-        // Gibt es eine gewählte Kategorie in der aktiven Saison nicht (z.B. Hütten im Winter),
-        // wird die Saison abgewählt, damit die Liste nicht leer bleibt.
-        if (c.checked && saison && !eintraege.some(function (e) {
-          return e.data.kategorie === c.value &&
-            (e.data.saison_monate || []).some(function (m) { return SAISON_MONATE[saison].indexOf(m) !== -1; });
-        })) {
-          saison = null;
-          saisonButtons.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
-        }
-        anwendenFilter();
-      });
-    });
+    // Die Kategorien sind Unterpunkte von Sommer bzw. Winter: Ein Wechsel der
+    // Saison verwirft die Auswahl der anderen.
+    function setzeSaison(neu) {
+      saison = neu;
+      katCheckboxen.forEach(function (c) { c.checked = false; });
+      saisonButtons.forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.saison === saison)); });
+      anwendenFilter();
+    }
+    katCheckboxen.forEach(function (c) { c.addEventListener("change", anwendenFilter); });
     schwierigkeitRadios.forEach(function (r) { r.addEventListener("change", anwendenFilter); });
     saisonButtons.forEach(function (b) {
       b.addEventListener("click", function () {
-        saison = saison === b.dataset.saison ? null : b.dataset.saison;
-        saisonButtons.forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.saison === saison)); });
-        anwendenFilter();
+        if (saison !== b.dataset.saison) setzeSaison(b.dataset.saison);
       });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".saison-aus"), function (b) {
+      b.addEventListener("click", function () { setzeSaison(null); schliesseAllePills(); });
     });
     aktualisierePillCounts();
 
     // Saison beim Öffnen passend zum aktuellen Monat vorwählen; April und November zeigen alles.
     var jetzt = new Date().getMonth() + 1;
     var start = [12, 1, 2, 3].indexOf(jetzt) !== -1 ? "winter" : (jetzt >= 5 && jetzt <= 10 ? "sommer" : null);
-    if (start) document.querySelector('.saison-toggle[data-saison="' + start + '"]').click();
+    if (start) setzeSaison(start); // ohne das Dropdown zu öffnen
   }
 
   try {
