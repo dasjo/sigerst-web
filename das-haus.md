@@ -45,7 +45,7 @@ Das **Ferienhaus Sigerst** ist ein traditionelles, liebevoll saniertes Toggenbur
 
 - **[Hotpot]({{ site.baseurl }}/hotpot/)** – Entspannung unter dem Sternenhimmel
 - **[Feuerstelle]({{ site.baseurl }}/karte/?ort=feuerstelle)** – ein Dreibein gibt es in der Werkstatt
-- **[Pizza-Holzofen]({{ site.baseurl }}/karte/?ort=pizzaofen)** – bei der Linde; die Utensilien findet ihr auf der Südseite des Schuppens
+- **[Pizza-Holzofen]({{ site.baseurl }}/pizzaofen/)** – mit Anleitung zum Anfeuern und Backen
 - **[Natürlicher Bach]({{ site.baseurl }}/karte/?ort=bach)** angrenzend zum Grundstück
 - **[Trampolin]({{ site.baseurl }}/karte/?ort=trampolin), Schaukel** – Nutzung des Trampolins auf eigene Gefahr
 

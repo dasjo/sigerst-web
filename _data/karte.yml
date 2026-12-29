@@ -116,7 +116,8 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200954, 9.371110]  # aus dem Luftbild geschätzt: neben der Linde
-    text: "Holzofen für Pizza. Die Utensilien für den Pizzaofen findet ihr auf der Südseite des Schuppens, das Holz im Holzschuppen."
+    text: "Holzofen für Pizza. Schaufel und Schieber findet ihr im kleinen Schuppen neben dem Trampolin, das Holz im Holzschuppen."
+    link: /pizzaofen/
   - id: schuppen-klein
     name: "Kleiner Schuppen (Motorkarette)"
     thema: haus
