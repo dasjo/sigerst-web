@@ -83,8 +83,8 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
 </figure>
 
 <figure class="bild">
-  <img src="{{ site.baseurl }}/assets/images/parkplatz-linde-platzhalter.svg" alt="Parkplatz 2 bei der Linde – Foto folgt" loading="lazy">
-  <figcaption><strong>Parkplatz 2 «bei der Linde»:</strong> Der zweite Parkplatz liegt an der Strasse, direkt vor dem Haus bei der Linde. Bitte parkiert so, dass die Strasse und die Zufahrt zum Haus frei bleiben.</figcaption>
+  <img src="{{ site.baseurl }}/assets/images/parkplatz-linde-skizze.svg" alt="Skizze: Bei der Linde haben zwei Autos Platz, eines längs und eines quer zur Strasse" loading="lazy">
+  <figcaption><strong>Parkplatz 2 «bei der Linde»:</strong> Der zweite Parkplatz liegt an der Strasse, direkt vor dem Haus bei der Linde. Hier haben zwei Autos Platz, wenn eines längs und eines quer parkiert. Bitte parkiert so, dass die Strasse und die Zufahrt zum Haus frei bleiben.</figcaption>
 </figure>
 
 <figure class="bild">
