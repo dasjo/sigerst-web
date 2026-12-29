@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="toggenburg.swiss Tourenportal (vereinfacht via Ferienhaus-Sigerst-Tooling)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Winterwanderung Sellamatt – Iltios</name>
+  </metadata>
+  <trk>
+    <name>Winterwanderung Sellamatt – Iltios</name>
+    <trkseg>
+      <trkpt lat="47.18254" lon="9.29596"></trkpt>
+      <trkpt lat="47.18258" lon="9.29614"></trkpt>
+      <trkpt lat="47.18259" lon="9.29633"></trkpt>
+      <trkpt lat="47.18277" lon="9.29669"></trkpt>
+      <trkpt lat="47.18279" lon="9.29676"></trkpt>
+      <trkpt lat="47.18285" lon="9.29686"></trkpt>
+      <trkpt lat="47.18302" lon="9.29725"></trkpt>
+      <trkpt lat="47.18309" lon="9.29746"></trkpt>
+      <trkpt lat="47.18308" lon="9.29769"></trkpt>
+      <trkpt lat="47.18299" lon="9.29802"></trkpt>
+      <trkpt lat="47.18286" lon="9.29847"></trkpt>
+      <trkpt lat="47.18280" lon="9.29875"></trkpt>
+      <trkpt lat="47.18268" lon="9.29924"></trkpt>
+      <trkpt lat="47.18265" lon="9.29946"></trkpt>
+      <trkpt lat="47.18266" lon="9.29964"></trkpt>
+      <trkpt lat="47.18272" lon="9.29990"></trkpt>
+      <trkpt lat="47.18278" lon="9.30004"></trkpt>
+      <trkpt lat="47.18285" lon="9.30015"></trkpt>
+      <trkpt lat="47.18287" lon="9.30034"></trkpt>
+      <trkpt lat="47.18285" lon="9.30058"></trkpt>
+      <trkpt lat="47.18283" lon="9.30081"></trkpt>
+      <trkpt lat="47.18277" lon="9.30099"></trkpt>
+      <trkpt lat="47.18266" lon="9.30114"></trkpt>
+      <trkpt lat="47.18266" lon="9.30114"></trkpt>
+      <trkpt lat="47.18242" lon="9.30145"></trkpt>
+      <trkpt lat="47.18210" lon="9.30187"></trkpt>
+      <trkpt lat="47.18178" lon="9.30228"></trkpt>
+      <trkpt lat="47.18167" lon="9.30241"></trkpt>
+      <trkpt lat="47.18138" lon="9.30266"></trkpt>
+      <trkpt lat="47.18119" lon="9.30279"></trkpt>
+      <trkpt lat="47.18109" lon="9.30289"></trkpt>
+      <trkpt lat="47.18099" lon="9.30302"></trkpt>
+      <trkpt lat="47.18086" lon="9.30315"></trkpt>
+      <trkpt lat="47.18075" lon="9.30324"></trkpt>
+      <trkpt lat="47.18066" lon="9.30334"></trkpt>
+      <trkpt lat="47.18058" lon="9.30347"></trkpt>
+      <trkpt lat="47.18041" lon="9.30359"></trkpt>
+      <trkpt lat="47.18014" lon="9.30351"></trkpt>
+      <trkpt lat="47.18001" lon="9.30351"></trkpt>
+      <trkpt lat="47.17984" lon="9.30354"></trkpt>
+      <trkpt lat="47.17972" lon="9.30362"></trkpt>
+      <trkpt lat="47.17969" lon="9.30367"></trkpt>
+      <trkpt lat="47.17990" lon="9.30369"></trkpt>
+      <trkpt lat="47.18001" lon="9.30368"></trkpt>
+      <trkpt lat="47.18003" lon="9.30386"></trkpt>
+      <trkpt lat="47.17992" lon="9.30387"></trkpt>
+      <trkpt lat="47.17975" lon="9.30393"></trkpt>
+      <trkpt lat="47.17966" lon="9.30406"></trkpt>
+      <trkpt lat="47.17971" lon="9.30427"></trkpt>
+      <trkpt lat="47.17968" lon="9.30469"></trkpt>
+      <trkpt lat="47.17970" lon="9.30491"></trkpt>
+      <trkpt lat="47.17986" lon="9.30511"></trkpt>
+      <trkpt lat="47.17989" lon="9.30527"></trkpt>
+      <trkpt lat="47.17984" lon="9.30542"></trkpt>
+      <trkpt lat="47.17980" lon="9.30555"></trkpt>
+      <trkpt lat="47.17972" lon="9.30575"></trkpt>
+      <trkpt lat="47.17964" lon="9.30599"></trkpt>
+      <trkpt lat="47.17956" lon="9.30619"></trkpt>
+      <trkpt lat="47.17943" lon="9.30637"></trkpt>
+      <trkpt lat="47.17945" lon="9.30662"></trkpt>
+      <trkpt lat="47.17944" lon="9.30680"></trkpt>
+      <trkpt lat="47.17945" lon="9.30714"></trkpt>
+      <trkpt lat="47.17947" lon="9.30727"></trkpt>
+      <trkpt lat="47.17950" lon="9.30743"></trkpt>
+      <trkpt lat="47.17947" lon="9.30765"></trkpt>
+      <trkpt lat="47.17953" lon="9.30790"></trkpt>
+      <trkpt lat="47.17962" lon="9.30797"></trkpt>
+      <trkpt lat="47.17981" lon="9.30800"></trkpt>
+      <trkpt lat="47.17996" lon="9.30810"></trkpt>
+      <trkpt lat="47.18002" lon="9.30822"></trkpt>
+      <trkpt lat="47.18010" lon="9.30838"></trkpt>
+      <trkpt lat="47.18015" lon="9.30845"></trkpt>
+      <trkpt lat="47.18029" lon="9.30865"></trkpt>
+      <trkpt lat="47.18046" lon="9.30873"></trkpt>
+      <trkpt lat="47.18078" lon="9.30873"></trkpt>
+      <trkpt lat="47.18096" lon="9.30878"></trkpt>
+      <trkpt lat="47.18107" lon="9.30886"></trkpt>
+      <trkpt lat="47.18128" lon="9.30882"></trkpt>
+      <trkpt lat="47.18140" lon="9.30874"></trkpt>
+      <trkpt lat="47.18168" lon="9.30869"></trkpt>
+      <trkpt lat="47.18205" lon="9.30864"></trkpt>
+      <trkpt lat="47.18219" lon="9.30866"></trkpt>
+      <trkpt lat="47.18235" lon="9.30871"></trkpt>
+      <trkpt lat="47.18258" lon="9.30880"></trkpt>
+      <trkpt lat="47.18285" lon="9.30886"></trkpt>
+      <trkpt lat="47.18303" lon="9.30890"></trkpt>
+      <trkpt lat="47.18313" lon="9.30895"></trkpt>
+      <trkpt lat="47.18329" lon="9.30906"></trkpt>
+      <trkpt lat="47.18361" lon="9.30931"></trkpt>
+      <trkpt lat="47.18374" lon="9.30942"></trkpt>
+      <trkpt lat="47.18385" lon="9.30956"></trkpt>
+      <trkpt lat="47.18395" lon="9.30974"></trkpt>
+      <trkpt lat="47.18400" lon="9.30988"></trkpt>
+      <trkpt lat="47.18407" lon="9.31000"></trkpt>
+      <trkpt lat="47.18420" lon="9.31012"></trkpt>
+      <trkpt lat="47.18431" lon="9.31023"></trkpt>
+      <trkpt lat="47.18454" lon="9.31060"></trkpt>
+      <trkpt lat="47.18464" lon="9.31082"></trkpt>
+      <trkpt lat="47.18479" lon="9.31122"></trkpt>
+      <trkpt lat="47.18483" lon="9.31142"></trkpt>
+      <trkpt lat="47.18484" lon="9.31170"></trkpt>
+      <trkpt lat="47.18480" lon="9.31168"></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
