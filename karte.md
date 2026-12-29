@@ -55,10 +55,10 @@ body_class: karte-fullscreen
     </div>
 
     <div class="pill" data-filter="allgemein">
-      <button type="button" class="pill-btn">Allgemein <span class="pill-count"></span></button>
+      <button type="button" class="pill-btn orte-toggle" aria-pressed="false">Orte <span class="pill-count"></span><span class="saison-caret" title="Orte wählen">▾</span></button>
       <div class="pill-dropdown">
         <fieldset class="filter-orte">
-          <legend>Allgemein</legend>
+          <legend>Orte</legend>
           {% assign orte_sichtbar = site.data.karte.orte | where_exp: "o", "o.gast != true" %}
           {% for t in site.data.kategorien.themen %}{% if t.gruppe == "allgemein" %}{% assign n = orte_sichtbar | where: "thema", t.id | size %}
           <label><input type="checkbox" class="filter-thema" value="{{ t.id }}" autocomplete="off"> {{ t.name | escape }}<span class="filter-anzahl"> ({{ n }})</span></label>{% endif %}{% endfor %}
@@ -656,6 +656,7 @@ body_class: karte-fullscreen
     var saison = null;
     var huetteBox = document.querySelector(".filter-huette"); // Hütten: eigener Schalter unter «Allgemein»
     var nurHuetten = false; // true bei Direktlink /karte/?kategorie=huette
+    var orteModus = false; // true nach Klick auf «Orte»: nur Orte, keine Touren
     var katInfoEl = document.getElementById("kat-info");
 
     function anwendenFilter() {
@@ -665,7 +666,7 @@ body_class: karte-fullscreen
       eintraege.forEach(function (e) {
         var a = e.data;
         var sichtbar = a.kategorie === "huette"
-          ? (!nurOrte && (!huetteBox || huetteBox.checked) && (nurHuetten || aktiveKategorien.length === 0 || aktiveKategorien.indexOf("huette") !== -1)) // Hütten nicht zwischen eine andere gewählte Kategorie mischen
+          ? ((!huetteBox || huetteBox.checked) && (nurOrte ? orteModus : (nurHuetten || aktiveKategorien.length === 0 || aktiveKategorien.indexOf("huette") !== -1))) // Hütten nicht zwischen eine andere gewählte Kategorie mischen
           : (!nurOrte && !nurHuetten &&
             (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
             (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&
@@ -765,6 +766,8 @@ body_class: karte-fullscreen
       saison = neu;
       nurOrte = false;
       nurHuetten = false;
+      orteModus = false;
+      if (typeof aktualisiereOrteKnopf === "function") aktualisiereOrteKnopf();
       document.getElementById("karte-sidebar").style.display = "";
       hintergrund.setSaison(neu);
       katCheckboxen.forEach(function (c) { c.checked = false; });
@@ -806,6 +809,34 @@ body_class: karte-fullscreen
       });
     }
     themaBoxen.forEach(function (c) { c.addEventListener("change", anwendenThemen); });
+
+    // «Orte» ist wie Sommer und Winter ein eigener Modus: Ein Klick auf den Namen zeigt
+    // nur die Orte (Sommer und Winter sind dann abgewählt), der Pfeil öffnet bloss die Auswahl.
+    var orteKnopf = document.querySelector(".orte-toggle");
+    function aktualisiereOrteKnopf() { if (orteKnopf) orteKnopf.setAttribute("aria-pressed", String(orteModus)); }
+    function setzeOrteModus(an) {
+      var boxen = themaBoxen.filter(function (c) { return orteKnopf.parentNode.contains(c); });
+      setzeSaison(null);
+      if (an) {
+        orteModus = true;
+        nurOrte = true;
+        document.getElementById("karte-sidebar").style.display = "none";
+        if (!boxen.some(function (c) { return c.checked; })) boxen.forEach(function (c) { c.checked = true; });
+      } else {
+        boxen.forEach(function (c) { c.checked = false; });
+      }
+      aktualisiereOrteKnopf();
+      anwendenFilter();
+      anwendenThemen();
+      if (an) {
+        var g = orte.grenzen(boxen.filter(function (c) { return c.checked; }).map(function (c) { return c.value; }));
+        if (g.isValid()) flug(g, { padding: [60, 60], maxZoom: 15 });
+      }
+    }
+    if (orteKnopf) orteKnopf.addEventListener("click", function (ev) {
+      if (!orteModus) setzeOrteModus(true);
+      else if (!ev.target.classList.contains("saison-caret")) { setzeOrteModus(false); schliesseAllePills(); }
+    });
     var params = new URLSearchParams(window.location.search);
     var wunschThemen = (params.get("thema") || "").split(",").filter(Boolean);
     var wunschOrt = params.get("ort");

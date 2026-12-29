@@ -667,9 +667,9 @@ body.karte-fullscreen .chat-widget { bottom: 7.5rem; }
 .foto { text-decoration: none; }
 .bildtext { display: block; margin-top: 0.3rem; font-size: 0.85rem; line-height: 1.4; color: #55524a; }
 
-.saison-toggle[aria-pressed="true"] { background: var(--color-link); border-color: var(--color-link); color: #fff; }
+.saison-toggle[aria-pressed="true"], .orte-toggle[aria-pressed="true"] { background: var(--color-link); border-color: var(--color-link); color: #fff; }
 .saison-aus { font: inherit; font-size: 0.85rem; margin-top: 0.5rem; padding: 0.4rem 0 0; width: 100%; text-align: left; background: none; border: none; border-top: 1px solid #eee; color: var(--color-link); cursor: pointer; }
-.pill.offen .saison-toggle[aria-pressed="true"] { color: #fff; }
+.pill.offen .saison-toggle[aria-pressed="true"], .pill.offen .orte-toggle[aria-pressed="true"] { color: #fff; }
 .saison-caret { padding: 0.55rem 0.6rem; margin: -0.55rem -0.6rem -0.55rem 0; }
 
 /* Gäste-Modus: öffentliche Blöcke ausblenden */

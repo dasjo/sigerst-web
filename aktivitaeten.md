@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Aktivitäten
-description: Sommer, Winter und Allgemeines rund um das Ferienhaus Sigerst in Wildhaus – jede Kachel führt zur Karte
+description: Aktivitäten im Sommer und im Winter sowie Orte rund um das Ferienhaus Sigerst in Wildhaus – jede Kachel führt zur Karte
 ---
 
 # Aktivitäten
@@ -27,7 +27,7 @@ Rund um das Ferienhaus Sigerst gibt es das ganze Jahr viel zu erleben. Jede Kach
 </section>
 {% endfor %}
 <section class="akt-gruppe" data-gruppe="allgemein">
-<h2>Allgemein</h2>
+<h2>Orte</h2>
 <div class="akt-grid">
 <a class="akt-kachel" href="{{ site.baseurl }}/karte/" style="--kat: #2d5a27">
   <span class="akt-ohne-bild" aria-hidden="true"></span>
