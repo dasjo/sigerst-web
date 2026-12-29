@@ -12,7 +12,7 @@ saison:
   monate: [5, 6, 7, 8, 9, 10]
   hinweis: "Ende Mai bis Ende Oktober; Abschnitt Sellamatt–Iltios rollstuhlgängig"
 gpx: /assets/gpx/klangweg-toggenburg.gpx
-gpx_quelle: BRouter (OSM-Wanderwegnetz), grob aufgelöst – Verlauf prüfen
+gpx_quelle: "Offizielle Route «Klangweg Toggenburg» (Toggenburg Tourismus, outdooractive.com Route 26618168), 140 Punkte, downgesamplet"
 start:
   name: Alp Sellamatt (Bergbahn ab Alt St. Johann) oder Iltios (ab Unterwasser)
   koordinaten: [47.1824, 9.297]  # swisstopo, verifiziert

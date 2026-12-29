@@ -12,15 +12,17 @@ saison:
   monate: [7, 8, 9, 10]
   hinweis: "Gipfelhütte bewartet Juli bis Oktober. Steil, exponierte Stellen, Treppenleiter mit Seil gesichert"
 gpx: /assets/gpx/alvier-ab-palfries.gpx
-gpx_quelle: "Route mit BRouter (Profil hiking-mountain) über Berghaus Palfries und Chemmi gerechnet; kein aufgezeichneter Track"
+gpx_quelle: "Offizielle Route «Alvier» (Heidiland Tourismus, outdooractive.com Route 40883691), 126 Punkte, downgesamplet"
 start:
   name: Bergstation Palfriesbahn
   koordinaten: [47.08879, 9.42032]
 distanz_km: 3.3
-hoehenmeter: 650
+hoehenmeter: 680
 familienfreundlich: false
 anreise: "Ab Ferienhaus: mit dem Auto über Gams und Buchs ins Seeztal zur Talstation der Palfriesbahn in Heiligkreuz, mit der Bahn nach Palfries"
 links:
+  - titel: Offizielle Route auf outdooractive.com
+    url: https://www.outdooractive.com/r/40883691
   - titel: Wanderrouten auf alvierhuette.ch
     url: https://www.alvierhuette.ch/anfahrt-wandern/wanderrouten
   - titel: SAC-Tourenportal – von Palfries durchs Chemmi
