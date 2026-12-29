@@ -1,16 +1,23 @@
 {%- comment -%}
   Eingebetteter Ausschnitt der Sigerst-Karte.
   Aufruf: {% include karte-klein.html thema="anreise" %}  (mehrere Themen mit Komma)
+  Mit link="nein": ohne Link auf die grosse Karte.
   Mit ansicht="haus": Nahansicht des Hauses auf dem Luftbild.
 {%- endcomment -%}
 {%- assign kid = include.thema | replace: ",", "-" | prepend: "karte-klein-" -%}
 <div class="karte-klein">
   <div class="karte-klein-map" id="{{ kid }}"></div>
+  {%- unless include.link == "nein" %}
   <p class="karte-klein-link"><a href="{{ site.baseurl }}/karte/?thema={{ include.thema }}">Grosse Karte öffnen</a></p>
+  {%- endunless %}
 </div>
+{%- comment -%} Bei mehreren Ausschnitten auf einer Seite die Bibliotheken nur einmal laden. {%- endcomment -%}
+{%- unless karte_klein_geladen %}
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="{{ site.baseurl }}/assets/js/sigerst-karte.js?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
+{%- assign karte_klein_geladen = true -%}
+{%- endunless %}
 <script>
   (function () {
     var daten = {{ site.data.karte | jsonify }};

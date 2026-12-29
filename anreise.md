@@ -11,6 +11,16 @@ Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Bli
 
 ---
 
+## Überblick
+
+{% include karte-klein.html thema="ueberblick" link="nein" %}
+
+<p class="karte-legende"><span class="strich" style="background:#1f5f8b"></span>Zufahrt mit dem Auto, von Westen durchs Toggenburg und von Osten aus dem Rheintal; das Postauto fährt auf derselben Strasse. <span class="strich" style="background:#c99700"></span>Postauto 797 ab Bahnhof Buchs SG. Tippt auf ein Symbol für mehr Infos.</p>
+
+Die nächsten Bahnhöfe sind **Buchs SG** im Osten und **Nesslau-Neu St. Johann** im Westen. Welcher Bus wann fährt, steht unter [Mobilität]({{ site.baseurl }}/mobilitaet/).
+
+---
+
 ## Gut zu wissen
 
 - **Busstation 300 m unterhalb**, Weg führt durch freies Gelände am Bach bergauf 
@@ -31,7 +41,7 @@ Wildhaus ist gut an den öffentlichen Verkehr angebunden. Euer Ausstiegspunkt is
 
 Das Haus ist über Buchs SG bequem und direkt mit dem Postauto erreichbar (knapp 30 Minuten mit der Linie 797 bis Haltestelle Bären). Von Nesslau benötigt ihr 40 Minuten mit dem Bus. Von der Busstation sind es 300 Meter leicht bergauf zum Haus.
 
-### Von Westen (über Buchs SG – direkt)
+### Von Osten (über Buchs SG – direkt)
 
 1. **Zug** nach **Buchs SG**
 2. **Postauto Linie 797** direkt bis Haltestelle **[Wildhaus, Bären](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=Wildhaus,+Bären)**
@@ -39,13 +49,14 @@ Das Haus ist über Buchs SG bequem und direkt mit dem Postauto erreichbar (knapp
 
 Die Linie 797 fährt von Buchs durchs Rheintal über Grabs und den Pass nach Wildhaus und hält direkt am Bären – ohne Umsteigen.
 
-### Alternative Route (über Nesslau/Wattwil)
+### Von Westen (über Nesslau/Wattwil)
 
 Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Johann** oder **Wattwil** anreisen. Die **Postauto-Linie 790** fährt bis **Wildhaus, Dorf** – dort müsst ihr in die **Linie 797** umsteigen, um zur Haltestelle Bären zu gelangen.
 
 
 ### Links
 
+- [Mobilität vor Ort: Postauto, Skibus, myBuxi und Bergbahnen]({{ site.baseurl }}/mobilitaet/)
 - [Übersichtskarte Sigerst]({{ site.baseurl }}/karte/?thema=anreise)
 - [Fahrplan SBB → Wildhaus, Bären](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=Wildhaus,+Bären)
 - [Haltestelle Bären auf der Karte]({{ site.baseurl }}/karte/?ort=baeren)

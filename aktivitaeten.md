@@ -55,6 +55,8 @@ Rund um das Ferienhaus Sigerst gibt es das ganze Jahr viel zu erleben. Jede Kach
 
 ## Gut zu wissen
 
+Postauto, Skibus, myBuxi und Bergbahnen: siehe [Mobilität]({{ site.baseurl }}/mobilitaet/).
+
 {% for k in kats %}{% if k.info %}
 <section class="akt-info" id="info-{{ k.id }}">
 <h3>{{ k.info_titel | default: k.name }}</h3>
