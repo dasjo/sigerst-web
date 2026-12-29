@@ -86,14 +86,30 @@
       if (!gruppen[thema]) gruppen[thema] = L.featureGroup();
       return gruppen[thema];
     }
+    var wegLinien = {}; // id -> Linien, zum Hervorheben einer Route
     (daten.wege || []).forEach(function (w) {
-      L.polyline(w.punkte, { color: "#fff", weight: 7, opacity: 0.9, interactive: false }).addTo(gruppe(w.thema));
-      // farbe und stil ("fest" = durchgezogen) sind optional, z. B. für die Anfahrt im Überblick
-      L.polyline(w.punkte, { color: w.farbe || THEMA_FARBE[w.thema] || "#444", weight: 4, opacity: 0.95, dashArray: w.stil === "fest" ? null : "2 8", lineCap: "round", className: w.stil === "fest" ? "" : "weg-linie" })
-        .bindTooltip(w.name, { sticky: true }).addTo(gruppe(w.thema));
-      // animiert: helle Striche laufen in Zeichenrichtung über die Linie (Punkte in Richtung Ziel angeben)
-      if (w.animiert) L.polyline(w.punkte, { color: "#fff", weight: 2, opacity: 0.95, dashArray: "5 15", lineCap: "round", interactive: false, className: "weg-fluss" }).addTo(gruppe(w.thema));
+      // farbe, stil ("fest" = durchgezogen) und animiert sind optional; themen: Linie in mehreren Themen zeigen
+      (w.themen || [w.thema]).forEach(function (thema) {
+        var g = gruppe(thema);
+        var liste = (wegLinien[w.id] = wegLinien[w.id] || []);
+        liste.push(L.polyline(w.punkte, { color: "#fff", weight: 7, opacity: 0.9, interactive: false }).addTo(g));
+        liste.push(L.polyline(w.punkte, { color: w.farbe || THEMA_FARBE[thema] || "#444", weight: 4, opacity: 0.95, dashArray: w.stil === "fest" ? null : "2 8", lineCap: "round", className: w.stil === "fest" ? "" : "weg-linie" })
+          .bindTooltip(w.name, { sticky: true }).addTo(g));
+        // animiert: helle Striche laufen in Zeichenrichtung über die Linie (Punkte in Richtung Ziel angeben)
+        if (w.animiert) liste.push(L.polyline(w.punkte, { color: "#fff", weight: 2, opacity: 0.95, dashArray: "5 15", lineCap: "round", interactive: false, className: "weg-fluss" }).addTo(g));
+      });
     });
+    // Route hervorheben: die genannten Linien kräftig, alle anderen Linien blass. Ohne ids: alles normal.
+    function hebe(ids) {
+      Object.keys(wegLinien).forEach(function (id) {
+        var an = !ids || ids.indexOf(id) !== -1;
+        wegLinien[id].forEach(function (l) {
+          var el = l.getElement ? l.getElement() : l._path;
+          if (el) el.style.opacity = an ? "" : "0.18";
+          else l.setStyle({ opacity: an ? 0.95 : 0.18 });
+        });
+      });
+    }
     var naheOrte = []; // Orte, die erst ab einer Zoomstufe erscheinen (dicht am Haus)
     (daten.orte || []).forEach(function (o) {
       if (o.gast && !istGast()) return;
@@ -116,6 +132,7 @@
           (o.route !== false ? '<a href="' + routeLink(o.koordinaten) + '" target="_blank" rel="noopener">Route hierhin</a>' : "") +
           "</p>" : "") + "</div>";
       var m = L.marker(o.koordinaten, { icon: icon, title: o.name, zIndexOffset: o.typ === "haus" ? 1000 : 500 }).bindPopup(html);
+      if (o.hebt) { m.on("popupopen", function () { hebe(o.hebt); }); m.on("popupclose", function () { hebe(null); }); }
       if (o.ab_zoom && !(opts && opts.immerNah)) naheOrte.push({ m: m, thema: o.thema, ab: o.ab_zoom }); // immerNah: Nahansicht, alles zeigen
       else m.addTo(gruppe(o.thema));
       marker[o.id] = { marker: m, thema: o.thema, ab: o.ab_zoom || 0 };
@@ -174,13 +191,19 @@
     var b = o.grenzen(themen);
     // Umschalter über der Karte (Knöpfe mit data-thema): zeigt immer nur eines der Themen,
     // der Ausschnitt bleibt gleich. Genutzt für «Mit dem Auto» / «Mit Zug und Bus».
+    var aktThema = null; // gewähltes Thema des Umschalters
     var knoepfe = Array.prototype.slice.call(el.parentNode.querySelectorAll(".karte-modus button[data-thema]"));
     if (knoepfe.length) {
       var waehle = function (thema) {
+        aktThema = thema;
         knoepfe.forEach(function (k) {
           o.zeige(k.dataset.thema, k.dataset.thema === thema);
           k.setAttribute("aria-pressed", String(k.dataset.thema === thema));
         });
+        map.closePopup();
+        // Ausschnitt passend zur Auswahl: Zug und Bus näher, Autobahnen weiter
+        var g = o.grenzen([thema]);
+        if (g.isValid()) map.fitBounds(g, { paddingTopLeft: [60, 40], paddingBottomRight: [40, 30], maxZoom: 17 });
         var leg = el.parentNode.querySelectorAll(".karte-legende [data-thema]");
         Array.prototype.forEach.call(leg, function (l) { l.hidden = l.dataset.thema !== thema; });
       };
@@ -190,7 +213,8 @@
     function einpassen() {
       map.invalidateSize();
       if (nah) { map.fitBounds([[47.20083, 9.37035], [47.20140, 9.37118]], { padding: [24, 24], maxZoom: 20, animate: false }); o.aktualisiere(); return; }
-      if (b.isValid()) map.fitBounds(b, { paddingTopLeft: [60, 40], paddingBottomRight: [40, 30], maxZoom: 17 }); // links oben Platz für den Zoom-Regler
+      var bb = aktThema ? o.grenzen([aktThema]) : b;
+      if (bb.isValid()) map.fitBounds(bb, { paddingTopLeft: [60, 40], paddingBottomRight: [40, 30], maxZoom: 17 }); // links oben Platz für den Zoom-Regler
       else map.setView([47.201, 9.3709], 16);
     }
     einpassen();

@@ -392,6 +392,7 @@ orte:
 
   # Überblick Anfahrt (Seite Anreise). Haltestellen: swisstopo; Ausfahrten: Startpunkt der gerechneten Zufahrt
   - id: bhf-buchs
+    hebt: [ueberblick-bus797, ueberblick-bahnrheintalnord, ueberblick-bahnrheintalsued]  # beim Antippen hervorgehobene Linien
     name: "Bahnhof Buchs SG"
     thema: ueberblick-oev
     typ: bahn
@@ -400,6 +401,7 @@ orte:
     text: "Von Osten: mit dem Zug bis Buchs SG, dann mit dem Postauto 797 ohne Umsteigen bis Wildhaus, Bären."
     link: /mobilitaet/
   - id: bhf-nesslau
+    hebt: [ueberblick-bus790, ueberblick-bus797, ueberblick-bahnwil, ueberblick-bahnrapperswil, ueberblick-bahnstgallen]  # beim Antippen hervorgehobene Linien
     name: "Bahnhof Nesslau-Neu St. Johann"
     thema: ueberblick-oev
     typ: bahn
@@ -408,6 +410,7 @@ orte:
     text: "Von Westen: mit dem Zug bis Nesslau-Neu St. Johann, dann mit dem Postauto 790 bis Wildhaus, Dorf und mit der Linie 797 weiter bis Bären."
     link: /mobilitaet/
   - id: umsteigen-wildhaus-dorf
+    hebt: [ueberblick-bus790, ueberblick-bus797]  # beim Antippen hervorgehobene Linien
     name: "Wildhaus, Dorf (umsteigen)"
     thema: ueberblick-oev
     typ: bus
@@ -415,6 +418,7 @@ orte:
     koordinaten: [47.20325, 9.35136]
     text: "Wer von Westen kommt, wechselt hier vom Postauto 790 auf die Linie 797 bis Bären."
   - id: auto-wil
+    hebt: [ueberblick-a1, ueberblick-autowil]  # beim Antippen hervorgehobene Linien
     name: "A1, Ausfahrt Wil"
     thema: ueberblick-auto
     typ: auto
@@ -422,6 +426,7 @@ orte:
     koordinaten: [47.45416, 9.05516]
     text: "Von Norden und von Zürich über die A1: in Wil ab der Autobahn und durchs Toggenburg über Wattwil nach Wildhaus."
   - id: auto-reichenburg
+    hebt: [ueberblick-a3, ueberblick-autoricken, ueberblick-autowil]  # beim Antippen hervorgehobene Linien
     name: "A3, Ausfahrt Reichenburg"
     thema: ueberblick-auto
     typ: auto
@@ -429,12 +434,124 @@ orte:
     koordinaten: [47.17203, 8.97527]
     text: "Aus dem Raum Zürich und der Innerschweiz: in Reichenburg ab der A3 und über den Ricken nach Wattwil, weiter durchs Toggenburg."
   - id: auto-haag
+    hebt: [ueberblick-a13, ueberblick-autohaag]  # beim Antippen hervorgehobene Linien
     name: "A13, Ausfahrt Haag"
     thema: ueberblick-auto
     typ: auto
     route: false
     koordinaten: [47.21183, 9.49644]
     text: "Von Osten und aus dem Rheintal: in Haag ab der A13 und über Gams nach Wildhaus."
+  - id: auto-feldkirch
+    name: "Von Vorarlberg über Feldkirch"
+    thema: ueberblick-auto
+    typ: auto
+    route: false
+    koordinaten: [47.23766, 9.59896]
+    hebt: [ueberblick-autofeldkirch, ueberblick-autohaag]
+    text: "Über Feldkirch nach Haag, dann über Gams nach Wildhaus."
+  - id: knoten-wil
+    name: "Wil SG"
+    thema: ueberblick-oev
+    typ: bahn
+    route: false
+    koordinaten: [47.46167, 9.04355]
+    hebt: [ueberblick-bahnwil, ueberblick-bus790, ueberblick-bus797]
+    text: "Umsteigen auf die Bahn nach Wattwil und Nesslau-Neu St. Johann."
+  - id: knoten-rapperswil
+    name: "Rapperswil"
+    thema: ueberblick-oev
+    typ: bahn
+    route: false
+    koordinaten: [47.22480, 8.81674]
+    hebt: [ueberblick-bahnrapperswil, ueberblick-bahnwil, ueberblick-bus790, ueberblick-bus797]
+    text: "Von Zürich und der Innerschweiz: über Rapperswil nach Wattwil, dort weiter nach Nesslau-Neu St. Johann."
+  - id: knoten-stgallen
+    name: "St. Gallen"
+    thema: ueberblick-oev
+    typ: bahn
+    route: false
+    koordinaten: [47.42319, 9.36901]
+    hebt: [ueberblick-bahnstgallen, ueberblick-bahnwil, ueberblick-bus790, ueberblick-bus797]
+    text: "Über Herisau nach Wattwil, dort weiter nach Nesslau-Neu St. Johann. Oder durchs Rheintal nach Buchs SG."
+  - id: knoten-sargans
+    name: "Sargans"
+    thema: ueberblick-oev
+    typ: bahn
+    route: false
+    koordinaten: [47.04454, 9.44603]
+    hebt: [ueberblick-bahnrheintalsued, ueberblick-bus797]
+    text: "Von Zürich, Chur und dem Bündnerland: in Sargans Richtung Buchs SG."
+  # Postauto vor Ort (Seite Mobilität). Haltestellen: swisstopo
+  - id: halt-baeren
+    name: "Wildhaus, Bären"
+    thema: postauto
+    typ: bus
+    route: false
+    koordinaten: [47.19879, 9.37113]
+    text: "Die Haltestelle fürs Haus, rund 10 Minuten zu Fuss. Hier hält die Linie 797."
+  - id: halt-wildhaus-dorf
+    name: "Wildhaus, Dorf"
+    thema: postauto
+    typ: bus
+    route: false
+    koordinaten: [47.20325, 9.35136]
+    text: "Umsteigen zwischen den Linien 797 (Richtung Bären, Gams, Buchs) und 790 (Richtung Unterwasser, Nesslau)."
+  - id: halt-lisighaus
+    name: "Wildhaus, Lisighaus"
+    thema: postauto
+    typ: bus
+    route: false
+    koordinaten: [47.20110, 9.33853]
+    text: "Linie 790. Für die Bergbahnen Oberdorf und Gamplüt, rund 5 Minuten zu Fuss zur Talstation."
+  - id: halt-unterwasser
+    name: "Unterwasser, Chäserrugg Bahn"
+    thema: postauto
+    typ: bus
+    route: false
+    koordinaten: [47.19501, 9.30924]
+    text: "Linie 790. Für die Iltiosbahn und den Chäserrugg."
+  - id: halt-alt-st-johann
+    name: "Alt St. Johann, Dorf"
+    thema: postauto
+    typ: bus
+    route: false
+    koordinaten: [47.19323, 9.28402]
+    text: "Linie 790. Für die Sellamattbahn."
+  - id: halt-starkenbach
+    name: "Alt St. Johann, Starkenbach"
+    thema: postauto
+    typ: bus
+    route: false
+    koordinaten: [47.18412, 9.25644]
+    text: "Linie 790. Für die Selunbahn."
+  - id: halt-gams
+    name: "Gams, Zentrum"
+    thema: postauto
+    typ: bus
+    route: false
+    koordinaten: [47.20391, 9.44240]
+    text: "Linie 797."
+  - id: halt-grabs
+    name: "Grabs, Post"
+    thema: postauto
+    typ: bus
+    route: false
+    koordinaten: [47.18244, 9.44435]
+    text: "Linie 797. Umsteigen auf den Bus 412 zum Voralpsee."
+  - id: halt-buchs
+    name: "Buchs SG, Bahnhof"
+    thema: postauto
+    typ: bahn
+    route: false
+    koordinaten: [47.16921, 9.47793]
+    text: "Endpunkt der Linie 797, Anschluss an die Bahn."
+  - id: halt-nesslau
+    name: "Nesslau-Neu St. Johann, Bahnhof"
+    thema: postauto
+    typ: bahn
+    route: false
+    koordinaten: [47.22681, 9.19797]
+    text: "Linie 790, Anschluss an die Bahn nach Wattwil und Wil."
 
 wege:
   - id: fussweg-baeren
@@ -531,6 +648,7 @@ wege:
     animiert: true
     punkte: [[47.04454,9.44603],[47.04223,9.45078],[47.04592,9.44563],[47.04806,9.44534],[47.05013,9.44652],[47.06469,9.46729],[47.07306,9.48284],[47.09170,9.50193],[47.09475,9.50373],[47.09799,9.50363],[47.16891,9.47855]]
   - id: ueberblick-bus790
+    themen: [ueberblick-oev, postauto]
     name: "Postauto 790: Nesslau – Alt St. Johann – Unterwasser – Wildhaus, Dorf"
     thema: ueberblick-oev
     farbe: "#c99700"
@@ -538,9 +656,17 @@ wege:
     animiert: true
     punkte: [[47.22680,9.19796],[47.22625,9.19886],[47.22401,9.19936],[47.22341,9.20004],[47.22247,9.20366],[47.22037,9.20707],[47.21957,9.20768],[47.21943,9.20960],[47.21850,9.21019],[47.21856,9.21216],[47.21681,9.21369],[47.21602,9.21510],[47.21468,9.21611],[47.21218,9.21681],[47.21114,9.21798],[47.20950,9.21752],[47.20826,9.21783],[47.20726,9.21936],[47.20493,9.22139],[47.20195,9.22592],[47.19846,9.22712],[47.19399,9.22977],[47.19321,9.23058],[47.19230,9.23318],[47.19031,9.23378],[47.19017,9.23803],[47.18965,9.23872],[47.18844,9.23908],[47.18792,9.23994],[47.18366,9.25819],[47.18380,9.25981],[47.18662,9.26754],[47.18780,9.27192],[47.19132,9.27801],[47.19483,9.28787],[47.19599,9.29238],[47.19703,9.30408],[47.19632,9.31222],[47.19673,9.31299],[47.19814,9.31308],[47.19855,9.31364],[47.19778,9.31793],[47.19870,9.32139],[47.20026,9.32510],[47.20088,9.33764],[47.20223,9.34360],[47.20340,9.35135]]
   - id: ueberblick-bus797
+    themen: [ueberblick-oev, postauto]
     name: "Postauto 797: Buchs SG – Grabs – Gams – Wildhaus, Bären – Wildhaus, Dorf"
     thema: ueberblick-oev
     farbe: "#c99700"
     stil: fest
     animiert: true
     punkte: [[47.16922,9.47800],[47.16965,9.47793],[47.16846,9.47111],[47.16802,9.47022],[47.16585,9.46842],[47.16840,9.46390],[47.16939,9.46345],[47.16961,9.46018],[47.17136,9.45627],[47.17437,9.45417],[47.17659,9.45011],[47.17811,9.44833],[47.18043,9.44732],[47.18321,9.44318],[47.18772,9.44250],[47.19055,9.44337],[47.19802,9.44428],[47.20005,9.44312],[47.20207,9.44336],[47.20387,9.44168],[47.20414,9.44291],[47.20385,9.44290],[47.20379,9.44242],[47.20414,9.44291],[47.20389,9.44122],[47.20011,9.43611],[47.19750,9.43426],[47.19560,9.43144],[47.19805,9.43222],[47.20212,9.43192],[47.20135,9.42946],[47.19873,9.42887],[47.19746,9.42660],[47.19788,9.42090],[47.19762,9.41822],[47.19620,9.41260],[47.19662,9.41104],[47.19624,9.40938],[47.19637,9.40823],[47.19584,9.40557],[47.19467,9.40439],[47.19430,9.40331],[47.19564,9.40009],[47.19555,9.39570],[47.19651,9.38911],[47.19766,9.38773],[47.19833,9.38522],[47.19787,9.37819],[47.19851,9.37665],[47.19948,9.36387],[47.20113,9.35869],[47.20152,9.35521],[47.20267,9.35122],[47.20338,9.35074],[47.20340,9.35135]]
+  - id: ueberblick-autofeldkirch
+    name: "Von Vorarlberg: Feldkirch – Haag"
+    thema: ueberblick-auto
+    farbe: "#1f5f8b"
+    stil: fest
+    animiert: true
+    punkte: [[47.23766,9.59896],[47.23905,9.59749],[47.24105,9.59254],[47.24232,9.58832],[47.24816,9.58432],[47.25188,9.58192],[47.25402,9.58001],[47.25393,9.57694],[47.25380,9.57258],[47.25333,9.56988],[47.25203,9.56625],[47.25142,9.56265],[47.24428,9.55038],[47.24392,9.54309],[47.24379,9.53313],[47.24249,9.52933],[47.24172,9.52552],[47.24291,9.52374],[47.24390,9.51927],[47.24276,9.51715],[47.24167,9.51555],[47.22733,9.50454],[47.21393,9.49750],[47.21057,9.49405],[47.21064,9.49346],[47.21180,9.49641]]

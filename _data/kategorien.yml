@@ -1,7 +1,7 @@
 # Eine Ordnung für die Aktivitätenseite und die Karte.
 # Namen, Reihenfolge, Farben, Kachel-Texte und «Gut zu wissen» stehen nur hier.
 # gruppe: sommer | winter | allgemein  ·  auch_sommer / auch_winter: erscheint auf der Karte auch in diesem Saison-Filter
-# info: Markdown für «Gut zu wissen»  ·  info_von: Info einer anderen Kategorie mitbenutzen
+# info: Markdown für «Gut zu wissen»; interne Links als ](/seite/) schreiben, die Basis-Adresse wird ergänzt  ·  info_von: Info einer anderen Kategorie mitbenutzen
 
 kategorien:
   - id: spazieren
@@ -27,7 +27,7 @@ kategorien:
       - **Wetter:** vor Bergtouren das [Bergwetter von MeteoSchweiz](https://www.meteoschweiz.ch/home/wetter/bergwetter.html) ansehen.
       - **Bahnen und Verhältnisse:** Betriebszeiten und Webcams auf [wildhaus.ch](https://wildhaus.ch).
       - **Bergtouren** verlangen Trittsicherheit; die Schwierigkeit steht bei jeder Tour.
-      - **Gästekarte:** Übernachtungsgäste in Wildhaus fahren mit dem ÖV im Obertoggenburg gratis.
+      - **Postauto und Gästekarte:** siehe [Mobilität](/mobilitaet/).
   - id: bergtour
     name: Bergtouren
     gruppe: sommer
@@ -96,11 +96,8 @@ kategorien:
     satz: Die Skigebiete Wildhaus und Chäserrugg mit Pisten und Liften.
     bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
     info: |
-      - **Postauto:** ab Haltestelle «Wildhaus, Bären» mit der Linie 797 bis «Wildhaus, Dorf», dann mit der Linie 790 bis «Wildhaus, Lisighaus»; von dort rund 5 Minuten zu Fuss zur Talstation. Verbindungen im [SBB-Fahrplan](https://www.sbb.ch/de).
-      - **Skibus:** in der Skisaison zwischen dem Dorf und der Talstation; nächste Haltestellen sind «Hof» und «Zentrum». Mit Skipass gratis. [Fahrplan Skibus](https://www.abderhalden.net/busbetrieb/skibus).
-      - **Zu Fuss oder mit dem Auto:** vom Dorfzentrum 10 bis 15 Minuten zu Fuss; an der Talstation kostenpflichtige Parkplätze.
+      - **Zur Talstation:** mit dem Postauto bis «Wildhaus, Lisighaus» oder im Winter mit dem Skibus. Linien, Haltestellen und Parkieren stehen unter [Mobilität](/mobilitaet/).
       - **Chäserrugg:** mit der Linie 790 nach Unterwasser (Iltiosbahn) oder Alt St. Johann (Sellamattbahn).
-      - **Gästekarte:** Übernachtungsgäste in Wildhaus fahren mit dem ÖV im Obertoggenburg gratis, auch mit dem Postauto zur Talstation.
       - **Letzte Rückfahrt** von Skibus und Postauto am Abend beachten.
       - Pistenbericht, Öffnungszeiten und Skipässe: [wildhaus.ch](https://wildhaus.ch) und [chaeserrugg.ch](https://www.chaeserrugg.ch).
   - id: skitour

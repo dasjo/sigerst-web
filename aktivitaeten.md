@@ -60,7 +60,7 @@ Postauto, Skibus, myBuxi und Bergbahnen: siehe [Mobilität]({{ site.baseurl }}/m
 {% for k in kats %}{% if k.info %}
 <section class="akt-info" id="info-{{ k.id }}">
 <h3>{{ k.info_titel | default: k.name }}</h3>
-{{ k.info | markdownify }}
+{% assign intern = "](" | append: site.baseurl | append: "/" %}{{ k.info | replace: "](/", intern | markdownify }}
 <p class="akt-info-link"><a href="{{ site.baseurl }}/karte/?kategorie={{ k.id }}">{{ k.name }} auf der Karte</a></p>
 </section>
 {% endif %}{% endfor %}

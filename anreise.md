@@ -1,75 +1,47 @@
 ---
 layout: default
 title: Anreise zum Ferienhaus Sigerst
-description: So findet ihr zu unserem Ferienhaus in Wildhaus – mit ÖV oder Auto, Fussweg durchs Grüne, Gästekarte für Gratis-ÖV
+description: So findet ihr zu unserem Ferienhaus in Wildhaus – mit Zug und Bus oder mit dem Auto, und die letzten Meter zu Fuss
 ---
 
 # Anreise
 
-Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Blick ins Grüne und die umliegende Berglandschaft. Der letzte Abschnitt führt zu Fuss über einen schmalen Weg durchs Grüne: **300 Meter bergauf** von der Bushaltestelle Wildhaus Bären oder **250 Meter bergab** vom Parkplatz zum Haus. Der Weg kann Kraft kosten, dafür seid ihr dann für euch abseits vom Trubel.
+Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur. Die letzten Meter geht ihr zu Fuss: Der Weg kann Kraft kosten, dafür seid ihr dann für euch abseits vom Trubel.
 
+## Auf einen Blick
+
+- **Keine Zufahrt bis zum Haus.** Die letzten Meter führen zu Fuss über die Wiese.
+- **Mit Zug und Bus:** Haltestelle **Wildhaus, Bären**, von dort 300 Meter bergauf.
+- **Mit dem Auto:** Parkplatz rund 250 Meter oberhalb des Hauses.
+- **Adresse:** Ferienhaus Sigerst, Untere Schönenbodenstrasse 469, 9658 Wildhaus
 
 ---
 
 ## Überblick
 
-{% include karte-klein.html thema="ueberblick-auto,ueberblick-oev" link="nein" modus="anfahrt" %}
-
-Die nächsten Bahnhöfe sind **Buchs SG** im Osten und **Nesslau-Neu St. Johann** im Westen. Welcher Bus wann fährt, steht unter [Mobilität]({{ site.baseurl }}/mobilitaet/).
+{% include karte-klein.html thema="ueberblick-oev,ueberblick-auto" link="nein" modus="anfahrt" %}
 
 ---
 
-## Gut zu wissen
+## Mit Zug und Bus
 
-- **Busstation 300 m unterhalb**, Weg führt durch freies Gelände am Bach bergauf 
-- **Keine Zufahrt** direkt ans Haus – Parkplatz ca. 250 m oberhalb
-- **Fussweg ist abschüssig** und führt über die Wiese
-- **Feste Schuhe** einpacken (bei Nässe oder Schnee kann der Weg rutschig sein)
-- **Hausschuhe oder warme Socken** (im Haus der Boden kann kühl sein)
-- **Rucksack statt Koffer** (leichter zu tragen)
+Euer Ziel ist die Haltestelle **Wildhaus, Bären**. Die nächsten Bahnhöfe sind **Buchs SG** im Osten und **Nesslau-Neu St. Johann** im Westen.
 
+- **Von Osten über Buchs SG, ohne Umsteigen:** mit dem Zug nach Buchs SG, dann mit dem **Postauto 797** über Grabs und Gams direkt bis **Wildhaus, Bären**.
+- **Von Westen über Nesslau:** mit dem Zug über Wil, Rapperswil oder St. Gallen nach Wattwil und weiter bis **Nesslau-Neu St. Johann**, dann mit dem **Postauto 790** bis **Wildhaus, Dorf**. Dort auf die **Linie 797** umsteigen und bis **Bären** fahren.
 
-{% include karte-klein.html thema="anreise" %}
+[Fahrplan nach Wildhaus, Bären (SBB)](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=Wildhaus,+Bären)
 
----
-
-## Mit dem ÖV
-
-Wildhaus ist gut an den öffentlichen Verkehr angebunden. Euer Ausstiegspunkt ist die Haltestelle **Wildhaus, Bären**.
-
-Das Haus ist über Buchs SG bequem und direkt mit dem Postauto erreichbar (knapp 30 Minuten mit der Linie 797 bis Haltestelle Bären). Von Nesslau benötigt ihr 40 Minuten mit dem Bus. Von der Busstation sind es 300 Meter leicht bergauf zum Haus.
-
-### Von Osten (über Buchs SG – direkt)
-
-1. **Zug** nach **Buchs SG**
-2. **Postauto Linie 797** direkt bis Haltestelle **[Wildhaus, Bären](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=Wildhaus,+Bären)**
-3. **Zu Fuss** von der Station Bären zum Haus (ca. 10 Min) – [Fussweg auf der Karte]({{ site.baseurl }}/karte/?thema=anreise)
-
-Die Linie 797 fährt von Buchs durchs Rheintal über Grabs und den Pass nach Wildhaus und hält direkt am Bären – ohne Umsteigen.
-
-### Von Westen (über Nesslau/Wattwil)
-
-Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Johann** oder **Wattwil** anreisen. Die **Postauto-Linie 790** fährt bis **Wildhaus, Dorf** – dort müsst ihr in die **Linie 797** umsteigen, um zur Haltestelle Bären zu gelangen.
-
-
-### Links
-
-- [Mobilität vor Ort: Postauto, Skibus, myBuxi und Bergbahnen]({{ site.baseurl }}/mobilitaet/)
-- [Übersichtskarte Sigerst]({{ site.baseurl }}/karte/?thema=anreise)
-- [Fahrplan SBB → Wildhaus, Bären](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=Wildhaus,+Bären)
-- [Haltestelle Bären auf der Karte]({{ site.baseurl }}/karte/?ort=baeren)
-- **myBuxi** (auf Abruf): [mybuxi.ch/toggenburg](https://mybuxi.ch/toggenburg/) · +41 79 948 94 30
-
-
+Was vor Ort wann fährt, steht unter [Mobilität]({{ site.baseurl }}/mobilitaet/).
 
 ---
 
 ## Mit dem Auto
 
-- **Aus dem Raum Zürich / Innerschweiz:** A3 bis Reichenburg, dann Richtung Rapperswil und über den **Rickenpass** nach Wattwil, weiter durchs Toggenburg nach Wildhaus.
-- **Aus dem süddeutschen Raum:** Via Bregenz und St. Margrethen auf der A13 bis **Haag**, Ausfahrt Richtung Toggenburg/Wildhaus. Oder via Konstanz bis Wil und dann ins Toggenburg.
-
-- **Aus der Ostschweiz / St. Gallen:** St. Gallen nach Herisau und über die Wasserfluh bis Lichtensteig, oder nach Wil und ins Toggenburg.
+- **Ostschweiz, St. Gallen und Thurgau:** auf der **A1** bis **Wil**, dann über Wattwil durchs Toggenburg nach Wildhaus.
+- **Grossraum Zürich und Innerschweiz:** auf der **A3** bis **Reichenburg**, dann Richtung Rapperswil und über den **Rickenpass** nach Wattwil, weiter durchs Toggenburg.
+- **Süddeutscher Raum:** über Bregenz und St. Margrethen auf der **A13** bis **Haag**, dann über Gams nach Wildhaus. Oder über Konstanz auf der A1 bis Wil.
+- **Vorarlberg:** über **Feldkirch** nach Haag, dann über Gams nach Wildhaus.
 
 ### Parken
 
@@ -97,7 +69,17 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
   <figcaption><strong>Nicht erlaubt:</strong> Die Parkplätze, die direkt am Weg zum Haus liegen, gehören zum Nachbarshaus und dürfen nicht genutzt werden.</figcaption>
 </figure>
 
-### Fussweg zum Haus
+---
+
+## Die letzten Meter
+
+{% include karte-klein.html thema="anreise" %}
+
+### Von der Haltestelle Bären zum Haus
+
+Von der Haltestelle sind es 300 Meter bergauf, rund 10 Minuten. Der Weg führt durch freies Gelände dem Bach entlang und zuletzt über die Wiese. [Haltestelle Bären auf der Karte]({{ site.baseurl }}/karte/?ort=baeren)
+
+### Vom Parkplatz zum Haus
 
 <figure class="bild">
   <img src="{{ site.baseurl }}/assets/images/fussweg-haus.jpg" alt="Ferienhaus Sigerst – Blick vom Fussweg" loading="lazy">
@@ -109,21 +91,27 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
   <figcaption>Kurz vor den Treppen zum Nachbarhaus - quert ihr die Wiese um zum Ferienhaus zu gelangen.</figcaption>
 </figure>
 
+### Was ihr dafür einpackt
+
+- **Feste Schuhe:** Der Weg ist abschüssig und bei Nässe oder Schnee rutschig.
+- **Rucksack statt Koffer:** leichter zu tragen.
+- **Hausschuhe oder warme Socken:** Der Boden im Haus kann kühl sein.
+
+---
+
+## Angekommen
 
 <a class="foto foto-breit" href="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg"><img src="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg" alt="Eingang zum Ferienhaus Sigerst" loading="lazy"></a>
 
 **Ihr seid im Sigerst angekommen, weiter zum [Check-in]({{ site.baseurl }}/checkin/).**
 
-Weitere Infos zur Anreise und Mobilität vor Ort: [Anreise & Mobilität – Toggenburg Tourismus](https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html)
-
+**Einkaufs-Tipp:** Vor dem Check-in im **Spar Wildhaus** Lebensmittel besorgen und gleich mitnehmen. In Unterwasser gibt es zudem einen Coop.
 
 <div class="guest-only" hidden>
 <p><strong>Für private Gäste:</strong> Anleitung zur <a href="{{ site.baseurl }}/motorkarette/">Motorkarette</a>.</p>
 </div>
 
-**Einkaufs-Tipp:** Vor dem Check-in im **Spar Wildhaus** Lebensmittel besorgen und gleich mitnehmen. In Unterwasser gibt es zudem einen Coop.
-
-**Adresse:** Ferienhaus Sigerst, Untere Schönenbodenstrasse 469, 9658 Wildhaus
+Weitere Infos: [Anreise & Mobilität – Toggenburg Tourismus](https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html)
 
 ---
 

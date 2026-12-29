@@ -1,41 +1,54 @@
 ---
 layout: default
 title: Mobilität
-description: Unterwegs ohne Auto rund um das Ferienhaus Sigerst – Postauto, Skibus, myBuxi, Bergbahnen und der Bus zum Voralpsee
+description: Unterwegs rund um das Ferienhaus Sigerst – Postauto, Gästekarte, Skibus, myBuxi, Carsharing, Bergbahnen und der Bus zum Voralpsee
 ---
 
 # Mobilität
 
-Vieles rund um Wildhaus erreicht ihr ohne Auto. Hier steht, was wann fährt. Die genauen Abfahrtszeiten ändern sich, deshalb verlinken wir sie und schreiben sie nicht ab.
-
-**Ausgangspunkt** ist die Haltestelle **[Wildhaus, Bären]({{ site.baseurl }}/karte/?ort=baeren)**, rund 10 Minuten zu Fuss unterhalb des Hauses. Den Fahrplan für jede Verbindung findet ihr bei der [SBB](https://www.sbb.ch/de).
-
-**Gästekarte:** Als Übernachtungsgäste in Wildhaus fahrt ihr mit dem öffentlichen Verkehr im Obertoggenburg gratis.
+Vieles rund um Wildhaus erreicht ihr ohne Auto. Hier steht, was vor Ort fährt. Die genauen Abfahrtszeiten ändern sich, deshalb verlinken wir sie und schreiben sie nicht ab. Wie ihr nach Wildhaus kommt, steht unter [Anreise]({{ site.baseurl }}/anreise/).
 
 ---
 
-## Postauto
+## Postauto ab Haltestelle Bären
+
+Ausgangspunkt ist die Haltestelle **Wildhaus, Bären**, rund 10 Minuten zu Fuss unterhalb des Hauses.
+
+{% include karte-klein.html thema="postauto" link="nein" %}
+
+<p class="karte-legende"><span class="strich" style="background:#c99700"></span>Postauto 797 und 790. Tippt auf eine Haltestelle für mehr Infos.</p>
 
 | Linie | Strecke | Gut zu wissen |
 |---|---|---|
-| **797** | Buchs SG – Grabs – Gams – **Wildhaus, Bären** – Wildhaus, Dorf | Die direkte Linie zum Haus. Tagsüber in der Regel alle 30 Minuten. |
-| **790** | Wattwil – Nesslau – Alt St. Johann – Unterwasser – Wildhaus, Dorf | Für Unterwasser, Alt St. Johann und die Anreise von Westen. In **Wildhaus, Dorf** auf die Linie 797 umsteigen. Ab Nesslau tagsüber in der Regel alle 30 Minuten. |
+| **797** | Buchs SG – Grabs – Gams – **Wildhaus, Bären** – Wildhaus, Dorf | Die Linie fürs Haus. Tagsüber in der Regel alle 30 Minuten. |
+| **790** | Wildhaus, Dorf – Lisighaus – Unterwasser – Alt St. Johann – Nesslau – Wattwil | Für die Bergbahnen, Unterwasser und Alt St. Johann. In **Wildhaus, Dorf** zwischen 797 und 790 umsteigen. Ab Nesslau tagsüber in der Regel alle 30 Minuten. |
 
-Stand der Angaben zum Takt: Dezember 2026. Am Abend fahren weniger Kurse, bitte die letzte Rückfahrt prüfen.
+Stand der Angaben zum Takt: Dezember 2026. Am Abend fahren weniger Kurse, bitte die letzte Rückfahrt prüfen. Fahrplan: [SBB](https://www.sbb.ch/de)
+
+**Gästekarte:** Als Übernachtungsgäste in Wildhaus fahrt ihr mit dem öffentlichen Verkehr im Obertoggenburg gratis.
 
 **Velos:** Auf diesen Linien gilt von Mai bis Oktober eine Reservationspflicht für Velos. Mehr dazu bei [PostAuto](https://www.postauto.ch/de/freizeitangebote/ausflugstipps/churfirsten-linie).
 
 ---
 
-## Skibus (Winter)
+## Zu den Bergbahnen
 
-In der Skisaison fährt ein Orts- und Skibus zwischen dem Dorf und der Talstation. Die nächsten Haltestellen ab Bären sind **Hof** und **Zentrum**. Mit Skipass ist der Skibus gratis.
+- **Mit dem Postauto:** Linie 790 bis **Wildhaus, Lisighaus**, von dort rund 5 Minuten zu Fuss zu den Talstationen Oberdorf und Gamplüt. Für den Chäserrugg bis **Unterwasser**, für die Sellamatt bis **Alt St. Johann**.
+- **Mit dem Skibus (Winter):** In der Skisaison fährt ein Orts- und Skibus zwischen dem Dorf und der Talstation. Die nächsten Haltestellen ab Bären sind **Hof** und **Zentrum**. Mit Skipass ist der Skibus gratis. [Fahrplan Skibus](https://www.abderhalden.net/busbetrieb/skibus)
+- **Mit dem Auto:** Auf den Parkplätzen der Bergbahnen Wildhaus werden Gebühren erhoben. Im Winter gilt dort ein Nachtparkverbot.
 
-Fahrplan: [Abderhalden Transporte – Skibus](https://www.abderhalden.net/busbetrieb/skibus)
+Betriebszeiten und Preise der Bahnen ändern sich mit der Saison:
+
+- **Gamplüt** (ab Lisighaus): [gamplüt.ch](https://www.gamplüt.ch)
+- **Oberdorf und Gamsalp** (ab Lisighaus): [wildhaus.ch](https://wildhaus.ch)
+- **Iltios und Chäserrugg** (ab Unterwasser) sowie **Sellamatt** (ab Alt St. Johann): [chaeserrugg.ch](https://www.chaeserrugg.ch)
+- **Selunbahn** (ab Starkenbach, nur im Sommer): siehe [Karte]({{ site.baseurl }}/karte/?ort=selunbahn)
 
 ---
 
-## myBuxi (auf Abruf)
+## Auf Abruf und geteilt
+
+### myBuxi
 
 myBuxi ist ein Bus auf Bestellung in den Gemeinden Wildhaus und Nesslau. Er fährt ohne festen Fahrplan dorthin, wo keine Linie hinkommt, zum Beispiel zum Klanghaus am Schwendisee.
 
@@ -44,6 +57,13 @@ myBuxi ist ein Bus auf Bestellung in den Gemeinden Wildhaus und Nesslau. Er fäh
 - **Billette:** im Fahrzeug oder im Webshop von myBuxi. Billette des öffentlichen Verkehrs gelten laut myBuxi noch nicht.
 
 Stand der Angaben: Dezember 2026. Buchung und aktuelle Preise: [mybuxi.ch/toggenburg](https://mybuxi.ch/toggenburg/)
+
+### Carsharing
+
+In der Region gibt es zwei Carsharing-Angebote. Beide setzen eine Anmeldung voraus, sie lohnen sich also vor allem, wenn ihr schon Mitglied seid. Standorte und Fahrzeuge stehen bei den Anbietern:
+
+- [Mobility](https://www.mobility.ch)
+- [Sponti-Car](https://www.sponti-car.ch), das Angebot der Gemeinden, darunter Wildhaus-Alt St. Johann
 
 ---
 
@@ -58,20 +78,6 @@ Der Bus 412 fährt von **Grabs, Post** über den Grabserberg zum **Kurhaus Voral
 Die Daten für das laufende Jahr stehen im Fahrplan: [Bus Sarganserland Werdenberg](https://www.bsw-bus.ch) oder [SBB](https://www.sbb.ch/de).
 
 ---
-
-## Bergbahnen
-
-Betriebszeiten und Preise ändern sich mit der Saison, sie stehen bei den Bahnen:
-
-- **Gamplüt** (ab Lisighaus): [gamplüt.ch](https://www.gamplüt.ch)
-- **Oberdorf und Gamsalp** (ab Lisighaus): [wildhaus.ch](https://wildhaus.ch)
-- **Iltios und Chäserrugg** (ab Unterwasser) sowie **Sellamatt** (ab Alt St. Johann): [chaeserrugg.ch](https://www.chaeserrugg.ch)
-
----
-
-## Mit dem Auto
-
-Die Zufahrt und die Parkplätze sind auf der Seite [Anreise]({{ site.baseurl }}/anreise/) beschrieben.
 
 Weitere Infos: [Anreise & Mobilität – Toggenburg Tourismus](https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html)
 
