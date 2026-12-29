@@ -21,7 +21,6 @@ description: Hotpot im Sigerst – Vorbereitung, Anfeuern, Rückbau und Kosten
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/hotpot/hotpot-kamin.jpg"><img src="{{ site.baseurl }}/assets/images/hotpot/hotpot-kamin.jpg" alt="Kamin in der Holzhütte" loading="lazy"></a>
-  <figcaption>Kamin in der Holzhütte</figcaption>
 </figure>
 
 ## Anfeuern
@@ -35,12 +34,10 @@ description: Hotpot im Sigerst – Vorbereitung, Anfeuern, Rückbau und Kosten
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/hotpot/hotpot-anfeuern.jpg"><img src="{{ site.baseurl }}/assets/images/hotpot/hotpot-anfeuern.jpg" alt="Anzünder auf der Senkschaufel" loading="lazy"></a>
-  <figcaption>Anzünder auf der Senkschaufel</figcaption>
 </figure>
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/hotpot/hotpot-skizze.jpg"><img src="{{ site.baseurl }}/assets/images/hotpot/hotpot-skizze.jpg" alt="Skizze: Kamin aufstecken, Deckel halb schliessen, Feuer Richtung Kamin schieben" loading="lazy"></a>
-  <figcaption>Skizze: Kamin aufstecken, Deckel halb schliessen, Feuer Richtung Kamin schieben</figcaption>
 </figure>
 
 ## Rückbau
@@ -53,12 +50,10 @@ description: Hotpot im Sigerst – Vorbereitung, Anfeuern, Rückbau und Kosten
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/hotpot/hotpot-offen.jpg"><img src="{{ site.baseurl }}/assets/images/hotpot/hotpot-offen.jpg" alt="Hotpot mit aufgelegten Latten" loading="lazy"></a>
-  <figcaption>Hotpot mit aufgelegten Latten</figcaption>
 </figure>
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/hotpot/hotpot-abgedeckt.jpg"><img src="{{ site.baseurl }}/assets/images/hotpot/hotpot-abgedeckt.jpg" alt="Hotpot mit befestigter Plane" loading="lazy"></a>
-  <figcaption>Hotpot mit befestigter Plane</figcaption>
 </figure>
 
 ## Kosten
