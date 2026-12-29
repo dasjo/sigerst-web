@@ -98,7 +98,7 @@ orte:
     typ: bach
     route: false
     ab_zoom: 18
-    koordinaten: [47.200958, 9.370415]  # Bachlauf aus OpenStreetMap, Punkt westlich des Hotpots
+    koordinaten: [47.201352, 9.370875]  # Bachlauf (swisstopo Gewässernetz) auf der Höhe des Hauses, 1013 m
     text: "Natürlicher Bach am Rand des Grundstücks, zum Spielen und Abkühlen an warmen Tagen."
 
   - id: linde

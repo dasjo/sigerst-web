@@ -809,6 +809,14 @@ body_class: karte-fullscreen
       });
     }
     themaBoxen.forEach(function (c) { c.addEventListener("change", anwendenThemen); });
+    // Die Orte ums Haus erscheinen erst ab Zoom 18: beim Einschalten direkt zum Haus fliegen.
+    var HAUS_GRENZEN = [[47.20083, 9.37035], [47.20140, 9.37118]];
+    themaBoxen.forEach(function (c) {
+      if (c.value !== "haus") return;
+      c.addEventListener("change", function () {
+        if (c.checked && map.getZoom() < 18) flug(L.latLngBounds(HAUS_GRENZEN), { padding: [60, 60], maxZoom: 19 });
+      });
+    });
 
     // «Orte» ist wie Sommer und Winter ein eigener Modus: Ein Klick auf den Namen zeigt
     // nur die Orte (Sommer und Winter sind dann abgewählt), der Pfeil öffnet bloss die Auswahl.
@@ -852,7 +860,8 @@ body_class: karte-fullscreen
         anwendenThemen();
       } else {
         var grenzen = orte.grenzen(wunschThemen);
-        if (grenzen.isValid()) map.fitBounds(grenzen, { padding: [60, 60], maxZoom: 17 });
+        if (wunschThemen.length === 1 && wunschThemen[0] === "haus") { map.fitBounds(HAUS_GRENZEN, { padding: [60, 60], maxZoom: 19 }); orte.aktualisiere(); }
+        else if (grenzen.isValid()) map.fitBounds(grenzen, { padding: [60, 60], maxZoom: 17 });
       }
     }
 

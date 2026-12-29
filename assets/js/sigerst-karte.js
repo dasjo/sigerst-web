@@ -113,7 +113,7 @@
           (o.route !== false ? '<a href="' + routeLink(o.koordinaten) + '" target="_blank" rel="noopener">Route hierhin</a>' : "") +
           "</p>" : "") + "</div>";
       var m = L.marker(o.koordinaten, { icon: icon, title: o.name, zIndexOffset: o.typ === "haus" ? 1000 : 500 }).bindPopup(html);
-      if (o.ab_zoom) naheOrte.push({ m: m, thema: o.thema, ab: o.ab_zoom });
+      if (o.ab_zoom && !(opts && opts.immerNah)) naheOrte.push({ m: m, thema: o.thema, ab: o.ab_zoom }); // immerNah: Nahansicht, alles zeigen
       else m.addTo(gruppe(o.thema));
       marker[o.id] = { marker: m, thema: o.thema, ab: o.ab_zoom || 0 };
     });
@@ -165,13 +165,13 @@
     var map = L.map(el, { scrollWheelZoom: false });
     var nah = opts.ansicht === "haus"; // Nahansicht des Hauses auf dem Luftbild
     hintergrund(map, { position: "topright", start: nah ? "luft" : null });
-    var o = orte(map, daten, { baseurl: opts.baseurl });
+    var o = orte(map, daten, { baseurl: opts.baseurl, immerNah: nah });
     var themen = opts.themen || [];
     themen.forEach(function (t) { o.zeige(t, true); });
     var b = o.grenzen(themen);
     function einpassen() {
       map.invalidateSize();
-      if (nah) { map.fitBounds([[47.20083, 9.37035], [47.20112, 9.37118]], { padding: [24, 24], maxZoom: 20, animate: false }); o.aktualisiere(); return; }
+      if (nah) { map.fitBounds([[47.20083, 9.37035], [47.20140, 9.37118]], { padding: [24, 24], maxZoom: 20, animate: false }); o.aktualisiere(); return; }
       if (b.isValid()) map.fitBounds(b, { padding: [30, 30], maxZoom: 17 });
       else map.setView([47.201, 9.3709], 16);
     }
