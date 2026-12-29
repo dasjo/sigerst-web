@@ -755,6 +755,8 @@ label.ist-leer { opacity: 0.5; }
 .kat-info { margin: 0; padding: 0.5rem 0.9rem; font-size: 0.9rem; border-bottom: 1px solid #e2e2dc; }
 
 /* Anfahrt im Überblick */
-.ort-marker.ort-bahn, .ort-marker.ort-auto { background: #fff; font-size: 17px; }
+.ort-marker.ort-bahn { background: #d0021b; color: #fff; }
+.ort-marker.ort-auto { background: #1f5f8b; color: #fff; }
+.ort-marker.ort-bahn svg, .ort-marker.ort-auto svg { display: block; }
 .karte-legende { font-size: 0.9rem; color: var(--color-muted, #666); margin-top: 0.3rem; }
 .karte-legende .strich { display: inline-block; width: 1.6em; height: 4px; border-radius: 2px; vertical-align: middle; margin-right: 0.3em; }
