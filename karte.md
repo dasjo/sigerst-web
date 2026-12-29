@@ -630,6 +630,13 @@ body_class: karte-fullscreen
 
     // Startausschnitt: die Umgebung des Hauses, nicht alle Touren der Region.
     map.setView([47.2, 9.345], 12);
+    // Die Liste liegt links über der Karte: den Ausschnitt um die halbe Breite
+    // der Liste nach rechts schieben, damit er in der sichtbaren Fläche zentriert ist.
+    if (istDesktopFloating()) {
+      var sb = document.getElementById("karte-sidebar");
+      var verdeckt = sb ? sb.getBoundingClientRect().right - map.getContainer().getBoundingClientRect().left : 0;
+      if (verdeckt > 0) map.panBy([-verdeckt / 2, 0], { animate: false });
+    }
 
     // Nach Layout-Änderungen (Fenstergrösse, Wechsel Desktop/Mobile-Breakpoint)
     // muss Leaflet die Kartengrösse neu vermessen, sonst bleiben Kacheln
