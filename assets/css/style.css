@@ -735,3 +735,5 @@ label.ist-leer { opacity: 0.5; }
 .lokal-karte h3 { margin: 0 0 0.3rem; font-size: 1.05rem; }
 .lokal-karte p { margin: 0.3rem 0 0; font-size: 0.95rem; }
 .lokal-karte .lokal-links { font-size: 0.9rem; }
+.lokal-karte h3 a { color: inherit; text-decoration: none; }
+.lokal-karte h3 a:hover { text-decoration: underline; }
