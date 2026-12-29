@@ -24,7 +24,7 @@ body_class: karte-fullscreen
           <legend>Kategorie</legend>
           {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
           {% for k in kategorien %}
-          <label><input type="checkbox" class="filter-kat" value="{{ k }}" checked> {{ k | capitalize }}</label>
+          <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize }}</label>
           {% endfor %}
         </fieldset>
       </div>
@@ -577,7 +577,7 @@ body_class: karte-fullscreen
       eintraege.forEach(function (e) {
         var a = e.data;
         var sichtbar =
-          aktiveKategorien.indexOf(a.kategorie) !== -1 &&
+          (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
           (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&
           (monat === 0 || (a.saison_monate || []).indexOf(monat) !== -1);
 
@@ -605,13 +605,13 @@ body_class: karte-fullscreen
       aktualisierePillCounts();
     }
 
-    // Zeigt im Pill-Button an, wie stark ein Filter vom Standard ("alles an")
-    // abweicht, z.B. "Kategorie (3)" wenn nur 3 von 6 Kategorien aktiv sind.
+    // Zeigt im Pill-Button an, wie stark ein Filter vom Standard (kein Filter)
+    // abweicht, z.B. "Kategorie (2)" bei 2 gewählten. Keine Auswahl = alle Kategorien.
     var monatsnamenPill = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
     function aktualisierePillCounts() {
       var kategorieCount = document.getElementById("pill-count-kategorie");
       var aktiveKategorien = katCheckboxen.filter(function (c) { return c.checked; });
-      kategorieCount.textContent = aktiveKategorien.length < katCheckboxen.length ? "(" + aktiveKategorien.length + ")" : "";
+      kategorieCount.textContent = aktiveKategorien.length > 0 ? "(" + aktiveKategorien.length + ")" : "";
 
       var schwierigkeitCount = document.getElementById("pill-count-schwierigkeit");
       var schwierigkeit = schwierigkeitRadios.filter(function (r) { return r.checked; })[0].value;
