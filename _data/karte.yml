@@ -1,5 +1,5 @@
 # Orte und Wege für die Sigerst-Karte (Seite /karte/ und eingebettete Ausschnitte).
-# thema: anreise | haus  ·  typ: haus | parkplatz | verboten | bus | info | abfall | recycling | ausflug
+# thema: anreise | haus  ·  typ: haus | parkplatz | verboten | bus | info | abfall | recycling | hotpot | holz | ausflug
 # Koordinaten aus der früheren Google-My-Maps-Karte «Sigerst Wildhaus» übernommen (29.12.2026).
 orte:
   - id: haus
@@ -58,6 +58,24 @@ orte:
     route: false
     koordinaten: [47.19969, 9.37062]
     text: "Von der Haltestelle Bären folgt ihr der Strasse bis kurz vor den Bauernhof. Dort geht ihr rechts der Wiese entlang und folgt dem Weg am Bach bis hoch zum Haus."
+  - id: hotpot
+    name: Hotpot
+    thema: haus
+    typ: hotpot
+    route: false
+    versatz: [-20, 10]  # Pixel; liegt nur rund 13 m vom Haus-Symbol entfernt
+    koordinaten: [47.200956, 9.370732]  # aus dem Luftbild swisstopo abgelesen
+    text: "Unterhalb des Hauses, links. Vorbereitung, Anfeuern und Rückbau sind auf der Hotpot-Seite beschrieben."
+    link: /hotpot/
+  - id: holzschuppen
+    name: "Holzschuppen (mit Solarthermie)"
+    thema: haus
+    typ: holz
+    route: false
+    versatz: [20, 14]  # Pixel; liegt nur rund 16 m vom Haus-Symbol entfernt
+    koordinaten: [47.200882, 9.371013]  # aus dem Luftbild swisstopo abgelesen
+    text: "Unterhalb des Hauses, rechts. Das trockene Brennholz liegt im rechten Abschnitt."
+    link: /heizung/
   - id: molok
     name: "Molok (Hauskehricht)"
     thema: haus
