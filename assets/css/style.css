@@ -682,7 +682,15 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
   border: 3px solid #fff; box-shadow: 0 0 0 1.5px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.5);
 }
 .ort-marker.ort-haus { background: #2d5a27; font-size: 18px; }
-.ort-marker.ort-verboten { background: #c0392b; }
+/* Parkverbot: P im roten Ring, rot durchgestrichen */
+.ort-marker.ort-verboten {
+  position: relative; background: #fff; color: #1f3f6b; border-color: #c0392b;
+  box-shadow: 0 0 0 1.5px #fff, 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+.ort-marker.ort-verboten::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 3px; height: 100%;
+  background: #c0392b; transform: translate(-50%, -50%) rotate(-45deg);
+}
 .ort-marker.ort-bus { background: #f2b600; color: #222; }
 .ort-marker.ort-info { background: #555; }
 .ort-marker.ort-entsorgung { background: #6b4c3a; }

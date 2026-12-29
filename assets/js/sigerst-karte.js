@@ -5,7 +5,7 @@
   var QUELLE_ST = '&copy; <a href="https://www.swisstopo.admin.ch/">swisstopo</a>';
   var QUELLE_OSM = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende';
   var WINTERMONATE = [12, 1, 2, 3];
-  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "✕", bus: "H", info: "i", entsorgung: "♻", ausflug: "★", essen: "E", laden: "L" };
+  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "P", bus: "H", info: "i", entsorgung: "♻", ausflug: "★", essen: "E", laden: "L" };
   var THEMA_FARBE = { anreise: "#1f5f8b", haus: "#6b4c3a" };
 
   function esc(s) {
