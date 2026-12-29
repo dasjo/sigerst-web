@@ -255,11 +255,18 @@ body_class: karte-fullscreen
     // Auf Desktop schwebt die Liste über der linken Kartenhälfte – ohne
     // asymmetrisches Padding würde fitBounds Touren dort hinter der Liste
     // "verstecken". Auf Mobile (gestapeltes Layout) reicht symmetrisches Padding.
+    // Sanfter, schneller Flug zur neuen Tour statt hartem Sprung.
+    var RUHIG = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function flug(bounds, opt) {
+      if (RUHIG) { map.fitBounds(bounds, opt); return; }
+      opt.duration = 0.7;
+      map.flyToBounds(bounds, opt);
+    }
     function fitBoundsMitPadding(bounds) {
       if (istDesktopFloating()) {
-        map.fitBounds(bounds, { paddingTopLeft: [420, 40], paddingBottomRight: [40, 40] });
+        flug(bounds, { paddingTopLeft: [420, 40], paddingBottomRight: [40, 40] });
       } else {
-        map.fitBounds(bounds, { padding: [40, 40] });
+        flug(bounds, { padding: [40, 40] });
       }
     }
 
@@ -270,7 +277,7 @@ body_class: karte-fullscreen
         fitBoundsMitPadding(L.latLngBounds(eintrag.trkpts));
       } else if (eintrag.data.start_koordinaten) {
         // Nur ein Punkt: nah heran, drei Stufen unter dem Maximum (19).
-        map.setView(eintrag.data.start_koordinaten, 16, { animate: true });
+        if (RUHIG) map.setView(eintrag.data.start_koordinaten, 16); else map.flyTo(eintrag.data.start_koordinaten, 16, { duration: 0.7 });
       }
     }
 
