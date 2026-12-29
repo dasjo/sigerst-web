@@ -1,6 +1,11 @@
 <dialog class="lightbox" aria-label="Bild in gross">
   <button type="button" class="lightbox-close" aria-label="Schliessen">&times;</button>
-  <img alt="">
+  <figure>
+    <img alt="">
+    <figcaption aria-live="polite"></figcaption>
+  </figure>
+  <button type="button" class="lightbox-nav lightbox-prev" aria-label="Vorheriges Bild">&#8249;</button>
+  <button type="button" class="lightbox-nav lightbox-next" aria-label="Nächstes Bild">&#8250;</button>
 </dialog>
 <script>
   (function () {
@@ -10,9 +15,23 @@
     var big = box.querySelector('img');
     var isImage = /\.(jpe?g|png|gif|webp|svg)(\?.*)?$/i;
 
-    function open(src, alt) {
-      big.src = src;
-      big.alt = alt;
+    var caption = box.querySelector('figcaption');
+    var prev = box.querySelector('.lightbox-prev');
+    var next = box.querySelector('.lightbox-next');
+    var items = [];
+    var current = 0;
+
+    function show(i) {
+      current = (i + items.length) % items.length;
+      var item = items[current];
+      big.src = item.src;
+      big.alt = item.alt;
+      caption.textContent = item.alt;
+    }
+
+    function open(i) {
+      show(i);
+      prev.hidden = next.hidden = items.length < 2;
       box.showModal();
       document.documentElement.style.overflow = 'hidden';
     }
@@ -30,15 +49,37 @@
           if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); img.click(); }
         });
       }
+      var index = items.push({ src: link ? link.href : img.currentSrc || img.src, alt: img.alt }) - 1;
       target.addEventListener('click', function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey) return;
         e.preventDefault();
-        open(link ? link.href : img.currentSrc || img.src, img.alt);
+        open(index);
       });
     });
 
-    // Klick auf das Kreuz, das Bild oder den Hintergrund schliesst; Esc macht der Browser
-    box.addEventListener('click', function () { box.close(); });
+    prev.addEventListener('click', function () { show(current - 1); });
+    next.addEventListener('click', function () { show(current + 1); });
+    box.addEventListener('keydown', function (e) {
+      if (items.length < 2) return;
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(current - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(current + 1); }
+    });
+
+    // Wischen auf dem Handy
+    var startX = null;
+    box.addEventListener('touchstart', function (e) {
+      startX = e.touches.length === 1 ? e.touches[0].clientX : null;
+    }, { passive: true });
+    box.addEventListener('touchend', function (e) {
+      if (startX === null || items.length < 2) return;
+      var dx = e.changedTouches[0].clientX - startX;
+      startX = null;
+      if (Math.abs(dx) > 50) show(current + (dx < 0 ? 1 : -1));
+    });
+
+    // Kreuz oder Hintergrund schliesst; Esc macht der Browser
+    box.querySelector('.lightbox-close').addEventListener('click', function () { box.close(); });
+    box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
     box.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
   })();
 </script>

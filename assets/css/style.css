@@ -666,5 +666,11 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 .zoomable { cursor: zoom-in; }
 .lightbox { border: 0; padding: 0; background: transparent; max-width: 100vw; max-height: 100vh; overflow: visible; }
 .lightbox::backdrop { background: rgba(0, 0, 0, 0.88); }
-.lightbox img { display: block; max-width: 94vw; max-height: 90vh; width: auto; height: auto; cursor: zoom-out; }
+.lightbox figure { margin: 0; text-align: center; }
+.lightbox img { display: block; margin: 0 auto; max-width: 94vw; max-height: 82vh; width: auto; height: auto; }
+.lightbox figcaption { margin-top: 0.6rem; max-width: 94vw; color: #fff; font-size: 0.95rem; }
+.lightbox-nav { position: fixed; top: 50%; transform: translateY(-50%); width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.9); color: #222; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.lightbox-nav[hidden] { display: none; }
+.lightbox-prev { left: 0.5rem; }
+.lightbox-next { right: 0.5rem; }
 .lightbox-close { position: fixed; top: 0.75rem; right: 0.75rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: #fff; color: #222; font-size: 1.8rem; line-height: 1; cursor: pointer; }
