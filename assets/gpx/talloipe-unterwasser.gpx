@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sigerst-web" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><desc>© OpenStreetMap-Mitwirkende (ODbL)</desc></metadata>
+  <trk><name>talloipe-unterwasser</name>
+  <trkseg>
+    <trkpt lat="47.19495" lon="9.30127"/>
+    <trkpt lat="47.19493" lon="9.30132"/>
+  </trkseg>
+  <trkseg>
+    <trkpt lat="47.19493" lon="9.30132"/>
+    <trkpt lat="47.19427" lon="9.30052"/>
+    <trkpt lat="47.19413" lon="9.30055"/>
+    <trkpt lat="47.19401" lon="9.30077"/>
+    <trkpt lat="47.19398" lon="9.30104"/>
+    <trkpt lat="47.19427" lon="9.30172"/>
+    <trkpt lat="47.19441" lon="9.30261"/>
+    <trkpt lat="47.19467" lon="9.30306"/>
+    <trkpt lat="47.19472" lon="9.30362"/>
+    <trkpt lat="47.19462" lon="9.30402"/>
+    <trkpt lat="47.19383" lon="9.30522"/>
+    <trkpt lat="47.19388" lon="9.30572"/>
+    <trkpt lat="47.19418" lon="9.30595"/>
+    <trkpt lat="47.19472" lon="9.30669"/>
+    <trkpt lat="47.19517" lon="9.30708"/>
+    <trkpt lat="47.19505" lon="9.30787"/>
+    <trkpt lat="47.19526" lon="9.30799"/>
+    <trkpt lat="47.19544" lon="9.30781"/>
+    <trkpt lat="47.19550" lon="9.30722"/>
+    <trkpt lat="47.19541" lon="9.30674"/>
+    <trkpt lat="47.19545" lon="9.30610"/>
+    <trkpt lat="47.19581" lon="9.30517"/>
+    <trkpt lat="47.19574" lon="9.30414"/>
+    <trkpt lat="47.19561" lon="9.30354"/>
+    <trkpt lat="47.19575" lon="9.30278"/>
+    <trkpt lat="47.19567" lon="9.30236"/>
+    <trkpt lat="47.19532" lon="9.30200"/>
+    <trkpt lat="47.19493" lon="9.30132"/>
+  </trkseg>
+  <trkseg>
+    <trkpt lat="47.19252" lon="9.28211"/>
+    <trkpt lat="47.19249" lon="9.28222"/>
+    <trkpt lat="47.19367" lon="9.28550"/>
+    <trkpt lat="47.19367" lon="9.28586"/>
+    <trkpt lat="47.19350" lon="9.28648"/>
+    <trkpt lat="47.19353" lon="9.28663"/>
+    <trkpt lat="47.19367" lon="9.28667"/>
+  </trkseg>
+  <trkseg>
+    <trkpt lat="47.19367" lon="9.28667"/>
+    <trkpt lat="47.19377" lon="9.28665"/>
+    <trkpt lat="47.19413" lon="9.28738"/>
+    <trkpt lat="47.19432" lon="9.28854"/>
+    <trkpt lat="47.19443" lon="9.29024"/>
+    <trkpt lat="47.19407" lon="9.29213"/>
+    <trkpt lat="47.19410" lon="9.29256"/>
+    <trkpt lat="47.19455" lon="9.29330"/>
+    <trkpt lat="47.19464" lon="9.29376"/>
+    <trkpt lat="47.19460" lon="9.29480"/>
+    <trkpt lat="47.19467" lon="9.29568"/>
+    <trkpt lat="47.19445" lon="9.29699"/>
+    <trkpt lat="47.19479" lon="9.29864"/>
+    <trkpt lat="47.19496" lon="9.29998"/>
+    <trkpt lat="47.19510" lon="9.30039"/>
+    <trkpt lat="47.19501" lon="9.30109"/>
+  </trkseg>
+  <trkseg>
+    <trkpt lat="47.19413" lon="9.28738"/>
+    <trkpt lat="47.19423" lon="9.28719"/>
+    <trkpt lat="47.19436" lon="9.28719"/>
+    <trkpt lat="47.19482" lon="9.28831"/>
+    <trkpt lat="47.19482" lon="9.28872"/>
+    <trkpt lat="47.19457" lon="9.28948"/>
+    <trkpt lat="47.19461" lon="9.28993"/>
+    <trkpt lat="47.19472" lon="9.29012"/>
+    <trkpt lat="47.19534" lon="9.29048"/>
+    <trkpt lat="47.19563" lon="9.29150"/>
+    <trkpt lat="47.19548" lon="9.29190"/>
+    <trkpt lat="47.19485" lon="9.29277"/>
+    <trkpt lat="47.19489" lon="9.29335"/>
+    <trkpt lat="47.19478" lon="9.29409"/>
+    <trkpt lat="47.19529" lon="9.29653"/>
+    <trkpt lat="47.19557" lon="9.29714"/>
+    <trkpt lat="47.19554" lon="9.29777"/>
+    <trkpt lat="47.19598" lon="9.29841"/>
+    <trkpt lat="47.19601" lon="9.29880"/>
+    <trkpt lat="47.19587" lon="9.29919"/>
+    <trkpt lat="47.19585" lon="9.29961"/>
+    <trkpt lat="47.19625" lon="9.30183"/>
+    <trkpt lat="47.19620" lon="9.30207"/>
+    <trkpt lat="47.19595" lon="9.30218"/>
+    <trkpt lat="47.19554" lon="9.30185"/>
+    <trkpt lat="47.19548" lon="9.30150"/>
+    <trkpt lat="47.19570" lon="9.30024"/>
+    <trkpt lat="47.19558" lon="9.29999"/>
+    <trkpt lat="47.19537" lon="9.30014"/>
+    <trkpt lat="47.19501" lon="9.30103"/>
+  </trkseg>
+  <trkseg>
+    <trkpt lat="47.19501" lon="9.30109"/>
+    <trkpt lat="47.19495" lon="9.30127"/>
+  </trkseg>
+  </trk>
+</gpx>

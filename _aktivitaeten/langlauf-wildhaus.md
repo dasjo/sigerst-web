@@ -7,7 +7,8 @@ schwierigkeit:
 saison:
   monate: [12, 1, 2, 3]
   hinweis: "Je nach Schneelage und Betrieb"
-gpx: null
+gpx: /assets/gpx/langlauf-wildhaus.gpx
+gpx_quelle: "© OpenStreetMap-Mitwirkende (ODbL), ungefährer Verlauf"
 start:
   name: Wildhaus Dorf
   koordinaten: [47.20082, 9.33991]

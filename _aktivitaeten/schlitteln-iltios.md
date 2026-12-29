@@ -7,7 +7,8 @@ schwierigkeit:
 saison:
   monate: [12, 1, 2, 3]
   hinweis: "Je nach Schneelage und Betrieb"
-gpx: null
+gpx: /assets/gpx/schlitteln-iltios.gpx
+gpx_quelle: "© OpenStreetMap-Mitwirkende (ODbL), ungefährer Verlauf"
 start:
   name: Unterwasser (Bahn zum Iltios)
   koordinaten: [47.19952, 9.30796]

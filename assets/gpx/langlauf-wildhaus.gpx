@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sigerst-web" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><desc>© OpenStreetMap-Mitwirkende (ODbL)</desc></metadata>
+  <trk><name>langlauf-wildhaus</name>
+  <trkseg>
+    <trkpt lat="47.20006" lon="9.34769"/>
+    <trkpt lat="47.20010" lon="9.34815"/>
+    <trkpt lat="47.19974" lon="9.34871"/>
+    <trkpt lat="47.19988" lon="9.34945"/>
+    <trkpt lat="47.19976" lon="9.35005"/>
+    <trkpt lat="47.19939" lon="9.35057"/>
+    <trkpt lat="47.19936" lon="9.35178"/>
+    <trkpt lat="47.19900" lon="9.35315"/>
+    <trkpt lat="47.19899" lon="9.35386"/>
+    <trkpt lat="47.19888" lon="9.35467"/>
+    <trkpt lat="47.19862" lon="9.35568"/>
+    <trkpt lat="47.19835" lon="9.35589"/>
+    <trkpt lat="47.19800" lon="9.35562"/>
+    <trkpt lat="47.19774" lon="9.35489"/>
+    <trkpt lat="47.19780" lon="9.35466"/>
+    <trkpt lat="47.19838" lon="9.35396"/>
+    <trkpt lat="47.19838" lon="9.35358"/>
+    <trkpt lat="47.19821" lon="9.35303"/>
+    <trkpt lat="47.19863" lon="9.35255"/>
+    <trkpt lat="47.19877" lon="9.35212"/>
+    <trkpt lat="47.19888" lon="9.35043"/>
+    <trkpt lat="47.19882" lon="9.34994"/>
+    <trkpt lat="47.19849" lon="9.34953"/>
+    <trkpt lat="47.19822" lon="9.34966"/>
+    <trkpt lat="47.19814" lon="9.35002"/>
+    <trkpt lat="47.19834" lon="9.35131"/>
+    <trkpt lat="47.19834" lon="9.35172"/>
+    <trkpt lat="47.19821" lon="9.35207"/>
+    <trkpt lat="47.19727" lon="9.35324"/>
+    <trkpt lat="47.19701" lon="9.35456"/>
+    <trkpt lat="47.19687" lon="9.35459"/>
+    <trkpt lat="47.19680" lon="9.35430"/>
+    <trkpt lat="47.19680" lon="9.35359"/>
+    <trkpt lat="47.19699" lon="9.35239"/>
+    <trkpt lat="47.19694" lon="9.35171"/>
+    <trkpt lat="47.19721" lon="9.35126"/>
+    <trkpt lat="47.19751" lon="9.35008"/>
+    <trkpt lat="47.19778" lon="9.34956"/>
+    <trkpt lat="47.19767" lon="9.34847"/>
+    <trkpt lat="47.19779" lon="9.34803"/>
+    <trkpt lat="47.19801" lon="9.34795"/>
+    <trkpt lat="47.19824" lon="9.34812"/>
+    <trkpt lat="47.19831" lon="9.34838"/>
+    <trkpt lat="47.19826" lon="9.34904"/>
+    <trkpt lat="47.19843" lon="9.34917"/>
+    <trkpt lat="47.19862" lon="9.34904"/>
+    <trkpt lat="47.19874" lon="9.34824"/>
+    <trkpt lat="47.19896" lon="9.34819"/>
+    <trkpt lat="47.19925" lon="9.34855"/>
+    <trkpt lat="47.19942" lon="9.34857"/>
+    <trkpt lat="47.19957" lon="9.34829"/>
+    <trkpt lat="47.19965" lon="9.34763"/>
+    <trkpt lat="47.19987" lon="9.34754"/>
+    <trkpt lat="47.20006" lon="9.34769"/>
+  </trkseg>
+  <trkseg>
+    <trkpt lat="47.20044" lon="9.34832"/>
+    <trkpt lat="47.19893" lon="9.35556"/>
+    <trkpt lat="47.19897" lon="9.35617"/>
+    <trkpt lat="47.19919" lon="9.35638"/>
+    <trkpt lat="47.19932" lon="9.35639"/>
+    <trkpt lat="47.19951" lon="9.35611"/>
+    <trkpt lat="47.20044" lon="9.35245"/>
+    <trkpt lat="47.20116" lon="9.35026"/>
+    <trkpt lat="47.20119" lon="9.34922"/>
+    <trkpt lat="47.20093" lon="9.34791"/>
+    <trkpt lat="47.20080" lon="9.34766"/>
+    <trkpt lat="47.20058" lon="9.34761"/>
+    <trkpt lat="47.20049" lon="9.34776"/>
+    <trkpt lat="47.20044" lon="9.34832"/>
+  </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sigerst-web" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><desc>© OpenStreetMap-Mitwirkende (ODbL)</desc></metadata>
+  <trk><name>schlitteln-iltios</name>
+  <trkseg>
+    <trkpt lat="47.18481" lon="9.31251"/>
+    <trkpt lat="47.18491" lon="9.31356"/>
+    <trkpt lat="47.18516" lon="9.31434"/>
+    <trkpt lat="47.18573" lon="9.31524"/>
+    <trkpt lat="47.18641" lon="9.31605"/>
+    <trkpt lat="47.18727" lon="9.31652"/>
+    <trkpt lat="47.18839" lon="9.31649"/>
+    <trkpt lat="47.18874" lon="9.31662"/>
+    <trkpt lat="47.18923" lon="9.31645"/>
+    <trkpt lat="47.18999" lon="9.31580"/>
+    <trkpt lat="47.19031" lon="9.31568"/>
+    <trkpt lat="47.19196" lon="9.31621"/>
+    <trkpt lat="47.19300" lon="9.31603"/>
+    <trkpt lat="47.19340" lon="9.31580"/>
+    <trkpt lat="47.19466" lon="9.31436"/>
+    <trkpt lat="47.19501" lon="9.31386"/>
+    <trkpt lat="47.19519" lon="9.31345"/>
+  </trkseg>
+  </trk>
+</gpx>
