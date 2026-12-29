@@ -11,9 +11,6 @@ body_class: karte-fullscreen
     <div class="karte-sidebar-scroll">
       <ul class="aktivitaeten-liste" id="aktivitaeten-liste"></ul>
     </div>
-    <div class="karte-sidebar-footer">
-      <div class="map-legend" id="map-legend"></div>
-    </div>
   </aside>
 
   <div class="filter-pills" id="filter-pills">
@@ -547,15 +544,6 @@ body_class: karte-fullscreen
       map.invalidateSize();
       schliesseAllePills();
     });
-
-    // Legende
-    var kategorienImEinsatz = Array.from(new Set(DATA.map(function (a) { return a.kategorie; }))).sort();
-    var legendEl = document.getElementById("map-legend");
-    legendEl.innerHTML = kategorienImEinsatz
-      .map(function (k) {
-        return '<span><span class="dot" style="background:' + farbe(k) + ';"></span>' + k.charAt(0).toUpperCase() + k.slice(1) + "</span>";
-      })
-      .join("");
 
     // Filter
     var katCheckboxen = Array.prototype.slice.call(document.querySelectorAll(".filter-kat"));

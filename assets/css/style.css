@@ -343,25 +343,6 @@ body.karte-fullscreen .wrap--wide { max-width: none; padding: 0; margin: 0; }
   background: #fff;
 }
 
-/* Legende lebt im Footer der schwebenden Liste statt frei über der Karte zu
-   schweben – sonst liegt sie (unten links, wie die Liste selbst) genau unter
-   der Liste und wäre nie sichtbar. */
-.map-legend {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 0.9rem;
-  font-size: 0.8rem;
-  color: var(--color-muted);
-  margin-bottom: 0.6rem;
-}
-.map-legend .dot {
-  display: inline-block;
-  width: 0.65rem;
-  height: 0.65rem;
-  border-radius: 50%;
-  margin-right: 0.3rem;
-  vertical-align: middle;
-}
 .karte-sidebar .aktivitaeten-liste {
   list-style: none;
   padding: 0;
