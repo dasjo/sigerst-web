@@ -1,6 +1,6 @@
 ---
 title: Schlittelweg Gamplüt – Wildhaus
-kategorie: weitere
+kategorie: schlitteln
 schwierigkeit:
   skala: keine
   einfach: leicht

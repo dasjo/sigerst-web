@@ -31,6 +31,10 @@ Rund um das Ferienhaus Sigerst gibt es das ganze Jahr viel zu erleben. Hier die 
     <a href="{{ site.baseurl }}/kulinarik/">Kulinarik</a>
     <p>Toggenburger Spezialitäten, Restaurants, Berggasthöfe und regionale Produkte.</p>
   </li>
+  <li>
+    <a href="https://toggenburg.swiss/de/aktuelles/veranstaltungskalender.html" target="_blank" rel="noopener">Veranstaltungen</a>
+    <p>Konzerte, Feste, Märkte und mehr: der Veranstaltungskalender von Toggenburg Tourismus.</p>
+  </li>
 </ul>
 
 <p><a href="{{ site.baseurl }}/">← Zurück zur Startseite</a></p>

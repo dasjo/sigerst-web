@@ -20,7 +20,7 @@ body_class: karte-fullscreen
         <fieldset class="filter-saison" data-saison="sommer">
           <legend>Sommer</legend>
           {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
-          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == false %}
+          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,schlitteln,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == false %}
           <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize }}</label>{% endif %}{% endfor %}
         </fieldset>
         <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
@@ -33,7 +33,7 @@ body_class: karte-fullscreen
         <fieldset class="filter-saison" data-saison="winter">
           <legend>Winter</legend>
           {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
-          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == true or k == "huette" or k == "wandern" %}
+          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,schlitteln,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == true or k == "huette" or k == "wandern" %}
           <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize }}</label>{% endif %}{% endfor %}
         </fieldset>
         <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
@@ -118,6 +118,7 @@ body_class: karte-fullscreen
     langlauf: "#0f8b8d",
     winterwanderung: "#5b7fbf",
     weitere: "#777777",
+    schlitteln: "#c2571a",
     kulinarik: "#a3752c"
   };
   function farbe(kat) { return FARBEN[kat] || "#555"; }

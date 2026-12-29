@@ -73,7 +73,7 @@ layout: default
     var BASEURL = {{ site.baseurl | jsonify }};
     var GPX = {{ page.gpx | jsonify }};
     var START = {{ page.start.koordinaten | jsonify }};
-    var FARBEN = { wandern: "#2d5a27", klettern: "#b8562f", baden: "#1f6f8b", bike: "#7a4fa0", skitour: "#3a6ea5", skifahren: "#c0392b", langlauf: "#0f8b8d", winterwanderung: "#5b7fbf", weitere: "#777777", kulinarik: "#a3752c" };
+    var FARBEN = { wandern: "#2d5a27", klettern: "#b8562f", baden: "#1f6f8b", bike: "#7a4fa0", skitour: "#3a6ea5", skifahren: "#c0392b", langlauf: "#0f8b8d", winterwanderung: "#5b7fbf", weitere: "#777777", schlitteln: "#c2571a", huette: "#6b4c3a", kulinarik: "#a3752c" };
     var farbe = FARBEN[{{ page.kategorie | jsonify }}] || "#555";
 
     function init() {
