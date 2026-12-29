@@ -10,7 +10,7 @@ description: So heizt ihr das Ferienhaus Sigerst – Schwedenofen, Elektroöfen 
 
 - Die **Solaranlage** heizt das Wasser, den Küchenboden sowie den Boden im Eingangsbereich und im Bad
 - Der **Schwedenofen** in der Stube ist die Hauptheizung; er wärmt auch den Küchenboden und das Bad
-- Alle Zimmer haben **Elektroöfen**, auch das Bad
+- Alle Zimmer und das untere Bad haben **Elektroöfen**
 
 ## Schwedenofen
 

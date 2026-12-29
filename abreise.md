@@ -25,7 +25,7 @@ Wir hoffen, ihr hattet eine schöne Zeit im Sigerst! Damit die Abreise reibungsl
 ### 2. Stock
 
 - **Heizung im oberen Zimmer links:** ausschalten und Thermostat auf **Stufe 4** drehen
-- **Elektroöfen:** alle ausschalten und ausstecken (auch den im Bad)
+- **Elektroöfen:** alle ausschalten und ausstecken (auch den im unteren Bad)
 
 ### 1. Stock: Stromkasten (im Flur)
 
