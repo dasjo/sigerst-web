@@ -76,7 +76,7 @@
     }
     (daten.wege || []).forEach(function (w) {
       L.polyline(w.punkte, { color: "#fff", weight: 7, opacity: 0.9, interactive: false }).addTo(gruppe(w.thema));
-      L.polyline(w.punkte, { color: THEMA_FARBE[w.thema] || "#444", weight: 4, opacity: 0.95, dashArray: "2 8", lineCap: "round" })
+      L.polyline(w.punkte, { color: THEMA_FARBE[w.thema] || "#444", weight: 4, opacity: 0.95, dashArray: "2 8", lineCap: "round", className: "weg-linie" })
         .bindTooltip(w.name, { sticky: true }).addTo(gruppe(w.thema));
     });
     (daten.orte || []).forEach(function (o) {

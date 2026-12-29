@@ -701,3 +701,8 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 .karte-klein-map { height: 420px; border-radius: 10px; overflow: hidden; border: 1px solid rgba(0, 0, 0, 0.12); z-index: 0; }
 .karte-klein-link { margin: 0.4rem 0 0; font-size: 0.92em; text-align: right; }
 @media (max-width: 600px) { .karte-klein-map { height: 340px; } }
+
+/* Fusswege: Punkte laufen in Gehrichtung zum Haus */
+.weg-linie { animation: weg-laufen 1.2s linear infinite; }
+@keyframes weg-laufen { from { stroke-dashoffset: 10; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .weg-linie { animation: none; } }
