@@ -16,6 +16,6 @@ So nehmt ihr das Haus nach der Ankunft in Betrieb:
 - **Boiler:** unteren Heizstab bei Bedarf auf **40 Grad** stellen (für die Fussbodenheizung)
 - **Feuer machen:** Der Schwedenofen heizt die Stube und hilft beim Warmwasser mit
 - **Holz:** Im Holzschuppen unterhalb links vom Hauseingang
-- **Im Winter:** Liegt Schnee auf dem Wintergarten, kehrt ihn mit dem Besen herunter – darüber liegt die Solarthermie, die so besser arbeitet
+- **Im Winter:** Liegt Schnee auf der Solarthermie, kehrt ihn mit dem Besen herunter – so arbeitet sie besser
 
 Das Haus wird vor allem mit Holz und Sonnenenergie beheizt. Wenn etwas nicht funktioniert, [meldet euch bei uns]({{ site.baseurl }}/kontakt/).
