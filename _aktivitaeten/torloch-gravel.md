@@ -1,6 +1,6 @@
 ---
-title: Torloch (Gravel/Radtour)
-kategorie: bike
+title: Torloch (Gravel)
+kategorie: gravel
 dauer:
   von: 2
   bis: 2.5

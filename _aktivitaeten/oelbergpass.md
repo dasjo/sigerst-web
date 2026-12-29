@@ -1,6 +1,6 @@
 ---
 title: Biketour Ölbergpass
-kategorie: bike
+kategorie: mountainbike
 dauer:
   von: 1.5
   bis: 2

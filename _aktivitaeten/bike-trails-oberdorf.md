@@ -1,6 +1,6 @@
 ---
 title: Bike-Trails Oberdorf (Flowtrails)
-kategorie: bike
+kategorie: mountainbike
 dauer:
   von: 1
   bis: 2

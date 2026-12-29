@@ -1,6 +1,6 @@
 ---
 title: Risipass (Gravel, Sackgasse)
-kategorie: bike
+kategorie: gravel
 dauer:
   von: 1
   bis: 1.5

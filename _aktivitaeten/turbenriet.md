@@ -1,6 +1,6 @@
 ---
 title: Turbenriet (Passstrasse, Voralpsee)
-kategorie: bike
+kategorie: rennvelo
 dauer:
   von: 1.5
   bis: 2

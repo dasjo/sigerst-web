@@ -1,6 +1,6 @@
 ---
 title: Neuenalp-Oberstofel (Passstrasse)
-kategorie: bike
+kategorie: rennvelo
 dauer:
   von: 1.5
   bis: 2.5

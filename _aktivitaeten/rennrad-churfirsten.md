@@ -1,6 +1,6 @@
 ---
 title: "Rennrad: Rund um die Churfirsten"
-kategorie: bike
+kategorie: rennvelo
 dauer:
   von: 6.25
   bis: 6.5

@@ -1,6 +1,6 @@
 ---
 title: "Mountainbike-Tour Hulftegg – Wildhaus"
-kategorie: bike
+kategorie: mountainbike
 dauer:
   von: 10.75
   bis: 11

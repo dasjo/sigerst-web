@@ -33,9 +33,9 @@ Essen, trinken und einkaufen in Wildhaus, Unterwasser und Alt St. Johann. Die Li
 
 ## Berggasthäuser
 
-- [Berggasthaus Oberdorf]({{ site.baseurl }}/karte/?ort=oberdorf) · [Website](https://www.wildhaus.ch/sommer/essen-trinken/berggasthaus-oberdorf.html) – Bei der Bergstation der Sesselbahn Wildhaus–Oberdorf, auch zu Fuss erreichbar. Mit Sonnenterrasse und Kinderspielplatz.
+- [Berggasthaus Oberdorf]({{ site.baseurl }}/karte/?ort=oberdorf) · [Website](https://wildhaus.ch/de/bergsommer/gastronomie/berggasthaus-oberdorf.html) – Bei der Bergstation der Sesselbahn Wildhaus–Oberdorf, auch zu Fuss erreichbar. Mit Sonnenterrasse und Kinderspielplatz.
 - [Bergrestaurant Gamplüt]({{ site.baseurl }}/karte/?ort=gampluet) · [Website](https://www.xn--gamplt-7ya.ch/bergrestaurant-gampluet/) – Auf 1357 m oberhalb von Wildhaus, mit der Gondelbahn Gamplüt oder zu Fuss erreichbar.
-- [Berggasthaus Gamsalp]({{ site.baseurl }}/karte/?ort=gamsalp) · [Website](https://www.wildhaus.ch/winter/schlafen-am-berg/berggasthaus-gamsalp.html) – Im Skigebiet Wildhaus, oberhalb von Oberdorf.
+- [Berggasthaus Gamsalp]({{ site.baseurl }}/karte/?ort=gamsalp) · [Website](https://wildhaus.ch/de/bergsommer/gastronomie/berggasthaus-gamsalp.html) – Im Skigebiet Wildhaus, oberhalb von Oberdorf.
 - [Bergrestaurant Iltios]({{ site.baseurl }}/karte/?ort=iltios) – Bei der Bergstation der Standseilbahn Unterwasser–Iltios.
 - [Berggasthaus Stöfeli]({{ site.baseurl }}/karte/?ort=stoefeli) – Im Skigebiet Chäserrugg, oberhalb von Iltios.
 - [Gipfelrestaurant Chäserrugg]({{ site.baseurl }}/karte/?ort=chaeserrugg) · [Website](https://www.chaeserrugg.ch) – Auf dem Gipfel des Chäserrugg, mit der Luftseilbahn ab Iltios erreichbar.

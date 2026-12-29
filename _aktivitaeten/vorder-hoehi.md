@@ -1,6 +1,6 @@
 ---
 title: Vorder Höhi (Passstrasse)
-kategorie: bike
+kategorie: rennvelo
 dauer:
   von: 1
   bis: 1.5

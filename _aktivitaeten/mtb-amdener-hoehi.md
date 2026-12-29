@@ -1,6 +1,6 @@
 ---
 title: "Mountainbike-Tour auf die Amdener Höhi"
-kategorie: bike
+kategorie: mountainbike
 dauer:
   von: 3
   bis: 3

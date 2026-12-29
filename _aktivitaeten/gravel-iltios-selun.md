@@ -1,6 +1,6 @@
 ---
 title: "Gravel-Tour Iltios – Sellamatt – Selun"
-kategorie: bike
+kategorie: gravel
 dauer:
   von: 2.5
   bis: 2.5

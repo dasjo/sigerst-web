@@ -1,6 +1,6 @@
 ---
 title: Gravel-Tour Gamperfin
-kategorie: bike
+kategorie: gravel
 dauer:
   von: 1
   bis: 1.5

@@ -1,6 +1,6 @@
 ---
 title: "Gravel-Tour Gamplüt"
-kategorie: bike
+kategorie: gravel
 dauer:
   von: 2
   bis: 2.5

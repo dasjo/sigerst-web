@@ -1,6 +1,6 @@
 ---
 title: "Rennrad: Rund um den Säntis"
-kategorie: bike
+kategorie: rennvelo
 dauer:
   von: 5.5
   bis: 5.5

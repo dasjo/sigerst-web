@@ -1,6 +1,6 @@
 ---
 title: "Mountainbike-Tour zum Torloch"
-kategorie: bike
+kategorie: mountainbike
 dauer:
   von: 4.5
   bis: 4.5

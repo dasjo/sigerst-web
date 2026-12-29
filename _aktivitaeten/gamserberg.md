@@ -1,6 +1,6 @@
 ---
 title: Gamserberg (Passstrasse)
-kategorie: bike
+kategorie: rennvelo
 dauer:
   von: 0.5
   bis: 1

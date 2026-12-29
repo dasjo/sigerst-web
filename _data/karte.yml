@@ -271,7 +271,7 @@ orte:
     typ: essen
     koordinaten: [47.1922, 9.34497]
     text: "Bei der Bergstation der Sesselbahn Wildhaus–Oberdorf, auch zu Fuss erreichbar. Mit Sonnenterrasse und Kinderspielplatz."
-    website: "https://www.wildhaus.ch/sommer/essen-trinken/berggasthaus-oberdorf.html"
+    website: "https://wildhaus.ch/de/bergsommer/gastronomie/berggasthaus-oberdorf.html"
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Oberdorf+Wildhaus"
   - id: gampluet
     name: "Bergrestaurant Gamplüt"
@@ -287,7 +287,7 @@ orte:
     typ: essen
     koordinaten: [47.1727, 9.33957]
     text: "Im Skigebiet Wildhaus, oberhalb von Oberdorf."
-    website: "https://www.wildhaus.ch/winter/schlafen-am-berg/berggasthaus-gamsalp.html"
+    website: "https://wildhaus.ch/de/bergsommer/gastronomie/berggasthaus-gamsalp.html"
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Gamsalp+Wildhaus"
   - id: iltios
     name: "Bergrestaurant Iltios"

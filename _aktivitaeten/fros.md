@@ -1,6 +1,6 @@
 ---
 title: Fros (Passstrasse ab Wildhaus)
-kategorie: bike
+kategorie: rennvelo
 dauer:
   von: 0.75
   bis: 1.5

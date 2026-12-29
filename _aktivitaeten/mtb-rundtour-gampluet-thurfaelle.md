@@ -1,6 +1,6 @@
 ---
 title: Mountainbike-Rundtour Wildhaus – Gamplüt – Thurfälle – Schwendisee
-kategorie: bike
+kategorie: mountainbike
 dauer:
   von: 2
   bis: 3
