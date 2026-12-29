@@ -1,6 +1,6 @@
 ---
 title: Skitour Stockberg
-kategorie: winter
+kategorie: skitour
 dauer:
   von: 2.75
   bis: 3

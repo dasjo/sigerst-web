@@ -1,6 +1,6 @@
 ---
 title: Skitour Selun
-kategorie: winter
+kategorie: skitour
 dauer:
   von: 3.75
   bis: 4

@@ -43,29 +43,8 @@ body_class: karte-fullscreen
       </div>
     </div>
 
-    <div class="pill" data-filter="monat">
-      <button type="button" class="pill-btn">Monat <span class="pill-count" id="pill-count-monat"></span></button>
-      <div class="pill-dropdown">
-        <fieldset id="filter-monat">
-          <legend>Monat</legend>
-          <select id="monat-select">
-            <option value="0">Ganzes Jahr</option>
-            <option value="1">Januar</option>
-            <option value="2">Februar</option>
-            <option value="3">März</option>
-            <option value="4">April</option>
-            <option value="5">Mai</option>
-            <option value="6">Juni</option>
-            <option value="7">Juli</option>
-            <option value="8">August</option>
-            <option value="9">September</option>
-            <option value="10">Oktober</option>
-            <option value="11">November</option>
-            <option value="12">Dezember</option>
-          </select>
-        </fieldset>
-      </div>
-    </div>
+    <button type="button" class="pill-btn saison-toggle" data-saison="sommer" aria-pressed="false">Sommer</button>
+    <button type="button" class="pill-btn saison-toggle" data-saison="winter" aria-pressed="false">Winter</button>
   </div>
 
   <div class="karte-mapwrap">
@@ -114,7 +93,7 @@ body_class: karte-fullscreen
     klettern: "#b8562f",
     baden: "#1f6f8b",
     bike: "#7a4fa0",
-    winter: "#3a6ea5",
+    skitour: "#3a6ea5",
     kulinarik: "#a3752c"
   };
   function farbe(kat) { return FARBEN[kat] || "#555"; }
@@ -567,19 +546,20 @@ body_class: karte-fullscreen
     // Filter
     var katCheckboxen = Array.prototype.slice.call(document.querySelectorAll(".filter-kat"));
     var schwierigkeitRadios = Array.prototype.slice.call(document.querySelectorAll('input[name="schwierigkeit"]'));
-    var monatSelect = document.getElementById("monat-select");
+    var saisonButtons = Array.prototype.slice.call(document.querySelectorAll(".saison-toggle"));
+    var SAISON_MONATE = { sommer: [6, 7, 8, 9], winter: [12, 1, 2] };
+    var saison = null;
 
     function anwendenFilter() {
       var aktiveKategorien = katCheckboxen.filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
       var schwierigkeit = schwierigkeitRadios.filter(function (r) { return r.checked; })[0].value;
-      var monat = parseInt(monatSelect.value, 10);
 
       eintraege.forEach(function (e) {
         var a = e.data;
         var sichtbar =
           (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
           (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&
-          (monat === 0 || (a.saison_monate || []).indexOf(monat) !== -1);
+          (saison === null || (a.saison_monate || []).some(function (m) { return SAISON_MONATE[saison].indexOf(m) !== -1; }));
 
         if (sichtbar) {
           if (!map.hasLayer(e.layerGroup)) e.layerGroup.addTo(map);
@@ -607,7 +587,6 @@ body_class: karte-fullscreen
 
     // Zeigt im Pill-Button an, wie stark ein Filter vom Standard (kein Filter)
     // abweicht, z.B. "Kategorie (2)" bei 2 gewählten. Keine Auswahl = alle Kategorien.
-    var monatsnamenPill = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
     function aktualisierePillCounts() {
       var kategorieCount = document.getElementById("pill-count-kategorie");
       var aktiveKategorien = katCheckboxen.filter(function (c) { return c.checked; });
@@ -616,10 +595,6 @@ body_class: karte-fullscreen
       var schwierigkeitCount = document.getElementById("pill-count-schwierigkeit");
       var schwierigkeit = schwierigkeitRadios.filter(function (r) { return r.checked; })[0].value;
       schwierigkeitCount.textContent = schwierigkeit === "alle" ? "" : "(" + schwierigkeit.charAt(0).toUpperCase() + schwierigkeit.slice(1) + ")";
-
-      var monatCount = document.getElementById("pill-count-monat");
-      var monat = parseInt(monatSelect.value, 10);
-      monatCount.textContent = monat === 0 ? "" : "(" + monatsnamenPill[monat - 1] + ")";
     }
 
     // Filter-Pills: Klick auf einen Pill-Button öffnet/schliesst sein Dropdown;
@@ -649,7 +624,13 @@ body_class: karte-fullscreen
 
     katCheckboxen.forEach(function (c) { c.addEventListener("change", anwendenFilter); });
     schwierigkeitRadios.forEach(function (r) { r.addEventListener("change", anwendenFilter); });
-    monatSelect.addEventListener("change", anwendenFilter);
+    saisonButtons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        saison = saison === b.dataset.saison ? null : b.dataset.saison;
+        saisonButtons.forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.saison === saison)); });
+        anwendenFilter();
+      });
+    });
     aktualisierePillCounts();
   }
 
