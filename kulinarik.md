@@ -34,7 +34,7 @@ Essen, trinken und einkaufen in Wildhaus, Unterwasser und Alt St. Johann. Die Li
 
 - [SPAR Supermarkt Wildhaus](https://www.google.com/maps/search/?api=1&query=SPAR+Supermarkt+Wildhaus)
 - [Coop Supermarkt Unterwasser](https://www.google.com/maps/search/?api=1&query=Coop+Supermarkt+Unterwasser)
-- [Toggenburger Brothandwerk](https://www.google.com/maps/search/?api=1&query=Toggenburger+Brothandwerk)
+- [Toggenburger Brothandwerk](https://www.google.com/maps/place/Toggenburger+Brothandwerk/data=!4m2!3m1!1s0x479b29ba70194299:0xc8012d08606effc1)
 - [Toggenburgshop Unterwasser](https://www.google.com/maps/search/?api=1&query=Toggenburgshop+Unterwasser) – rund um die Uhr einkaufen
 - [Schenks Manufaktur GmbH](https://www.google.com/maps/search/?api=1&query=Schenks+Manufaktur+GmbH), Vordere Schwendistrasse 70, Wildhaus
 
