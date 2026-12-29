@@ -30,8 +30,6 @@ So nehmt ihr das Haus nach der Ankunft in Betrieb:
 
 - Bei Bedarf den Elektroofen einschalten und am Thermostat die Temperatur wählen
 
-Das Haus wird vor allem mit Holz und Sonnenenergie beheizt. Wenn etwas nicht funktioniert, [meldet euch bei uns]({{ site.baseurl }}/kontakt/).
-
 ## Abfall & Recycling
 
 Wo ihr Kehricht und Recycling loswerdet, steht unter [Abfall & Recycling]({{ site.baseurl }}/abfall/).
