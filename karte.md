@@ -18,7 +18,7 @@ body_class: karte-fullscreen
 
   <div class="filter-pills" id="filter-pills">
     <div class="pill" data-filter="sommer">
-      <button type="button" class="pill-btn saison-toggle" data-saison="sommer" aria-pressed="false">Sommer <span class="pill-count"></span> ▾</button>
+      <button type="button" class="pill-btn saison-toggle" data-saison="sommer" aria-pressed="false">Sommer <span class="pill-count"></span><span class="saison-caret" title="Kategorien wählen">▾</span></button>
       <div class="pill-dropdown">
         <fieldset class="filter-saison" data-saison="sommer">
           <legend>Sommer</legend>
@@ -31,7 +31,7 @@ body_class: karte-fullscreen
     </div>
 
     <div class="pill" data-filter="winter">
-      <button type="button" class="pill-btn saison-toggle" data-saison="winter" aria-pressed="false">Winter <span class="pill-count"></span> ▾</button>
+      <button type="button" class="pill-btn saison-toggle" data-saison="winter" aria-pressed="false">Winter <span class="pill-count"></span><span class="saison-caret" title="Kategorien wählen">▾</span></button>
       <div class="pill-dropdown">
         <fieldset class="filter-saison" data-saison="winter">
           <legend>Winter</legend>
@@ -648,8 +648,14 @@ body_class: karte-fullscreen
     katCheckboxen.forEach(function (c) { c.addEventListener("change", anwendenFilter); });
     schwierigkeitRadios.forEach(function (r) { r.addEventListener("change", anwendenFilter); });
     saisonButtons.forEach(function (b) {
-      b.addEventListener("click", function () {
-        if (saison !== b.dataset.saison) setzeSaison(b.dataset.saison);
+      b.addEventListener("click", function (ev) {
+        // Name: Saison ein-/ausschalten. Pfeil: nur die Kategorien auf-/zuklappen.
+        if (saison !== b.dataset.saison) {
+          setzeSaison(b.dataset.saison);
+        } else if (!ev.target.classList.contains("saison-caret")) {
+          setzeSaison(null);
+          schliesseAllePills();
+        }
       });
     });
     Array.prototype.forEach.call(document.querySelectorAll(".saison-aus"), function (b) {
