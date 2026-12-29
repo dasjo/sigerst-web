@@ -12,7 +12,7 @@ Essen, trinken und einkaufen in Wildhaus, Unterwasser und Alt St. Johann. Die Li
 
 - [Stump's Alpenrose Wildhaus](https://www.google.com/maps/search/?api=1&query=Stump%27s+Alpenrose+Wildhaus)
 - [Hirschen Stube Gourmet & Beiz Wildhaus](https://www.google.com/maps/search/?api=1&query=Hirschen+Stube+Gourmet+%26+Beiz+Wildhaus)
-- [Restaurant Frieda Wildhaus](https://www.google.com/maps/search/?api=1&query=Restaurant+Frieda+Wildhaus)
+- [Restaurant Frieda Wildhaus](https://www.google.com/maps/place/Restaurant+Frieda/data=!4m2!3m1!1s0x479b29452eb64835:0x41a18aae4c8ae8a0)
 - [Restaurant Eisbärstübli](https://www.google.com/maps/place/Restaurant+Eisb%C3%A4rst%C3%BCbli/data=!4m2!3m1!1s0x479b28ea062d88c9:0x40d8087c5e9d537e)
 
 ## Unterwasser
