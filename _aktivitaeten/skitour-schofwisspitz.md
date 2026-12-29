@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto nach Unterwasser"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/4177/skitouren/2603
-bild: null
+bild: /assets/images/aktivitaeten/commons-schafberg.jpg
+bild_quelle: "Umgebungsbild Alpstein – Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
 ---
 
 Anspruchsvolle Skitour von Unterwasser auf den Schofwisspitz (1989 m).

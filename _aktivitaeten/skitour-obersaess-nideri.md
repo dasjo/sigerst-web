@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto nach Alt St. Johann, Start bei Ho
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/7672/skitouren/2950
-bild: null
+bild: /assets/images/aktivitaeten/commons-selun.jpg
+bild_quelle: "Umgebungsbild Churfirsten – Manuae, CC BY-SA 3.0, Wikimedia Commons: Churfirsten im Winter.jpg"
 ---
 
 Skitour ab Horb durchs Frümseltal zur Obersäss-Nideri (2044 m).

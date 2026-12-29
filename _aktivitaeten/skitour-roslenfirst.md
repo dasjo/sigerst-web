@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus nach Wildhaus, mit der Gondel auf Gamplüt"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/1531/skitouren/3404
-bild: null
+bild: /assets/images/aktivitaeten/commons-schafberg.jpg
+bild_quelle: "Umgebungsbild Alpstein – Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
 ---
 
 Skitour von Gamplüt auf den Roslenfirst (2150 m).

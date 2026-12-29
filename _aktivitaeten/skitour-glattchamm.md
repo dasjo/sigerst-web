@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto talabwärts nach Starkenbach"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/796/skitouren/3415
-bild: null
+bild: /assets/images/aktivitaeten/commons-selun.jpg
+bild_quelle: "Umgebungsbild Churfirsten – Manuae, CC BY-SA 3.0, Wikimedia Commons: Churfirsten im Winter.jpg"
 ---
 
 Anspruchsvolle Skitour von Starkenbach auf den Glattchamm (2097 m).

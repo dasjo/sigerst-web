@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus nach Wildhaus, mit der Gondel auf Gamplüt"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/2892/skitouren/3401
-bild: null
+bild: /assets/images/aktivitaeten/commons-altmann.jpg
+bild_quelle: "Umgebungsbild Altmann – Roland Zumbühl (Picswiss), CC BY-SA 3.0, Wikimedia Commons: Picswiss AI-04-22.jpg"
 ---
 
 Anspruchsvolle Skitour von Gamplüt via Zwinglipasshütte in den Altmannsattel (2367 m).

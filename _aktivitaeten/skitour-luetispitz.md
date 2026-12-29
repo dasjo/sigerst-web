@@ -22,7 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto nach Alt St. Johann"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/1085/skitouren/2940
-bild: null
+bild: /assets/images/aktivitaeten/commons-luetispitz.jpg
+bild_quelle: "Ramessos, CC BY-SA 3.0, Wikimedia Commons: Luetispitz12.jpg"
 ---
 
 Anspruchsvolle Skitour von Alt St. Johann auf den Lütispitz (1986 m).
