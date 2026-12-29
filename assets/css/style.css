@@ -658,7 +658,7 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 .foto-halb { max-width: 50%; }
 .galerie { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin: 1rem 0 1.5rem; }
 .galerie .foto { margin: 0; }
-.galerie .foto img { height: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.galerie .foto img { height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 @media (max-width: 640px) { .foto-halb { max-width: 100%; } }
 .galerie .foto-breit { grid-column: 1 / -1; }
 
@@ -674,3 +674,10 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 .lightbox-prev { left: 0.5rem; }
 .lightbox-next { right: 0.5rem; }
 .lightbox-close { position: fixed; top: 0.75rem; right: 0.75rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: #fff; color: #222; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+
+/* Bild mit Text darunter */
+.bild { margin: 1rem 0 1.5rem; }
+.bild img { display: block; width: 100%; height: auto; }
+.bild figcaption { margin-top: 0.5rem; }
+.foto { text-decoration: none; }
+.bildtext { display: block; margin-top: 0.3rem; font-size: 0.85rem; line-height: 1.4; color: #55524a; }

@@ -26,7 +26,7 @@
       var item = items[current];
       big.src = item.src;
       big.alt = item.alt;
-      caption.textContent = item.alt;
+      caption.textContent = item.text;
     }
 
     function open(i) {
@@ -49,7 +49,17 @@
           if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); img.click(); }
         });
       }
-      var index = items.push({ src: link ? link.href : img.currentSrc || img.src, alt: img.alt }) - 1;
+      // Bildtext: figcaption, sonst die Beschreibung des Bildes (bei Fotos auch auf der Seite sichtbar)
+      var figure = img.closest('figure');
+      var own = figure && figure.querySelector('figcaption');
+      var text = own ? own.textContent.trim() : img.alt;
+      if (link && link.classList.contains('foto') && img.alt) {
+        var label = document.createElement('span');
+        label.className = 'bildtext';
+        label.textContent = img.alt;
+        link.appendChild(label);
+      }
+      var index = items.push({ src: link ? link.href : img.currentSrc || img.src, alt: img.alt, text: text }) - 1;
       target.addEventListener('click', function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey) return;
         e.preventDefault();

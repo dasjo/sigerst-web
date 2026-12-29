@@ -77,31 +77,36 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
 
 **Bitte beachtet die Parkplatzordnung** – es stehen nur bestimmte Plätze für Sigerst-Gäste zur Verfügung:
 
-**Parkplatz 1 «Sigerst»:** Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Parkplätze daneben sind Anwohner:innen vorbehalten und dürfen nicht genutzt werden.
+<figure class="bild">
+  <img src="{{ site.baseurl }}/assets/images/parkplatz-sigerst-hauptplatz.jpg" alt="Erster Parkplatz – der Platz ganz rechts mit Beschriftung «Sigerst» gehört zum Ferienhaus" loading="lazy">
+  <figcaption><strong>Parkplatz 1 «Sigerst»:</strong> Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Parkplätze daneben sind Anwohner:innen vorbehalten und dürfen nicht genutzt werden.</figcaption>
+</figure>
 
-![Erster Parkplatz – der Platz ganz rechts mit Beschriftung «Sigerst» gehört zum Ferienhaus]({{ site.baseurl }}/assets/images/parkplatz-sigerst-hauptplatz.jpg)
-
-**Parkplatz 2 «bei der Linde»:** Der zweite Parkplatz liegt an der Strasse, direkt vor dem Haus bei der Linde. Bitte parkiert so, dass die Strasse und die Zufahrt zum Haus frei bleiben.
-
-![Parkplatz 2 bei der Linde – Foto folgt]({{ site.baseurl }}/assets/images/parkplatz-linde-platzhalter.svg)
+<figure class="bild">
+  <img src="{{ site.baseurl }}/assets/images/parkplatz-linde-platzhalter.svg" alt="Parkplatz 2 bei der Linde – Foto folgt" loading="lazy">
+  <figcaption><strong>Parkplatz 2 «bei der Linde»:</strong> Der zweite Parkplatz liegt an der Strasse, direkt vor dem Haus bei der Linde. Bitte parkiert so, dass die Strasse und die Zufahrt zum Haus frei bleiben.</figcaption>
+</figure>
 
 **Weitere Parkplätze nur nach Absprache:** Braucht ihr mehr als zwei Plätze, [meldet euch bitte vorab bei uns]({{ site.baseurl }}/kontakt/). Ohne Absprache bitte nirgends sonst parkieren.
 
 Nur nach unserer Zusage: Zusätzliche Parkplätze befinden sich beim Nachbarhaus «Zaun» auf der rechten Seite, wenn ihr die Strasse weiterfahrt. Es gibt dort keine Beschriftung. Bitte parkiert die Fahrzeuge von links nach rechts, sodass die Stellplätze neben dem Haus frei für die Anwohner:innen bleiben.
 
-**Nicht erlaubt:** Die Parkplätze, die direkt am Weg zum Haus liegen, gehören zum Nachbarsferienhaus und dürfen nicht genutzt werden.
-
-![Parkplätze am Weg – diese gehören zum Nachbarsferienhaus und dürfen nicht genutzt werden]({{ site.baseurl }}/assets/images/parkplatz-nachbar-nicht-erlaubt.jpg)
+<figure class="bild">
+  <img src="{{ site.baseurl }}/assets/images/parkplatz-nachbar-nicht-erlaubt.jpg" alt="Parkplätze am Weg – diese gehören zum Nachbarsferienhaus und dürfen nicht genutzt werden" loading="lazy">
+  <figcaption><strong>Nicht erlaubt:</strong> Die Parkplätze, die direkt am Weg zum Haus liegen, gehören zum Nachbarsferienhaus und dürfen nicht genutzt werden.</figcaption>
+</figure>
 
 ### Fussweg zum Haus
 
-Der Fussweg führt über einen steilen, geteerten Pfad entlang den Strommasten bergab.
+<figure class="bild">
+  <img src="{{ site.baseurl }}/assets/images/fussweg-haus.jpg" alt="Ferienhaus Sigerst – Blick vom Fussweg" loading="lazy">
+  <figcaption>Der Fussweg führt über einen steilen, geteerten Pfad entlang den Strommasten bergab.</figcaption>
+</figure>
 
-![Ferienhaus Sigerst – Blick vom Fussweg]({{ site.baseurl }}/assets/images/fussweg-haus.jpg)
-
-Kurz vor den Treppen zum Nachbarhaus - quert ihr die Wiese um zum Ferienhaus zu gelangen.
-
-![Wegzweigung auf dem Weg zum Ferienhaus Sigerst]({{ site.baseurl }}/assets/images/wegzweigung-sigerst.jpg)
+<figure class="bild">
+  <img src="{{ site.baseurl }}/assets/images/wegzweigung-sigerst.jpg" alt="Wegzweigung auf dem Weg zum Ferienhaus Sigerst" loading="lazy">
+  <figcaption>Kurz vor den Treppen zum Nachbarhaus - quert ihr die Wiese um zum Ferienhaus zu gelangen.</figcaption>
+</figure>
 
 
 <a class="foto foto-halb" href="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg"><img src="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg" alt="Eingang zum Ferienhaus Sigerst" loading="lazy"></a>
