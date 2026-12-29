@@ -643,3 +643,28 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 @media (max-width: 480px) {
   .chat-widget-panel { width: calc(100vw - 2rem); }
 }
+
+/* Inhaltsverzeichnis */
+.toc-box { float: right; width: 15rem; max-height: 70vh; overflow-y: auto; margin: 0 0 1rem 1.5rem; padding: 0.75rem 1rem; border: 1px solid #d8d5ce; border-radius: 6px; background: #fff; font-size: 0.85rem; line-height: 1.4; }
+.toc-box p { margin: 0 0 0.4rem; }
+.toc-box ul { margin: 0; padding-left: 1.1rem; }
+.toc-box li { margin: 0.15rem 0; }
+.toc-box li.toc-sub { margin-left: 0.9rem; }
+@media (max-width: 640px) { .toc-box { float: none; width: auto; max-height: none; margin: 0 0 1rem; } }
+
+/* Fotos */
+.foto { display: block; margin: 1rem 0; }
+.foto img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.foto-halb { max-width: 50%; }
+.galerie { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin: 1rem 0 1.5rem; }
+.galerie .foto { margin: 0; }
+.galerie .foto img { height: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+@media (max-width: 640px) { .foto-halb { max-width: 100%; } }
+.galerie .foto-breit { grid-column: 1 / -1; }
+
+/* Bild-Overlay */
+.zoomable { cursor: zoom-in; }
+.lightbox { border: 0; padding: 0; background: transparent; max-width: 100vw; max-height: 100vh; overflow: visible; }
+.lightbox::backdrop { background: rgba(0, 0, 0, 0.88); }
+.lightbox img { display: block; max-width: 94vw; max-height: 90vh; width: auto; height: auto; cursor: zoom-out; }
+.lightbox-close { position: fixed; top: 0.75rem; right: 0.75rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: #fff; color: #222; font-size: 1.8rem; line-height: 1; cursor: pointer; }

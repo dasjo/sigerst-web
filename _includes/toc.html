@@ -1,0 +1,28 @@
+<script>
+  (function () {
+    var main = document.querySelector('.page-content .wrap');
+    if (!main) return;
+    var all = main.querySelectorAll('h2[id], h3[id]');
+    if (all.length < 2) return;
+    // Lange Seiten: nur die Hauptabschnitte anzeigen
+    var list = all.length > 15 ? main.querySelectorAll('h2[id]') : all;
+    if (list.length < 2) list = all;
+
+    var box = document.createElement('nav');
+    box.className = 'toc-box';
+    box.setAttribute('aria-label', 'Inhalt');
+    box.innerHTML = '<p><strong>Inhalt</strong></p><ul></ul>';
+    list.forEach(function (h) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      if (h.tagName === 'H3') li.className = 'toc-sub';
+      a.href = '#' + h.id;
+      a.textContent = h.textContent;
+      li.appendChild(a);
+      box.querySelector('ul').appendChild(li);
+    });
+
+    var title = main.querySelector('h1');
+    if (title) title.after(box); else main.prepend(box);
+  })();
+</script>

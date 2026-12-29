@@ -40,7 +40,7 @@ Wildhaus ist gut an den öffentlichen Verkehr angebunden. Euer Ausstiegspunkt is
 
 1. **Zug** nach **Buchs SG**
 2. **Postauto Linie 797** direkt bis Haltestelle **[Wildhaus, Bären](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=Wildhaus,+Bären)**
-3. **Zu Fuss** von der Station Bären zum Haus (ca. 10 Min)
+3. **Zu Fuss** von der Station Bären zum Haus (ca. 10 Min) – [Fussweg auf OpenStreetMap](https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=47.1987589%2C9.3712427%3B47.200973%2C9.3708575#map=17/47.200528/9.371880&layers=P)
 
 Die Linie 797 fährt von Buchs durchs Rheintal über Grabs und den Pass nach Wildhaus und hält direkt am Bären – ohne Umsteigen.
 
@@ -73,17 +73,21 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
 
 
 
-[Route zum Parkplatz (Google Maps)](https://maps.app.goo.gl/[Link zu ergänzen])
+[Route zum Parkplatz (Google Maps)](https://www.google.com/maps/dir/?api=1&destination=47.202245,9.371842)
 
 **Bitte beachtet die Parkplatzordnung** – es stehen nur bestimmte Plätze für Sigerst-Gäste zur Verfügung:
 
-**Parkplatz «Sigerst»:** Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Parkplätze daneben sind Anwohner:innen vorbehalten und dürfen nicht genutzt werden.
+**Parkplatz 1 «Sigerst»:** Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Parkplätze daneben sind Anwohner:innen vorbehalten und dürfen nicht genutzt werden.
 
 ![Erster Parkplatz – der Platz ganz rechts mit Beschriftung «Sigerst» gehört zum Ferienhaus]({{ site.baseurl }}/assets/images/parkplatz-sigerst-hauptplatz.jpg)
 
-**Zusätzliche Parkplätze** befinden sich beim Nachbarhaus auf der rechten Seite, wenn ihr die Strasse weiterfahrt. Es gibt dort keine Beschriftung. Bitte parkt die Fahrzeuge von links nach rechts, sodass der erste Stellplatz neben dem Haus frei für die Anwohnerin bleibt.
+**Parkplatz 2 «bei der Linde»:** Der zweite Parkplatz liegt an der Strasse, direkt vor dem Haus bei der Linde. Bitte parkiert so, dass die Strasse und die Zufahrt zum Haus frei bleiben.
 
-![Zweiter Parkplatz beim Nachbarhaus – ohne Beschriftung, von links nach rechts parken]({{ site.baseurl }}/assets/images/parkplatz-nachbarhaus-zusatz.jpg)
+![Parkplatz 2 bei der Linde – Foto folgt]({{ site.baseurl }}/assets/images/parkplatz-linde-platzhalter.svg)
+
+**Weitere Parkplätze nur nach Absprache:** Braucht ihr mehr als zwei Plätze, [meldet euch bitte vorab bei uns]({{ site.baseurl }}/kontakt/). Ohne Absprache bitte nirgends sonst parkieren.
+
+Nur nach unserer Zusage: Zusätzliche Parkplätze befinden sich beim Nachbarhaus «Zaun» auf der rechten Seite, wenn ihr die Strasse weiterfahrt. Es gibt dort keine Beschriftung. Bitte parkiert die Fahrzeuge von links nach rechts, sodass die Stellplätze neben dem Haus frei für die Anwohner:innen bleiben.
 
 **Nicht erlaubt:** Die Parkplätze, die direkt am Weg zum Haus liegen, gehören zum Nachbarsferienhaus und dürfen nicht genutzt werden.
 
@@ -100,8 +104,22 @@ Kurz vor den Treppen zum Nachbarhaus - quert ihr die Wiese um zum Ferienhaus zu 
 ![Wegzweigung auf dem Weg zum Ferienhaus Sigerst]({{ site.baseurl }}/assets/images/wegzweigung-sigerst.jpg)
 
 
+<a class="foto foto-halb" href="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg"><img src="{{ site.baseurl }}/assets/images/haus/sigerst-eingang.jpg" alt="Eingang zum Ferienhaus Sigerst" loading="lazy"></a>
+
 Weitere Infos zur Anreise und Mobilität vor Ort: [Anreise & Mobilität – Toggenburg Tourismus](https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html)
 
+
+## Ankunft im Haus
+
+So nehmt ihr das Haus nach der Ankunft in Betrieb:
+
+- **Stromkasten:** Heizungsschalter (Drehschalter) auf **Nacht**, Hauptschalter Heizung **ein**
+- **Boiler:** unteren Heizstab bei Bedarf auf **40 Grad** stellen (für die Fussbodenheizung)
+- **Feuer machen:** Der Schwedenofen heizt die Stube und hilft beim Warmwasser mit
+- **Holz:** Im Holzschuppen unterhalb links vom Hauseingang
+- **Im Winter:** Liegt Schnee auf dem Wintergarten, kehrt ihn mit dem Besen herunter – darüber liegt die Solarthermie, die so besser arbeitet
+
+Das Haus wird vor allem mit Holz und Sonnenenergie beheizt. Wenn etwas nicht funktioniert, [meldet euch bei uns]({{ site.baseurl }}/kontakt/).
 
 **Einkaufs-Tipp:** Vor dem Check-in im **Spar Wildhaus** Lebensmittel besorgen und gleich mitnehmen. In Unterwasser gibt es zudem einen Coop.
 
