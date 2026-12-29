@@ -1,0 +1,143 @@
+/* Gemeinsamer Kartencode: Hintergrund (swisstopo, saisonal) und Orte/Wege.
+   Genutzt von /karte/, den Aktivitätsseiten und den eingebetteten Ausschnitten. */
+(function () {
+  var SWISSTOPO = "https://wmts.geo.admin.ch/1.0.0/{layer}/default/current/3857/{z}/{x}/{y}.jpeg";
+  var QUELLE_ST = '&copy; <a href="https://www.swisstopo.admin.ch/">swisstopo</a>';
+  var QUELLE_OSM = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende';
+  var WINTERMONATE = [12, 1, 2, 3];
+  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "✕", bus: "H", info: "i", entsorgung: "♻", ausflug: "★", essen: "E", laden: "L" };
+  var THEMA_FARBE = { anreise: "#1f5f8b", haus: "#6b4c3a" };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  function istWinter() {
+    return WINTERMONATE.indexOf(new Date().getMonth() + 1) !== -1;
+  }
+
+  // Hintergrund: Landeskarte von swisstopo, im Winter die Winterkarte.
+  // OpenStreetMap bleibt über die Ebenenauswahl wählbar.
+  function hintergrund(map, opts) {
+    opts = opts || {};
+    function st(layer) {
+      return L.tileLayer(SWISSTOPO.replace("{layer}", layer), { maxZoom: 19, maxNativeZoom: 18, attribution: QUELLE_ST });
+    }
+    var ebenen = {
+      sommer: st("ch.swisstopo.pixelkarte-farbe"),
+      winter: st("ch.swisstopo.pixelkarte-farbe-winter"),
+      osm: L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: QUELLE_OSM })
+    };
+    var vonHand = false;
+    var aktiv = null;
+    function setze(key) {
+      if (aktiv === key) return;
+      if (aktiv) map.removeLayer(ebenen[aktiv]);
+      aktiv = key;
+      ebenen[key].addTo(map);
+    }
+    setze(istWinter() ? "winter" : "sommer");
+    if (opts.auswahl !== false) {
+      L.control.layers(
+        { "Landeskarte": ebenen.sommer, "Winterkarte": ebenen.winter, "OpenStreetMap": ebenen.osm },
+        null,
+        { position: opts.position || "bottomright", collapsed: true }
+      ).addTo(map);
+      map.on("baselayerchange", function (ev) {
+        Object.keys(ebenen).forEach(function (k) { if (ebenen[k] === ev.layer) aktiv = k; });
+        vonHand = true;
+      });
+    }
+    return {
+      // Vom Saison-Filter aufgerufen; eine Wahl von Hand hat Vorrang.
+      setSaison: function (saison) {
+        if (vonHand) return;
+        setze(saison === "winter" ? "winter" : saison === "sommer" ? "sommer" : (istWinter() ? "winter" : "sommer"));
+      }
+    };
+  }
+
+  function routeLink(k) {
+    return "https://www.google.com/maps/dir/?api=1&destination=" + k[0] + "," + k[1];
+  }
+
+  // Orte als Marker, Wege als Linien; gruppiert nach Thema.
+  function orte(map, daten, opts) {
+    opts = opts || {};
+    daten = daten || {};
+    var baseurl = opts.baseurl || "";
+    var gruppen = {};
+    var marker = {};
+    function gruppe(thema) {
+      if (!gruppen[thema]) gruppen[thema] = L.featureGroup();
+      return gruppen[thema];
+    }
+    (daten.wege || []).forEach(function (w) {
+      L.polyline(w.punkte, { color: "#fff", weight: 7, opacity: 0.9, interactive: false }).addTo(gruppe(w.thema));
+      L.polyline(w.punkte, { color: THEMA_FARBE[w.thema] || "#444", weight: 4, opacity: 0.95, dashArray: "2 8", lineCap: "round" })
+        .bindTooltip(w.name, { sticky: true }).addTo(gruppe(w.thema));
+    });
+    (daten.orte || []).forEach(function (o) {
+      var icon = L.divIcon({
+        className: "",
+        html: '<span class="ort-marker ort-' + esc(o.typ) + '">' + (ZEICHEN[o.typ] || "•") + "</span>",
+        iconSize: [28, 28], iconAnchor: [14, 14], popupAnchor: [0, -14]
+      });
+      var html = '<div class="ort-popup"><strong>' + esc(o.name) + "</strong>" +
+        (o.text ? "<p>" + esc(o.text) + "</p>" : "") +
+        '<p class="ort-links">' +
+        (o.link ? '<a href="' + esc(baseurl + o.link) + '">Mehr dazu</a> · ' : "") +
+        '<a href="' + routeLink(o.koordinaten) + '" target="_blank" rel="noopener">Route hierhin</a></p></div>';
+      var m = L.marker(o.koordinaten, { icon: icon, title: o.name, zIndexOffset: o.typ === "haus" ? 1000 : 500 }).bindPopup(html);
+      m.addTo(gruppe(o.thema));
+      marker[o.id] = { marker: m, thema: o.thema };
+    });
+    if (gruppen.immer) gruppen.immer.addTo(map);
+    var api = {
+      themen: Object.keys(gruppen).filter(function (t) { return t !== "immer"; }),
+      zeige: function (thema, an) {
+        var g = gruppen[thema];
+        if (!g) return;
+        if (an && !map.hasLayer(g)) g.addTo(map);
+        if (!an && map.hasLayer(g)) map.removeLayer(g);
+      },
+      // Grenzen aller sichtbaren Themen, immer inklusive Haus.
+      grenzen: function (themen) {
+        var b = L.latLngBounds([]);
+        (themen || []).concat(["immer"]).forEach(function (t) {
+          if (gruppen[t] && gruppen[t].getLayers().length) b.extend(gruppen[t].getBounds());
+        });
+        return b;
+      },
+      oeffne: function (id) {
+        var e = marker[id];
+        if (!e) return false;
+        api.zeige(e.thema, true);
+        map.setView(e.marker.getLatLng(), 17);
+        e.marker.openPopup();
+        return e.thema;
+      }
+    };
+    return api;
+  }
+
+  // Kleiner eingebetteter Ausschnitt für eine Inhaltsseite.
+  function klein(elId, daten, opts) {
+    opts = opts || {};
+    var el = document.getElementById(elId);
+    if (!el || typeof L === "undefined") return;
+    var map = L.map(el, { scrollWheelZoom: false });
+    hintergrund(map, { position: "topright" });
+    var o = orte(map, daten, { baseurl: opts.baseurl });
+    var themen = opts.themen || [];
+    themen.forEach(function (t) { o.zeige(t, true); });
+    var b = o.grenzen(themen);
+    if (b.isValid()) map.fitBounds(b, { padding: [30, 30], maxZoom: 17 });
+    else map.setView([47.201, 9.3709], 16);
+    return map;
+  }
+
+  window.SigerstKarte = { hintergrund: hintergrund, orte: orte, klein: klein };
+})();

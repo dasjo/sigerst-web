@@ -1,0 +1,20 @@
+{%- comment -%}
+  Eingebetteter Ausschnitt der Sigerst-Karte.
+  Aufruf: {% include karte-klein.html thema="anreise" %}  (mehrere Themen mit Komma)
+{%- endcomment -%}
+{%- assign kid = include.thema | replace: ",", "-" | prepend: "karte-klein-" -%}
+<div class="karte-klein">
+  <div class="karte-klein-map" id="{{ kid }}"></div>
+  <p class="karte-klein-link"><a href="{{ site.baseurl }}/karte/?thema={{ include.thema }}">Grosse Karte öffnen</a></p>
+</div>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ site.baseurl }}/assets/js/sigerst-karte.js"></script>
+<script>
+  (function () {
+    var daten = {{ site.data.karte | jsonify }};
+    var themen = {{ include.thema | split: "," | jsonify }};
+    function start() { SigerstKarte.klein({{ kid | jsonify }}, daten, { themen: themen, baseurl: {{ site.baseurl | jsonify }} }); }
+    if (typeof L === "undefined") window.addEventListener("load", start); else start();
+  })();
+</script>

@@ -21,9 +21,7 @@ Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Bli
 - **Rucksack statt Koffer** (leichter zu tragen)
 
 
-<div class="map-embed">
-<iframe src="https://www.google.com/maps/d/embed?mid=11upuhoMKnH_MH0vRoJ2R5s9FqnoON18&hl=de&ehbc=2E312F" width="640" height="480" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Weg Ferienhaus Sigerst"></iframe>
-</div>
+{% include karte-klein.html thema="anreise" %}
 
 ---
 
@@ -37,7 +35,7 @@ Das Haus ist über Buchs SG bequem und direkt mit dem Postauto erreichbar (knapp
 
 1. **Zug** nach **Buchs SG**
 2. **Postauto Linie 797** direkt bis Haltestelle **[Wildhaus, Bären](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=Wildhaus,+Bären)**
-3. **Zu Fuss** von der Station Bären zum Haus (ca. 10 Min) – [Fussweg auf OpenStreetMap](https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=47.1987589%2C9.3712427%3B47.200973%2C9.3708575#map=17/47.200528/9.371880&layers=P)
+3. **Zu Fuss** von der Station Bären zum Haus (ca. 10 Min) – [Fussweg auf der Karte]({{ site.baseurl }}/karte/?thema=anreise)
 
 Die Linie 797 fährt von Buchs durchs Rheintal über Grabs und den Pass nach Wildhaus und hält direkt am Bären – ohne Umsteigen.
 
@@ -48,9 +46,9 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
 
 ### Links
 
-- [Übersichtskarte Sigerst](https://www.google.com/maps/d/viewer?mid=11upuhoMKnH_MH0vRoJ2R5s9FqnoON18&hl=de&femb=1&ll=47.19999651218726%2C9.37051525000002&z=16)
+- [Übersichtskarte Sigerst]({{ site.baseurl }}/karte/?thema=anreise)
 - [Fahrplan SBB → Wildhaus, Bären](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=Wildhaus,+Bären)
-- [Route berechnen (Google Maps)](https://www.google.com/maps/place/Wildhaus,+B%C3%A4ren/@47.198868,9.368515,17z/data=!3m1!4b1!4m17!1m10!4m9!1m0!1m6!1m2!1s0x479b2f34891aee81:0x76997372931e7759!2sWildhaus,+B%C3%A4ren,+9658+Wildhaus-Alt+St.+Johann!2m2!1d9.3710899!2d47.198868!3e3!3m5!1s0x479b2f34891aee81:0x76997372931e7759!8m2!3d47.198868!4d9.3710899!16s%2Fg%2F1s049hxch!5m2!1e2!1e4?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D)
+- [Haltestelle Bären auf der Karte]({{ site.baseurl }}/karte/?ort=baeren)
 - **myBuxi** (auf Abruf): [mybuxi.ch/toggenburg](https://mybuxi.ch/toggenburg/) · +41 79 948 94 30
 
 
@@ -66,7 +64,7 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
 
 ### Parken
 
-[Route zum Parkplatz (Google Maps)](https://www.google.com/maps/dir/?api=1&destination=47.202245,9.371842)
+[Parkplätze auf der Karte]({{ site.baseurl }}/karte/?ort=parkplatz-sigerst) · [Route zum Parkplatz (Google Maps)](https://www.google.com/maps/dir/?api=1&destination=47.202245,9.371842)
 
 **Bitte beachtet die Parkplatzordnung**:
 

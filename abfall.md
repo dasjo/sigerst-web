@@ -10,7 +10,7 @@ Danke, dass ihr mithelft, Wildhaus sauber zu halten.
 
 ## Hauskehricht
 
-Euren Restmüll könnt ihr in den **Molok-Unterflurbehältern** in der Gemeinde entsorgen. Die dafür nötige **weisse Abfall-Karte** erhaltet ihr von uns. Der [nächste Molok](https://www.google.com/maps/d/u/0/viewer?hl=en&mid=11upuhoMKnH_MH0vRoJ2R5s9FqnoON18&ll=47.2005618%2C9.360726600000016&z=16) befindet sich gegenüber vom Campingplatz Schafbergblick bei der Busstation.
+Euren Restmüll könnt ihr in den **Molok-Unterflurbehältern** in der Gemeinde entsorgen. Die dafür nötige **weisse Abfall-Karte** erhaltet ihr von uns. Der [nächste Molok]({{ site.baseurl }}/karte/?ort=molok) befindet sich gegenüber vom Campingplatz Schafbergblick bei der Busstation.
 
 **So funktioniert der Molok:**
 

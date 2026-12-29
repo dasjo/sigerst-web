@@ -1,0 +1,77 @@
+# Orte und Wege für die Sigerst-Karte (Seite /karte/ und eingebettete Ausschnitte).
+# thema: anreise | haus  ·  typ: haus | parkplatz | verboten | bus | info | entsorgung | ausflug
+# Koordinaten aus der früheren Google-My-Maps-Karte «Sigerst Wildhaus» übernommen (29.12.2026).
+orte:
+  - id: haus
+    name: Ferienhaus Sigerst
+    thema: immer
+    typ: haus
+    koordinaten: [47.20100, 9.37090]
+    text: "Untere Schönenbodenstrasse 469, 9658 Wildhaus"
+  - id: baeren
+    name: "Haltestelle Wildhaus, Bären"
+    thema: anreise
+    typ: bus
+    koordinaten: [47.19879, 9.37113]
+    text: "Postauto-Linie 797 ab Buchs SG. Von hier rund 10 Minuten zu Fuss bergauf zum Haus."
+  - id: parkplatz-sigerst
+    name: "Parkplatz 1 «Sigerst»"
+    thema: anreise
+    typ: parkplatz
+    koordinaten: [47.20227, 9.37181]
+    text: "Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Plätze daneben sind Anwohner:innen vorbehalten."
+  - id: parkplatz-linde
+    name: "Parkplatz 2 «bei der Linde»"
+    thema: anreise
+    typ: parkplatz
+    koordinaten: [47.20221, 9.37194]
+    text: "An der Strasse bei der Linde haben zwei Autos Platz, eines längs und eines quer. Strasse und Zufahrten bitte frei lassen."
+  - id: parkplatz-zaun
+    name: "Zusätzliche Parkplätze «Zaun»"
+    thema: anreise
+    typ: parkplatz
+    koordinaten: [47.20137, 9.37519]
+    text: "Beim Nachbarhaus «Zaun», rechts an der Strasse, nicht beschriftet. Bitte von links nach rechts parkieren."
+  - id: wegbeginn
+    name: "Wegbeginn – hier nicht parkieren"
+    thema: anreise
+    typ: verboten
+    koordinaten: [47.20186, 9.37235]
+    text: "Die Parkplätze direkt am Weg gehören zum Nachbarsferienhaus. Von hier führt der Fussweg rund 200 Meter bergab zum Haus."
+  - id: wegzweigung
+    name: Wegzweigung
+    thema: anreise
+    typ: info
+    koordinaten: [47.20090, 9.37185]
+    text: "Kurz vor den Treppen zum Nachbarhaus quert ihr die Wiese zum Ferienhaus."
+  - id: molok
+    name: "Molok (Hauskehricht)"
+    thema: haus
+    typ: entsorgung
+    koordinaten: [47.20056, 9.36073]
+    text: "Nächster Unterflurbehälter für den Hauskehricht. Die weisse Abfall-Karte erhaltet ihr von uns."
+    link: /abfall/
+  - id: streichelzoo
+    name: Streichelzoo
+    thema: haus
+    typ: ausflug
+    koordinaten: [47.20539, 9.37908]
+    text: "Kleiner Streichelzoo beim Brüggli."
+
+wege:
+  - id: fussweg-baeren
+    name: "Fussweg ab Haltestelle Bären"
+    thema: anreise
+    punkte: [[47.19886,9.37099],[47.19911,9.37103],[47.19935,9.37098],[47.19954,9.37086],[47.19969,9.37062],[47.19985,9.37024],[47.19997,9.37002],[47.20016,9.37],[47.20029,9.37002],[47.20042,9.37005],[47.20054,9.3701],[47.20065,9.3702],[47.20073,9.37032],[47.20083,9.37046],[47.20094,9.3706],[47.20105,9.37068],[47.20113,9.37076],[47.2011,9.37087]]
+  - id: weg-parkplatz-1
+    name: "Vom Parkplatz 1 zum Wegbeginn"
+    thema: anreise
+    punkte: [[47.20224,9.37183],[47.20213,9.37196],[47.20199,9.37223],[47.20194,9.37231]]
+  - id: fussweg-oben
+    name: "Fussweg von den Parkplätzen zum Haus"
+    thema: anreise
+    punkte: [[47.20194,9.37231],[47.20188,9.37226],[47.20184,9.37227],[47.20182,9.37231],[47.2018,9.37235],[47.20148,9.37218],[47.2009,9.37187],[47.20092,9.37134],[47.20099,9.37115],[47.20103,9.371],[47.20099,9.37098]]
+  - id: weg-zaun
+    name: "Von den Parkplätzen «Zaun» zum Wegbeginn"
+    thema: anreise
+    punkte: [[47.20138,9.37515],[47.20145,9.37491],[47.2015,9.37453],[47.20151,9.37413],[47.20153,9.37362],[47.20156,9.37326],[47.20164,9.3729],[47.20173,9.3727],[47.20194,9.37231]]

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Karte der Aktivitäten
-description: Alle Aktivitäten rund um das Ferienhaus auf einer Karte - Dauer, Schwierigkeit und Saison auf einen Blick
+title: Karte
+description: Anreise, Orte rund ums Haus und alle Aktivitäten auf einer Karte
 wide: true
 body_class: karte-fullscreen
 ---
@@ -52,6 +52,17 @@ body_class: karte-fullscreen
         </fieldset>
       </div>
     </div>
+
+    <div class="pill" data-filter="orte">
+      <button type="button" class="pill-btn">Orte <span class="pill-count" id="pill-count-orte"></span></button>
+      <div class="pill-dropdown">
+        <fieldset id="filter-orte">
+          <legend>Orte</legend>
+          <label><input type="checkbox" class="filter-thema" value="anreise" autocomplete="off"> Anreise &amp; Parken</label>
+          <label><input type="checkbox" class="filter-thema" value="haus" autocomplete="off"> Rund ums Haus</label>
+        </fieldset>
+      </div>
+    </div>
   </div>
 
   <div class="karte-mapwrap">
@@ -61,9 +72,11 @@ body_class: karte-fullscreen
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ site.baseurl }}/assets/js/sigerst-karte.js"></script>
 
 <script>
   window.SIGERST_BASEURL = {{ site.baseurl | jsonify }};
+  window.SIGERST_KARTE = {{ site.data.karte | jsonify }};
   window.SIGERST_AKTIVITAETEN = [
     {% for a in site.aktivitaeten %}
     {
@@ -210,10 +223,10 @@ body_class: karte-fullscreen
     // sich mit der schwebenden Liste oben links überlappen würde.
     var map = L.map("aktivitaeten-map", { scrollWheelZoom: false, zoomControl: false });
     L.control.zoom({ position: "bottomright" }).addTo(map);
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 18,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende'
-    }).addTo(map);
+    // Hintergrund (swisstopo, saisonal) und Orte/Wege kommen aus assets/js/sigerst-karte.js.
+    var hintergrund = SigerstKarte.hintergrund(map, { position: "topright" });
+    var orte = SigerstKarte.orte(map, window.SIGERST_KARTE, { baseurl: BASEURL });
+    var nurOrte = false; // true bei Direktlink auf ein Thema/einen Ort: Aktivitäten ausgeblendet
 
     var alleMarker = [];
     var eintraege = [];
@@ -529,11 +542,8 @@ body_class: karte-fullscreen
       }
     });
 
-    if (alleMarker.length) {
-      fitBoundsMitPadding(L.featureGroup(alleMarker).getBounds());
-    } else {
-      map.setView([47.205, 9.35], 12);
-    }
+    // Startausschnitt: die Umgebung des Hauses, nicht alle Touren der Region.
+    map.setView([47.2, 9.345], 12);
 
     // Nach Layout-Änderungen (Fenstergrösse, Wechsel Desktop/Mobile-Breakpoint)
     // muss Leaflet die Kartengrösse neu vermessen, sonst bleiben Kacheln
@@ -558,7 +568,7 @@ body_class: karte-fullscreen
 
       eintraege.forEach(function (e) {
         var a = e.data;
-        var sichtbar =
+        var sichtbar = !nurOrte &&
           (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
           (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&
           (saison === null || (a.saison_monate || []).some(function (m) { return SAISON_MONATE[saison].indexOf(m) !== -1; }));
@@ -629,6 +639,9 @@ body_class: karte-fullscreen
     // Saison verwirft die Auswahl der anderen.
     function setzeSaison(neu) {
       saison = neu;
+      nurOrte = false;
+      document.getElementById("karte-sidebar").style.display = "";
+      hintergrund.setSaison(neu);
       katCheckboxen.forEach(function (c) { c.checked = false; });
       saisonButtons.forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.saison === saison)); });
       anwendenFilter();
@@ -655,6 +668,33 @@ body_class: karte-fullscreen
     var jetzt = new Date().getMonth() + 1;
     var start = [12, 1, 2, 3].indexOf(jetzt) !== -1 ? "winter" : (jetzt >= 5 && jetzt <= 10 ? "sommer" : null);
     if (start) setzeSaison(start); // ohne das Dropdown zu öffnen
+
+    // Orte: Themen ein-/ausblenden; Direktlinks /karte/?thema=anreise und /karte/?ort=molok
+    var themaBoxen = Array.prototype.slice.call(document.querySelectorAll(".filter-thema"));
+    function anwendenThemen() {
+      themaBoxen.forEach(function (c) { orte.zeige(c.value, c.checked); });
+      var n = themaBoxen.filter(function (c) { return c.checked; }).length;
+      document.getElementById("pill-count-orte").textContent = n ? "(" + n + ")" : "";
+    }
+    themaBoxen.forEach(function (c) { c.addEventListener("change", anwendenThemen); });
+    var params = new URLSearchParams(window.location.search);
+    var wunschThemen = (params.get("thema") || "").split(",").filter(Boolean);
+    var wunschOrt = params.get("ort");
+    if (wunschThemen.length || wunschOrt) {
+      nurOrte = true;
+      document.getElementById("karte-sidebar").style.display = "none"; // leere Liste ausblenden
+      anwendenFilter();
+      themaBoxen.forEach(function (c) { if (wunschThemen.indexOf(c.value) !== -1) c.checked = true; });
+      anwendenThemen();
+      var themaVomOrt = wunschOrt ? orte.oeffne(wunschOrt) : false;
+      if (themaVomOrt) {
+        themaBoxen.forEach(function (c) { if (c.value === themaVomOrt) c.checked = true; });
+        anwendenThemen();
+      } else {
+        var grenzen = orte.grenzen(wunschThemen);
+        if (grenzen.isValid()) map.fitBounds(grenzen, { padding: [60, 60], maxZoom: 17 });
+      }
+    }
   }
 
   try {
