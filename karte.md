@@ -232,6 +232,12 @@ body_class: karte-fullscreen
     // zoomControl: false + eigene Kontrolle unten rechts, da "topleft" (Standard)
     // sich mit der schwebenden Liste oben links überlappen würde.
     var map = L.map("aktivitaeten-map", { scrollWheelZoom: false, zoomControl: false });
+    // Im Vollbild (ab 761px) zoomt das Scrollen die Karte; in der schmalen
+    // Ansicht scrollt es weiterhin die Seite.
+    var vollbildMq = window.matchMedia("(min-width: 761px)");
+    function setzeScrollZoom() { if (vollbildMq.matches) map.scrollWheelZoom.enable(); else map.scrollWheelZoom.disable(); }
+    setzeScrollZoom();
+    if (vollbildMq.addEventListener) vollbildMq.addEventListener("change", setzeScrollZoom);
     L.control.zoom({ position: "bottomright" }).addTo(map);
     // Hintergrund (swisstopo, saisonal) und Orte/Wege kommen aus assets/js/sigerst-karte.js.
     var hintergrund = SigerstKarte.hintergrund(map, { position: "topright" });
