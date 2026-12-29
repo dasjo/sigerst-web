@@ -694,7 +694,8 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 }
 .ort-marker.ort-bus { background: #f2b600; color: #222; }
 .ort-marker.ort-info { background: #555; }
-.ort-marker.ort-entsorgung { background: #6b4c3a; }
+.ort-marker.ort-abfall { background: #444; }
+.ort-marker.ort-recycling { background: #2e8b57; font-size: 17px; }
 .ort-marker.ort-ausflug { background: #a3752c; }
 .ort-popup p { margin: 0.35em 0 0; }
 .ort-popup .ort-links { font-size: 0.92em; }

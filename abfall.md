@@ -26,7 +26,7 @@ Karte besorgen oder aufladen könnt ihr im Spar.
 
 ## Sammelstelle MZG Chuchitobel
 
-Glas, Papier, Karton, Alu und weitere Recyclingmaterialien könnt ihr an der Sammelstelle in Wildhaus entsorgen.
+Glas, Papier, Karton, Alu und weitere Recyclingmaterialien könnt ihr an der [Sammelstelle in Wildhaus]({{ site.baseurl }}/karte/?ort=sammelstelle) entsorgen.
 
 Kunststoffe werden im Supersack gesammelt. Diesen könnt ihr z. B. beim SPAR kaufen. PET-Flaschen werden direkt im Laden zurückgeben.
 

@@ -1,5 +1,5 @@
 # Orte und Wege für die Sigerst-Karte (Seite /karte/ und eingebettete Ausschnitte).
-# thema: anreise | haus  ·  typ: haus | parkplatz | verboten | bus | info | entsorgung | ausflug
+# thema: anreise | haus  ·  typ: haus | parkplatz | verboten | bus | info | abfall | recycling | ausflug
 # Koordinaten aus der früheren Google-My-Maps-Karte «Sigerst Wildhaus» übernommen (29.12.2026).
 orte:
   - id: haus
@@ -61,9 +61,16 @@ orte:
   - id: molok
     name: "Molok (Hauskehricht)"
     thema: haus
-    typ: entsorgung
+    typ: abfall
     koordinaten: [47.20056, 9.36073]
     text: "Nächster Unterflurbehälter für den Hauskehricht. Die weisse Abfall-Karte erhaltet ihr von uns."
+    link: /abfall/
+  - id: sammelstelle
+    name: "Sammelstelle MZG Chuchitobel (Recycling)"
+    thema: haus
+    typ: recycling
+    koordinaten: [47.20479, 9.35176]  # Gebäude MZG Chuchitobel, Steinrütistrasse 2 (OpenStreetMap)
+    text: "Glas, Papier, Karton, Alu und weitere Recyclingmaterialien. Offen Montag 07:00 bis Samstag 16:00, an Sonn- und Feiertagen geschlossen."
     link: /abfall/
   - id: streichelzoo
     name: Streichelzoo

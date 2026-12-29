@@ -84,8 +84,8 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
 </figure>
 
 <figure class="bild">
-  <img src="{{ site.baseurl }}/assets/images/parkplatz-nachbar-nicht-erlaubt.jpg" alt="Parkplätze am Weg – diese gehören zum Nachbarsferienhaus und dürfen nicht genutzt werden" loading="lazy">
-  <figcaption><strong>Nicht erlaubt:</strong> Die Parkplätze, die direkt am Weg zum Haus liegen, gehören zum Nachbarsferienhaus und dürfen nicht genutzt werden.</figcaption>
+  <img src="{{ site.baseurl }}/assets/images/parkplatz-nachbar-nicht-erlaubt.jpg" alt="Parkplätze am Weg – diese gehören zum Nachbarshaus und dürfen nicht genutzt werden" loading="lazy">
+  <figcaption><strong>Nicht erlaubt:</strong> Die Parkplätze, die direkt am Weg zum Haus liegen, gehören zum Nachbarshaus und dürfen nicht genutzt werden.</figcaption>
 </figure>
 
 ### Fussweg zum Haus

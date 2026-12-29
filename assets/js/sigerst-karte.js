@@ -5,7 +5,7 @@
   var QUELLE_ST = '&copy; <a href="https://www.swisstopo.admin.ch/">swisstopo</a>';
   var QUELLE_OSM = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende';
   var WINTERMONATE = [12, 1, 2, 3];
-  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "P", bus: "H", info: "i", entsorgung: "♻", ausflug: "★", essen: "E", laden: "L" };
+  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "P", bus: "H", info: "i", abfall: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6\"/></svg>", recycling: "\u267B\uFE0E", ausflug: "★", essen: "E", laden: "L" };
   var THEMA_FARBE = { anreise: "#1f5f8b", haus: "#6b4c3a" };
 
   function esc(s) {
@@ -83,7 +83,7 @@
       var v = o.versatz || [0, 0]; // Symbol leicht verschieben, wenn zwei Orte fast aufeinander liegen
       var icon = L.divIcon({
         className: "",
-        html: '<span class="ort-marker ort-' + esc(o.typ) + '">' + esc(o.zeichen || ZEICHEN[o.typ] || "•") + "</span>",
+        html: '<span class="ort-marker ort-' + esc(o.typ) + '">' + (o.zeichen ? esc(o.zeichen) : (ZEICHEN[o.typ] || "•")) + "</span>",
         iconSize: [30, 30], iconAnchor: [15 - v[0], 15 - v[1]], popupAnchor: [v[0], v[1] - 15]
       });
       var html = '<div class="ort-popup"><strong>' + esc(o.name) + "</strong>" +
