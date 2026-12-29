@@ -6,52 +6,54 @@ description: So heizt ihr das Ferienhaus Sigerst – Schwedenofen, Elektroöfen 
 
 # Heizung & Ofen
 
-## Wie das Haus beheizt wird
+## Überblick
 
-- Die **Solaranlage** heizt das Wasser, den Küchenboden sowie den Boden im Eingangsbereich und im Bad
-- Der **Schwedenofen** in der Stube ist die Hauptheizung; er wärmt auch den Küchenboden und das Bad
-- Alle Zimmer und das untere Bad haben **Elektroöfen**
+- **Schwedenofen** in der Stube: die Hauptheizung, wärmt auch den Küchenboden und das Bad
+- **Solaranlage:** heizt Wasser, Küchenboden sowie den Boden im Eingangsbereich und im Bad
+  - Im Winter Schnee mit dem Besen herunterkehren, so arbeitet sie besser
+- **Elektroöfen:** in allen Zimmern und im unteren Bad
+- **Fussbodenheizung:** siehe [Check-in]({{ site.baseurl }}/checkin/)
 
-## Holz
+## Holz holen
 
-- Ihr findet es im **Holzschuppen unter der Solarthermie**
-  - **Im Winter:** Liegt Schnee auf der Solarthermie, kehrt ihn mit dem Besen herunter – so arbeitet sie besser
-- Nehmt das Holz aus dem **rechten Abschnitt**, das Holz weiter links ist noch feucht bzw. am Trocknen
+Im **Holzschuppen unter der Solarthermie**, aus dem **rechten Abschnitt**. Das Holz weiter links ist noch am Trocknen.
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/haus/holzschuppen.jpg"><img src="{{ site.baseurl }}/assets/images/haus/holzschuppen.jpg" alt="Holzschuppen mit offener Tür beim rechten Abschnitt" loading="lazy"></a>
   <figcaption>Das trockene Holz liegt rechts, bei der offenen Tür</figcaption>
 </figure>
 
-## Schwedenofen
+## Anfeuern
 
-- Nicht überheizen und die Schublade geschlossen lassen
-- Den oberen Hebel in seiner Position lassen
-- **Luftzufuhr** mit dem unteren Schieber regulieren: zum Anfeuern ganz nach rechts, wenn das Feuer gut brennt in die Mitte
+Von oben nach unten:
+
+1. Grosse Scheite unten in den Ofen schichten
+2. Darauf dünne Scheite (ideal Tanne, etwa 3 × 3 cm) kreuzweise legen
+3. Luftschieber ganz nach **rechts**
+4. Anzündhilfe oben in die Mitte setzen und anzünden – kein Papier
+
+Mehr dazu: [Fair feuern (Ostluft)](https://www.ostluft.ch/auswirkung-handeln/fairfeuern)
+
+## Weiterheizen
+
+- Brennt das Feuer gut, den Luftschieber in die **Mitte** stellen
+- Den Ofen nicht überfüllen und nicht überheizen
+- Die Schublade geschlossen lassen
+- Den oberen Hebel nicht verstellen
+- Keinen Abfall, Karton oder behandeltes Holz verbrennen
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/haus/ofen-wohnzimmer.jpg"><img src="{{ site.baseurl }}/assets/images/haus/ofen-wohnzimmer.jpg" alt="Schwedenofen mit markiertem Luftschieber und oberem Hebel" loading="lazy"></a>
   <figcaption>Rot umrandet: Luftschieber. Die zweite Linie zeigt den Hebel, der so bleiben soll.</figcaption>
 </figure>
 
-## Anfeuern (von oben nach unten)
+## Elektroöfen
 
-1. Nur trockenes Holz verwenden: die grossen Scheite unten in den Ofen schichten
-2. Darauf ein paar dünne Scheite (ideal Tanne, etwa 3 × 3 cm) kreuzweise legen
-3. Eine Anzündhilfe in die Mitte oben setzen und anzünden – kein Papier
-4. Luftschieber zum Anfeuern ganz nach rechts, wenn das Feuer gut brennt in die Mitte
-5. Beim Nachlegen den Ofen nicht überfüllen
-6. Keinen Abfall, Karton oder behandeltes Holz verbrennen
-
-Mehr dazu: [Fair feuern (Ostluft)](https://www.ostluft.ch/auswirkung-handeln/fairfeuern)
-
-## Zimmer im 2. Stock
-
-Bei Bedarf den Elektroofen einschalten (unterer Pfeil) und am Thermostat die gewünschte Schlaftemperatur wählen (oberer Pfeil).
+Bei Bedarf einschalten und am Thermostat die gewünschte Temperatur wählen. Im Bild ein Zimmer im 2. Stock.
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/haus/ofen-2-stock.jpg"><img src="{{ site.baseurl }}/assets/images/haus/ofen-2-stock.jpg" alt="Zimmer im 2. Stock: Thermostat links, Elektroofen unter dem Fenster" loading="lazy"></a>
   <figcaption>Thermostat (links) und Elektroofen (unter dem Fenster)</figcaption>
 </figure>
 
-Beim Abreisen: siehe [Checkliste Abreise]({{ site.baseurl }}/abreise/).
+Vor der Abreise: siehe [Checkliste Abreise]({{ site.baseurl }}/abreise/).
