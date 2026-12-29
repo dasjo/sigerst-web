@@ -183,6 +183,8 @@ orte:
     koordinaten: [47.20083, 9.34319]
     web: "https://www.google.com/maps/place/Restaurant+Eisb%C3%A4rst%C3%BCbli/data=!4m2!3m1!1s0x479b28ea062d88c9:0x40d8087c5e9d537e"
   - id: hagbeizli
+    bild: /assets/images/kulinarik/hagbeizli.jpg
+    website: "https://www.hagbeizli.ch/"
     gruppe: "Wildhaus"
     name: "Hagbeizli Familie Frei"
     thema: kulinarik
@@ -240,6 +242,8 @@ orte:
     koordinaten: [47.19206, 9.32695]
     web: "https://www.google.com/maps/search/?api=1&query=Restaurant+Gade+mini+Beiz+Unterwasser"
   - id: roessli
+    bild: /assets/images/kulinarik/roessli.jpg
+    website: "https://www.roessli-toggenburg.ch/"
     gruppe: "Alt St. Johann"
     name: "Restaurant Rössli Alt St. Johann"
     thema: kulinarik
@@ -325,6 +329,7 @@ orte:
     website: "https://wildhaus.ch/de/bergsommer/gastronomie/berggasthaus-gamsalp.html"
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Gamsalp+Wildhaus"
   - id: iltios
+    bild: /assets/images/kulinarik/iltios.jpg
     gruppe: "Berggasthäuser"
     website: "https://www.chaeserrugg.ch/de/geniessen/restaurants/bergrestaurant-iltios"
     name: "Bergrestaurant Iltios"
@@ -334,6 +339,7 @@ orte:
     text: "Bei der Bergstation der Standseilbahn Unterwasser–Iltios."
     web: "https://www.google.com/maps/search/?api=1&query=Bergrestaurant+Iltios+Unterwasser"
   - id: stoefeli
+    bild: /assets/images/kulinarik/stoefeli.jpg
     gruppe: "Berggasthäuser"
     website: "https://www.chaeserrugg.ch/de/geniessen/restaurants/berggasthaus-stoefeli"
     name: "Berggasthaus Stöfeli"
