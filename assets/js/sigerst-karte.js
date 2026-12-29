@@ -33,13 +33,15 @@
     };
     var vonHand = false;
     var aktiv = null;
+    if (opts.start && !ebenen[opts.start]) opts.start = null;
     function setze(key) {
       if (aktiv === key) return;
       if (aktiv) map.removeLayer(ebenen[aktiv]);
       aktiv = key;
       ebenen[key].addTo(map);
     }
-    setze(istWinter() ? "winter" : "sommer");
+    setze(opts.start || (istWinter() ? "winter" : "sommer"));
+    if (opts.start) vonHand = true;
     if (opts.auswahl !== false) {
       L.control.layers(
         { "Landeskarte": ebenen.sommer, "Winterkarte": ebenen.winter, "Luftbild": ebenen.luft, "OpenStreetMap": ebenen.osm },
@@ -125,6 +127,7 @@
     if (gruppen.immer) gruppen.immer.addTo(map);
     var api = {
       themen: Object.keys(gruppen).filter(function (t) { return t !== "immer"; }),
+      aktualisiere: zeigeNahe,
       zeige: function (thema, an) {
         var g = gruppen[thema];
         if (!g) return;
@@ -158,13 +161,15 @@
     var el = document.getElementById(elId);
     if (!el || typeof L === "undefined") return;
     var map = L.map(el, { scrollWheelZoom: false });
-    hintergrund(map, { position: "topright" });
+    var nah = opts.ansicht === "haus"; // Nahansicht des Hauses auf dem Luftbild
+    hintergrund(map, { position: "topright", start: nah ? "luft" : null });
     var o = orte(map, daten, { baseurl: opts.baseurl });
     var themen = opts.themen || [];
     themen.forEach(function (t) { o.zeige(t, true); });
     var b = o.grenzen(themen);
     function einpassen() {
       map.invalidateSize();
+      if (nah) { map.setView([47.20098, 9.37088], 20, { animate: false }); o.aktualisiere(); return; }
       if (b.isValid()) map.fitBounds(b, { padding: [30, 30], maxZoom: 17 });
       else map.setView([47.201, 9.3709], 16);
     }

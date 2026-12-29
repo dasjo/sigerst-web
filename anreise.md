@@ -109,7 +109,7 @@ Weitere Infos zur Anreise und Mobilität vor Ort: [Anreise & Mobilität – Togg
 
 
 <div class="guest-only" hidden>
-<p><strong>Für private Gäste:</strong> Anleitung zum <a href="{{ site.baseurl }}/raupenfahrzeug/">Raupenfahrzeug</a>.</p>
+<p><strong>Für private Gäste:</strong> Anleitung zur <a href="{{ site.baseurl }}/motorkarette/">Motorkarette</a>.</p>
 </div>
 
 **Einkaufs-Tipp:** Vor dem Check-in im **Spar Wildhaus** Lebensmittel besorgen und gleich mitnehmen. In Unterwasser gibt es zudem einen Coop.

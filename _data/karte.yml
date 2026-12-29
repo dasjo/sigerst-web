@@ -117,7 +117,7 @@ orte:
     ab_zoom: 18
     koordinaten: [47.201015, 9.370771]  # aus dem Luftbild swisstopo abgelesen
     text: "Links am Haus. Hier steht die Motorkarette für private Gäste."
-    link: /raupenfahrzeug/
+    link: /motorkarette/
   - id: molok
     name: "Molok (Hauskehricht)"
     thema: haus

@@ -1,6 +1,7 @@
 {%- comment -%}
   Eingebetteter Ausschnitt der Sigerst-Karte.
   Aufruf: {% include karte-klein.html thema="anreise" %}  (mehrere Themen mit Komma)
+  Mit ansicht="haus": Nahansicht des Hauses auf dem Luftbild.
 {%- endcomment -%}
 {%- assign kid = include.thema | replace: ",", "-" | prepend: "karte-klein-" -%}
 <div class="karte-klein">
@@ -14,7 +15,7 @@
   (function () {
     var daten = {{ site.data.karte | jsonify }};
     var themen = {{ include.thema | split: "," | jsonify }};
-    function start() { SigerstKarte.klein({{ kid | jsonify }}, daten, { themen: themen, baseurl: {{ site.baseurl | jsonify }} }); }
+    function start() { SigerstKarte.klein({{ kid | jsonify }}, daten, { themen: themen, baseurl: {{ site.baseurl | jsonify }}, ansicht: {{ include.ansicht | jsonify }} }); }
     if (typeof L === "undefined") window.addEventListener("load", start); else start();
   })();
 </script>
