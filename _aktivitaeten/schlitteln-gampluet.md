@@ -17,8 +17,8 @@ seite: /winteraktivitaeten/#schlitteln
 links:
   - titel: Gamplüt Winter
     url: https://www.gamplüt.ch/erlebnisse/winter/
-bild: /assets/images/aktivitaeten/commons-gampluet.jpg
-bild_quelle: "Ark001, CC BY-SA 4.0, Wikimedia Commons: Wildhaus Gamplüt vonO.jpg"
+bild: /assets/images/aktivitaeten/commons-schafberg.jpg
+bild_quelle: "Umgebungsbild Wildhaus – Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
 ---
 
 Ca. 6 km präparierter Schlittelweg zurück ins Dorf. Hoch mit der Gondelbahn, Verleih an der Bergstation.

@@ -24,8 +24,8 @@ seite: /wandern-ausflugsziele/#laufrunde-wildhaus
 links:
   - titel: Komoot-Tour
     url: https://www.komoot.com/de-de/tour/3118123341
-bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
-bild_quelle: "Hansueli Krapf, CC BY-SA 3.0, Wikimedia Commons: 2015-01-01 11-38-30 1027.0 Switzerland Kanton St. Gallen Wildhaus Wildhaus SG.JPG"
+bild: /assets/images/aktivitaeten/commons-schwendisee.jpg
+bild_quelle: "Adrian Michael, CC BY 2.5, Wikimedia Commons: Schwendisee Säntis.jpg"
 ---
 
 Anspruchsvolle Laufrunde ab Wildhaus: 8,3 km, 310 Hm Auf- und Abstieg, Tempo ca. 7:26 min/km. Überwiegend Neben- und Feldwege.

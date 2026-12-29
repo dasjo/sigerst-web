@@ -26,8 +26,8 @@ links:
     url: https://wegwandern.ch/wanderung/toggenburger-hoehenweg-wanderung-wandern/
   - titel: Seilbahn Selun
     url: https://selunbahn.ch/Seilbahn/
-bild: /assets/images/aktivitaeten/commons-sellamatt.jpg
-bild_quelle: "Patrick Nouhailler, CC BY-SA 3.0, Wikimedia Commons: Sellamatt - Zinggen ( Alt St. Johann ) - panoramio (64).jpg"
+bild: /assets/images/aktivitaeten/klangweg-toggenburg.jpg
+bild_quelle: "Umgebungsbild Churfirsten – Foto von klangwelt.ch"
 ---
 
 Teilabschnitt des Toggenburger Höhenwegs, ab Alp Selun (mit der Holzkisten-Seilbahn ab Starkenbach erreichbar) zur Alp Sellamatt. Sanftes Auf und Ab unterhalb der Churfirstengipfel, vorbei am Wildmannlisloch (Höhle, Taschenlampe empfohlen) und der Bergbeiz Wildmannli. 5,8 km, 188 Hm im Aufstieg, 380 Hm im Abstieg, ca. 1:40 h. Von der Alp Sellamatt bringt die Sessel-/Gondelbahn zurück ins Tal.

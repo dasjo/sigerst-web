@@ -22,8 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto talabwärts nach Stein SG"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/7625/skitouren/3554
-bild: /assets/images/aktivitaeten/commons-gulmen.jpg
-bild_quelle: "Drdamage, CC BY-SA 4.0, Wikimedia Commons: Gulmen (south).JPG"
+bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
+bild_quelle: "Umgebungsbild Winter bei Wildhaus – Hansueli Krapf, CC BY-SA 3.0, Wikimedia Commons: 2015-01-01 11-38-30 1027.0 Switzerland Kanton St. Gallen Wildhaus Wildhaus SG.JPG"
 ---
 
 Skitour von Stein auf den Gulmen (1788 m).

@@ -17,8 +17,8 @@ seite: /winteraktivitaeten/#winterwandern--schneeschuhlaufen
 links:
   - titel: Winterwandern Toggenburg
     url: https://toggenburg.swiss/de/winterwandern-schneeschuhlaufen.html
-bild: /assets/images/aktivitaeten/commons-schwendisee.jpg
-bild_quelle: "Adrian Michael, CC BY 2.5, Wikimedia Commons: Schwendisee Säntis.jpg"
+bild: /assets/images/aktivitaeten/commons-schwendisee-winter.jpg
+bild_quelle: "Adrian Michael, CC BY 2.5, Wikimedia Commons: Schwendisee Winter.JPG"
 ---
 
 Flache, familientaugliche Runde von ca. 4,3 km, auch als einfacher Schneeschuh-Trail.

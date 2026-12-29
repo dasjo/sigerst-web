@@ -22,8 +22,8 @@ anreise: "Ab Ferienhaus mit Postauto oder Auto nach Alt St. Johann"
 links:
   - titel: SAC-Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/1085/skitouren/2940
-bild: /assets/images/aktivitaeten/commons-luetispitz.jpg
-bild_quelle: "Ramessos, CC BY-SA 3.0, Wikimedia Commons: Luetispitz12.jpg"
+bild: /assets/images/aktivitaeten/commons-wildhaus.jpg
+bild_quelle: "Umgebungsbild Winter bei Wildhaus – Hansueli Krapf, CC BY-SA 3.0, Wikimedia Commons: 2015-01-01 11-38-30 1027.0 Switzerland Kanton St. Gallen Wildhaus Wildhaus SG.JPG"
 ---
 
 Anspruchsvolle Skitour von Alt St. Johann auf den Lütispitz (1986 m).

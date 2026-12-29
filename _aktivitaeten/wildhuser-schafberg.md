@@ -24,8 +24,8 @@ seite: /wandern-ausflugsziele/#wildhuser-schafberg-2373-m
 links:
   - titel: SAC Tourenportal
     url: https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/wildhuser-schofberg-schafberg-2216/berg-und-alpinwandern/
-bild: /assets/images/aktivitaeten/commons-schafberg.jpg
-bild_quelle: "Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
+bild: /assets/images/aktivitaeten/commons-altmann.jpg
+bild_quelle: "Umgebungsbild Alpstein – Roland Zumbühl (Picswiss), CC BY-SA 3.0, Wikimedia Commons: Picswiss AI-04-22.jpg"
 ---
 
 Imposanter Aussichtsberg im Alpstein mit 360°-Gipfelblick auf Toggenburg, Alpstein und Glarner Alpen. Alpine Bergwanderung.

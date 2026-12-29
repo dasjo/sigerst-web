@@ -17,8 +17,8 @@ seite: /skifahren/
 links:
   - titel: Chäserrugg
     url: https://www.chaeserrugg.ch
-bild: /assets/images/aktivitaeten/commons-iltios.jpg
-bild_quelle: "Adrian Michael, CC BY 2.5, Wikimedia Commons: Iltios mit Gondel2.jpeg"
+bild: /assets/images/aktivitaeten/commons-selun.jpg
+bild_quelle: "Umgebungsbild Churfirsten – Manuae, CC BY-SA 3.0, Wikimedia Commons: Churfirsten im Winter.jpg"
 ---
 
 Skifahren über Unterwasser mit Panorama und Gipfelrestaurant auf dem Chäserrugg.

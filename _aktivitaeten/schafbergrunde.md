@@ -24,8 +24,8 @@ seite: /wandern-ausflugsziele/#schafbergrunde
 links:
   - titel: SchafbergRunde auf outdooractive.com
     url: https://www.outdooractive.com/de/route/wanderung/wildhaus-alt-st.-johann/schafbergrunde/268980903/
-bild: /assets/images/aktivitaeten/commons-schafberg.jpg
-bild_quelle: "Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
+bild: /assets/images/aktivitaeten/commons-altmann.jpg
+bild_quelle: "Umgebungsbild Alpstein – Roland Zumbühl (Picswiss), CC BY-SA 3.0, Wikimedia Commons: Picswiss AI-04-22.jpg"
 ---
 
 Grosse Gratrunde über Girespitz, Wildhuser Schafberg (2373 m) und Altmann (2435 m). Ausgedehntere Variante zum einfachen Gipfelanstieg bei [[wildhuser-schafberg]].
