@@ -14,7 +14,7 @@ Das Skigebiet Wildhaus liegt direkt vor der Haustür – zwischen den Churfirste
 
 ### Mit dem Postauto (ganzjährig)
 
-Der einfachste Weg: Zu Fuss zur Bushaltestelle **Wildhaus, Bären**, mit dem **Postauto 797** Richtung Dorf bis Wildhaus Dorf und mit dem 790  Haltestelle **Wildhaus, Lisighaus**. Von dort sind es ca. **5 Gehminuten** zur Talstation der Sesselbahn.
+Der einfachste Weg: zu Fuss zur Bushaltestelle **Wildhaus, Bären**, mit dem **Postauto 797** Richtung Dorf bis **Wildhaus, Dorf**, dann mit der **Linie 790** bis zur Haltestelle **Wildhaus, Lisighaus**. Von dort sind es ca. **5 Gehminuten** zur Talstation der Sesselbahn.
 
 Fahrplan: [SBB – Bären → Lisighaus](https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?von=Wildhaus,+Bären&nach=Wildhaus,+Lisighaus)
 
