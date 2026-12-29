@@ -1,0 +1,23 @@
+---
+title: Langlaufloipen Wildhaus
+kategorie: langlauf
+schwierigkeit:
+  skala: keine
+  einfach: leicht
+saison:
+  monate: [12, 1, 2, 3]
+  hinweis: "Je nach Schneelage und Betrieb"
+gpx: null
+start:
+  name: Wildhaus Dorf
+  koordinaten: [47.20082, 9.33991]
+familienfreundlich: true
+anreise: "Ab Ferienhaus zu Fuss oder mit Postauto bzw. Skibus"
+seite: /winteraktivitaeten/#langlauf
+links:
+  - titel: Toggenburg Langlauf
+    url: https://toggenburg.swiss/de/langlaufen.html
+bild: null
+---
+
+Kurze 2-km-Rundloipe und leicht wellige 5-km-Loipe im Dorf, ideal zum Einsteigen.

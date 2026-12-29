@@ -7,7 +7,7 @@ Eine Datei pro Aktivität. Das Front Matter ist die Datenstruktur, der Body eine
 | Feld | Typ | Pflicht | Beschreibung |
 |---|---|---|---|
 | `title` | String | ✅ | Anzeigename |
-| `kategorie` | Enum | ✅ | `wandern`, `klettern`, `bike`, `laufen`, `skitour`, `baden`, `kulinarik` |
+| `kategorie` | Enum | ✅ | `wandern`, `klettern`, `bike`, `laufen`, `skitour`, `skifahren`, `langlauf`, `winterwanderung`, `weitere`, `baden`, `kulinarik` |
 | `dauer.von` / `dauer.bis` | Zahl (h) | ✅ | Reine Aktivitätsdauer |
 | `dauer.zustieg` | Zahl (h) | – | Falls relevant |
 | `schwierigkeit.skala` | Enum | ✅ | `SAC-T`, `SAC-Ski`, `franzoesisch`, `S`, `keine` |

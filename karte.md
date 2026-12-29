@@ -94,6 +94,10 @@ body_class: karte-fullscreen
     baden: "#1f6f8b",
     bike: "#7a4fa0",
     skitour: "#3a6ea5",
+    skifahren: "#c0392b",
+    langlauf: "#0f8b8d",
+    winterwanderung: "#5b7fbf",
+    weitere: "#777777",
     kulinarik: "#a3752c"
   };
   function farbe(kat) { return FARBEN[kat] || "#555"; }
@@ -444,8 +448,8 @@ body_class: karte-fullscreen
       var kategorieLabel = a.kategorie ? a.kategorie.charAt(0).toUpperCase() + a.kategorie.slice(1) : "";
       var badges =
         '<span class="badge badge-kategorie">' + escapeHtml(kategorieLabel) + "</span>" +
-        '<span class="badge">' + escapeHtml(a.schwierigkeit_wert) + "</span>" +
-        '<span class="badge">' + a.dauer_von + "–" + a.dauer_bis + " h</span>" +
+        (a.schwierigkeit_wert ? '<span class="badge">' + escapeHtml(a.schwierigkeit_wert) + "</span>" : "") +
+        (a.dauer_von ? '<span class="badge">' + a.dauer_von + "–" + a.dauer_bis + " h</span>" : "") +
         (a.hoehenmeter ? '<span class="badge">' + a.hoehenmeter + " Hm</span>" : "") +
         (a.familienfreundlich ? '<span class="badge badge-familie">Familienfreundlich</span>' : "");
 
