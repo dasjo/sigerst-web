@@ -1,5 +1,5 @@
 ---
-title: Skitour Obersäss-Nideri (Frümseltal)
+title: Skitour Frümseltal (Obersäss-Nideri)
 kategorie: skitour
 dauer:
   von: 3.5
