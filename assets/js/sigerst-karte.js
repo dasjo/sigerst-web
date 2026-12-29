@@ -142,5 +142,19 @@
     return map;
   }
 
-  window.SigerstKarte = { hintergrund: hintergrund, orte: orte, klein: klein };
+  // Darstellung von Pisten und Liften (GPX <type>): Farbe nach Schwierigkeit.
+  // Pisten sind talwärts gezeichnet, Lifte bergwärts; so läuft auch die Animation.
+  var SEG = {
+    "piste-novice": { color: "#1565c0", weight: 4, dash: null },
+    "piste-easy": { color: "#1565c0", weight: 4, dash: null },
+    "piste-intermediate": { color: "#d32f2f", weight: 4, dash: null },
+    "piste-advanced": { color: "#111111", weight: 4, dash: null },
+    "piste-expert": { color: "#111111", weight: 4, dash: null },
+    "piste-freeride": { color: "#e08a00", weight: 3, dash: "6 6" },
+    "piste-unknown": { color: "#666666", weight: 3, dash: null },
+    "lift": { color: "#3d3d3d", weight: 3, dash: "10 6", lift: true }
+  };
+  function segStil(typ) { return SEG[typ] || null; }
+
+  window.SigerstKarte = { hintergrund: hintergrund, orte: orte, klein: klein, segStil: segStil };
 })();

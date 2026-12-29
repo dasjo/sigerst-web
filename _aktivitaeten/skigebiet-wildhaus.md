@@ -7,7 +7,8 @@ schwierigkeit:
 saison:
   monate: [12, 1, 2, 3]
   hinweis: "Je nach Schneelage und Betrieb"
-gpx: null
+gpx: /assets/gpx/skigebiet-wildhaus.gpx
+gpx_quelle: "Pisten und Lifte: © OpenStreetMap-Mitwirkende (ODbL)"
 start:
   name: Talstation Sesselbahn, Lisighaus
   koordinaten: [47.20132, 9.34198]

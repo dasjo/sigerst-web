@@ -9,7 +9,7 @@ schwierigkeit:
   wert: T1
   einfach: leicht
 saison:
-  monate: [4, 5, 6, 7, 8, 9, 10, 11]
+  monate: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
   hinweis: "Kurzer, leicht begehbarer Abschnitt, für alle Fitnesslevel geeignet"
 gpx: /assets/gpx/alte-landstrasse.gpx
 gpx_quelle: "Echter GPX-Export von Trailforks (Alte Landstrasse Trail, 26 Punkte, mit Höhendaten)"

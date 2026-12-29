@@ -7,14 +7,17 @@ schwierigkeit:
 saison:
   monate: [12, 1, 2, 3]
   hinweis: "Je nach Schneelage und Betrieb"
-gpx: null
+gpx: /assets/gpx/schlitteln-gampluet.gpx
 start:
-  name: Talstation Gamplütbahn, Lisighaus
-  koordinaten: [47.2013, 9.342]
+  name: "Bergstation Gamplüt"
+  koordinaten: [47.2132, 9.3432]
+distanz_km: 4.2
 familienfreundlich: true
 anreise: "Ab Ferienhaus zu Fuss oder mit Postauto bzw. Skibus"
 seite: /winteraktivitaeten/#schlitteln
 links:
+  - titel: Tour auf toggenburg.swiss
+    url: https://toggenburg.swiss/de/tourenportal.html?ipd=801518573
   - titel: Gamplüt Winter
     url: https://www.gamplüt.ch/erlebnisse/winter/
 bild: /assets/images/aktivitaeten/commons-schafberg.jpg

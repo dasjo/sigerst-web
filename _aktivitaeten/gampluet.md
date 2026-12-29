@@ -9,7 +9,7 @@ schwierigkeit:
   wert: T2
   einfach: mittel
 saison:
-  monate: [5, 6, 7, 8, 9, 10]
+  monate: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
   hinweis: "Gondelbahn saisonal in Betrieb (solarbetrieben) – Alternative zur Wanderung"
 gpx: /assets/gpx/gampluet.gpx
 gpx_quelle: BRouter (OSM-Wanderwegnetz), grob aufgelöst – Verlauf prüfen

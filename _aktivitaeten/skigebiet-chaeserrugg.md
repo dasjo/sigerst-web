@@ -7,7 +7,8 @@ schwierigkeit:
 saison:
   monate: [12, 1, 2, 3]
   hinweis: "Je nach Schneelage und Betrieb"
-gpx: null
+gpx: /assets/gpx/skigebiet-chaeserrugg.gpx
+gpx_quelle: "Pisten und Lifte: © OpenStreetMap-Mitwirkende (ODbL)"
 start:
   name: Unterwasser (Iltiosbahn)
   koordinaten: [47.19952, 9.30796]

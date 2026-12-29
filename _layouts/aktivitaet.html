@@ -97,7 +97,8 @@ layout: default
             var pts = Array.prototype.slice.call(trkEl.querySelectorAll("trkpt")).map(function (el) {
               return [parseFloat(el.getAttribute("lat")), parseFloat(el.getAttribute("lon"))];
             });
-            return { name: nameEl ? nameEl.textContent : "", pts: pts };
+            var typEl = trkEl.querySelector("type");
+            return { name: nameEl ? nameEl.textContent : "", typ: typEl ? typEl.textContent : "", pts: pts };
           })
           .filter(function (seg) { return seg.pts.length > 1; });
 
@@ -106,14 +107,16 @@ layout: default
           var istAccess = /access|connector/i.test(seg.name || "");
           // Wie auf der Kartenseite bei der Auswahl: weisse Aussenlinie, darüber der
           // Track mit fliessender Strich-Animation (.track-aktiv) in Laufrichtung.
-          L.polyline(seg.pts, { color: "#fff", weight: istAccess ? 6 : 10, opacity: 0.85, interactive: false }).addTo(map);
-          L.polyline(seg.pts, {
-            color: farbe,
-            weight: istAccess ? 3 : 6,
+          L.polyline(seg.pts, { color: "#fff", weight: seg.typ ? 8 : (istAccess ? 6 : 10), opacity: 0.85, interactive: false }).addTo(map);
+          var stil = SigerstKarte.segStil(seg.typ); // Pisten/Lifte: eigene Farben
+          var linie = L.polyline(seg.pts, {
+            color: stil ? stil.color : farbe,
+            weight: stil ? stil.weight + 1 : (istAccess ? 3 : 6),
             opacity: istAccess ? 0.6 : 1,
             dashArray: istAccess ? "2 6" : null,
             className: istAccess ? "" : "track-aktiv"
           }).addTo(map);
+          if (seg.name && stil) linie.bindTooltip(seg.name, { sticky: true });
           allePts = allePts.concat(seg.pts);
         });
 

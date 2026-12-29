@@ -33,7 +33,7 @@ body_class: karte-fullscreen
         <fieldset class="filter-saison" data-saison="winter">
           <legend>Winter</legend>
           {% assign kategorien = site.aktivitaeten | map: "kategorie" | uniq | sort %}
-          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == true %}
+          {% for k in kategorien %}{% assign ist_winter = false %}{% if "skifahren,langlauf,skitour,winterwanderung,weitere" contains k %}{% assign ist_winter = true %}{% endif %}{% if ist_winter == true or k == "huette" or k == "wandern" %}
           <label><input type="checkbox" class="filter-kat" value="{{ k }}" autocomplete="off"> {{ k | capitalize }}</label>{% endif %}{% endfor %}
         </fieldset>
         <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
@@ -162,7 +162,8 @@ body_class: karte-fullscreen
           var pts = Array.prototype.slice.call(trkEl.querySelectorAll("trkpt")).map(function (el) {
             return [parseFloat(el.getAttribute("lat")), parseFloat(el.getAttribute("lon"))];
           });
-          return { name: nameEl ? nameEl.textContent : "", pts: pts };
+          var typEl = trkEl.querySelector("type");
+          return { name: nameEl ? nameEl.textContent : "", typ: typEl ? typEl.textContent : "", pts: pts };
         })
         .filter(function (seg) { return seg.pts.length > 1; });
       var wpts = Array.prototype.slice.call(xml.querySelectorAll("wpt")).map(function (el) {
@@ -259,7 +260,8 @@ body_class: karte-fullscreen
       if (eintrag.trkpts && eintrag.trkpts.length > 1) {
         fitBoundsMitPadding(L.latLngBounds(eintrag.trkpts));
       } else if (eintrag.data.start_koordinaten) {
-        map.setView(eintrag.data.start_koordinaten, 14, { animate: true });
+        // Nur ein Punkt: nah heran, drei Stufen unter dem Maximum (19).
+        map.setView(eintrag.data.start_koordinaten, 16, { animate: true });
       }
     }
 
@@ -493,13 +495,16 @@ body_class: karte-fullscreen
           var allePts = [];
           gpx.segments.forEach(function (seg) {
             var istAccess = /access|connector/i.test(seg.name || "");
+            // Pisten und Lifte (GPX <type>) bekommen eigene Farben statt der Kategorie-Farbe.
+            var stil = SigerstKarte.segStil(seg.typ);
             var linie = L.polyline(seg.pts, {
-              color: farbeKat,
-              weight: istAccess ? 2 : 4,
-              opacity: istAccess ? 0.5 : 0.75,
-              dashArray: istAccess ? "2 6" : null,
+              color: stil ? stil.color : farbeKat,
+              weight: stil ? stil.weight : (istAccess ? 2 : 4),
+              opacity: stil ? 0.9 : (istAccess ? 0.5 : 0.75),
+              dashArray: stil ? stil.dash : (istAccess ? "2 6" : null),
               interactive: false
             });
+            if (seg.name && stil) linie.bindTooltip(seg.name, { sticky: true });
             // Die sichtbare Linie ist oft nur 2-4px breit – das ist mit der Maus
             // kaum präzise zu treffen. Eine unsichtbare, breitere "Hit-Linie"
             // (gleiche Punkte, opacity 0, weight 16) übernimmt Klick/Hover statt
@@ -571,7 +576,7 @@ body_class: karte-fullscreen
         var sichtbar = !nurOrte &&
           (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
           (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&
-          (saison === null || (a.saison_monate || []).some(function (m) { return SAISON_MONATE[saison].indexOf(m) !== -1; }));
+          (saison === null || a.kategorie === "huette" || (a.saison_monate || []).some(function (m) { return SAISON_MONATE[saison].indexOf(m) !== -1; }));
 
         if (sichtbar) {
           if (!map.hasLayer(e.layerGroup)) e.layerGroup.addTo(map);

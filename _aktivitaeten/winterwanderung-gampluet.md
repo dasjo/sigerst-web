@@ -7,14 +7,17 @@ schwierigkeit:
 saison:
   monate: [12, 1, 2, 3]
   hinweis: "Je nach Schneelage und Betrieb"
-gpx: null
+gpx: /assets/gpx/winterwanderung-gampluet.gpx
 start:
-  name: Lisighaus, Wildhaus
-  koordinaten: [47.2013, 9.342]
+  name: "Wildhaus"
+  koordinaten: [47.2133, 9.3435]
+distanz_km: 7.7
 familienfreundlich: true
 anreise: "Ab Ferienhaus zu Fuss oder mit Postauto bzw. Skibus"
 seite: /winteraktivitaeten/#winterwandern--schneeschuhlaufen
 links:
+  - titel: Tour auf toggenburg.swiss
+    url: https://toggenburg.swiss/de/tourenportal.html?ipd=34564324
   - titel: Winterwandern Toggenburg
     url: https://toggenburg.swiss/de/winterwandern-schneeschuhlaufen.html
 bild: /assets/images/aktivitaeten/commons-schafberg.jpg
