@@ -80,10 +80,11 @@
         .bindTooltip(w.name, { sticky: true }).addTo(gruppe(w.thema));
     });
     (daten.orte || []).forEach(function (o) {
+      var v = o.versatz || [0, 0]; // Symbol leicht verschieben, wenn zwei Orte fast aufeinander liegen
       var icon = L.divIcon({
         className: "",
         html: '<span class="ort-marker ort-' + esc(o.typ) + '">' + esc(o.zeichen || ZEICHEN[o.typ] || "•") + "</span>",
-        iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -15]
+        iconSize: [30, 30], iconAnchor: [15 - v[0], 15 - v[1]], popupAnchor: [v[0], v[1] - 15]
       });
       var html = '<div class="ort-popup"><strong>' + esc(o.name) + "</strong>" +
         (o.text ? "<p>" + esc(o.text) + "</p>" : "") +

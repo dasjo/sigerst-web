@@ -16,6 +16,7 @@ orte:
     text: "Postauto-Linie 797 ab Buchs SG. Von hier rund 10 Minuten zu Fuss bergauf zum Haus."
   - id: parkplatz-sigerst
     zeichen: P1
+    versatz: [-11, -5]  # Pixel; P1 und P2 liegen nur rund 12 m auseinander
     name: "Parkplatz 1 «Sigerst»"
     thema: anreise
     typ: parkplatz
@@ -23,6 +24,7 @@ orte:
     text: "Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Plätze daneben sind Anwohner:innen vorbehalten."
   - id: parkplatz-linde
     zeichen: P2
+    versatz: [11, 5]  # Pixel; P1 und P2 liegen nur rund 12 m auseinander
     name: "Parkplatz 2 «bei der Linde»"
     thema: anreise
     typ: parkplatz
