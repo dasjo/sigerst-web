@@ -92,6 +92,15 @@ orte:
     ab_zoom: 18
     koordinaten: [47.201065, 9.370757]  # aus dem Luftbild swisstopo abgelesen
     text: "Zum Grillieren und für das Lagerfeuer am Abend. Ein Dreibein zum Kochen über dem Feuer gibt es in der Werkstatt, das Holz im Holzschuppen."
+  - id: bach
+    name: Bach
+    thema: haus
+    typ: bach
+    route: false
+    ab_zoom: 18
+    koordinaten: [47.200958, 9.370415]  # Bachlauf aus OpenStreetMap, Punkt westlich des Hotpots
+    text: "Natürlicher Bach am Rand des Grundstücks, zum Spielen und Abkühlen an warmen Tagen."
+
   - id: linde
     name: Linde
     thema: haus

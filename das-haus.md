@@ -46,14 +46,8 @@ Das **Ferienhaus Sigerst** ist ein traditionelles, liebevoll saniertes Toggenbur
 - **[Hotpot]({{ site.baseurl }}/hotpot/)** – Entspannung unter dem Sternenhimmel
 - **[Feuerstelle]({{ site.baseurl }}/karte/?ort=feuerstelle)** – ein Dreibein gibt es in der Werkstatt
 - **[Pizza-Holzofen]({{ site.baseurl }}/karte/?ort=pizzaofen)** – bei der Linde; die Utensilien findet ihr auf der Südseite des Schuppens
-- **Natürlicher Bach** angrenzend zum Grundstück
+- **[Natürlicher Bach]({{ site.baseurl }}/karte/?ort=bach)** angrenzend zum Grundstück
 - **[Trampolin]({{ site.baseurl }}/karte/?ort=trampolin), Schaukel** – Nutzung des Trampolins auf eigene Gefahr
-
-### Rund ums Haus auf der Karte
-
-Hotpot, Feuerstelle, Pizzaofen, Trampolin und Holzschuppen auf dem Luftbild. Tippt auf ein Symbol für mehr Infos.
-
-{% include karte-klein.html thema="haus" ansicht="haus" %}
 
 <div class="galerie">
 <a class="foto foto-breit" href="{{ site.baseurl }}/assets/images/haus/sigerst-terrasse.jpg"><img src="{{ site.baseurl }}/assets/images/haus/sigerst-terrasse.jpg" alt="Gedeckter Sitzplatz mit Lounge, Hotpot und Trampolin" loading="lazy"></a>
@@ -76,3 +70,9 @@ Hotpot, Feuerstelle, Pizzaofen, Trampolin und Holzschuppen auf dem Luftbild. Tip
 - Nicht barrierefrei
 
 <a class="foto foto-halb" href="{{ site.baseurl }}/assets/images/haus/sigerst-12.jpg"><img src="{{ site.baseurl }}/assets/images/haus/sigerst-12.jpg" alt="Weg beim Haus" loading="lazy"></a>
+
+## Rund ums Haus auf der Karte
+
+Hotpot, Feuerstelle, Pizzaofen, Trampolin, Bach und Holzschuppen auf dem Luftbild. Tippt auf ein Symbol für mehr Infos.
+
+{% include karte-klein.html thema="haus" ansicht="haus" %}
