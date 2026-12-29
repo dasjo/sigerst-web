@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="sigerst-web" xmlns="http://www.topografix.com/GPX/1/1">
+<!-- © swisstopo / SAC, Skirouten, vereinfacht -->
+<trk><name>Skitour Stockberg</name><trkseg>
+<trkpt lat="47.20388" lon="9.22307"></trkpt>
+<trkpt lat="47.20606" lon="9.22536"></trkpt>
+<trkpt lat="47.20625" lon="9.22663"></trkpt>
+<trkpt lat="47.20765" lon="9.22749"></trkpt>
+<trkpt lat="47.20807" lon="9.22837"></trkpt>
+<trkpt lat="47.20910" lon="9.22875"></trkpt>
+<trkpt lat="47.20944" lon="9.22806"></trkpt>
+<trkpt lat="47.21036" lon="9.22837"></trkpt>
+<trkpt lat="47.21514" lon="9.23164"></trkpt>
+<trkpt lat="47.21887" lon="9.23329"></trkpt>
+<trkpt lat="47.22125" lon="9.23485"></trkpt>
+<trkpt lat="47.22357" lon="9.23783"></trkpt>
+<trkpt lat="47.22881" lon="9.24291"></trkpt>
+</trkseg></trk>
+</gpx>
