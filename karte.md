@@ -60,6 +60,7 @@ body_class: karte-fullscreen
           <legend>Orte</legend>
           <label><input type="checkbox" class="filter-thema" value="anreise" autocomplete="off"> Anreise &amp; Parken</label>
           <label><input type="checkbox" class="filter-thema" value="haus" autocomplete="off"> Rund ums Haus</label>
+          <label><input type="checkbox" class="filter-thema" value="essen" autocomplete="off"> Essen &amp; Einkaufen</label>
         </fieldset>
       </div>
     </div>

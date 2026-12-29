@@ -5,8 +5,8 @@
   var QUELLE_ST = '&copy; <a href="https://www.swisstopo.admin.ch/">swisstopo</a>';
   var QUELLE_OSM = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende';
   var WINTERMONATE = [12, 1, 2, 3];
-  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "P", bus: "H", info: "i", abfall: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6\"/></svg>", recycling: "\u267B\uFE0E", hotpot: "\u2668\uFE0E", holz: "<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"currentColor\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"16\" r=\"4.2\"/><circle cx=\"17\" cy=\"16\" r=\"4.2\"/><circle cx=\"12\" cy=\"7.5\" r=\"4.2\"/></svg>", ausflug: "★", essen: "E", laden: "L" };
-  var THEMA_FARBE = { anreise: "#1f5f8b", haus: "#6b4c3a" };
+  var ZEICHEN = { haus: "⌂", parkplatz: "P", verboten: "P", bus: "H", info: "i", abfall: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6\"/></svg>", recycling: "\u267B\uFE0E", hotpot: "\u2668\uFE0E", holz: "<svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"currentColor\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"16\" r=\"4.2\"/><circle cx=\"17\" cy=\"16\" r=\"4.2\"/><circle cx=\"12\" cy=\"7.5\" r=\"4.2\"/></svg>", ausflug: "★", essen: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.2-3.2 4-3.2 7.5H17\"/></svg>", bar: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h14l-7 8zM12 12v8M8 20h8\"/></svg>", laden: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2\"/></svg>" };
+  var THEMA_FARBE = { anreise: "#1f5f8b", haus: "#6b4c3a", essen: "#a3752c" };
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -88,9 +88,10 @@
       });
       var html = '<div class="ort-popup"><strong>' + esc(o.name) + "</strong>" +
         (o.text ? "<p>" + esc(o.text) + "</p>" : "") +
-        ((o.link || o.route !== false) ? '<p class="ort-links">' +
+        ((o.link || o.web || o.route !== false) ? '<p class="ort-links">' +
           (o.link ? '<a href="' + esc(baseurl + o.link) + '">Mehr dazu</a>' : "") +
-          (o.link && o.route !== false ? " · " : "") +
+          (o.web ? '<a href="' + esc(o.web) + '" target="_blank" rel="noopener">Öffnungszeiten (Google Maps)</a>' : "") +
+          ((o.link || o.web) && o.route !== false ? " · " : "") +
           (o.route !== false ? '<a href="' + routeLink(o.koordinaten) + '" target="_blank" rel="noopener">Route hierhin</a>' : "") +
           "</p>" : "") + "</div>";
       var m = L.marker(o.koordinaten, { icon: icon, title: o.name, zIndexOffset: o.typ === "haus" ? 1000 : 500 }).bindPopup(html);

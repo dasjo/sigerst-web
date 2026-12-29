@@ -10,7 +10,7 @@ Willkommen im Sigerst! So nehmt ihr das Haus nach der Ankunft in Betrieb.
 
 ## Store / Werkstatt
 
-- **Fussbodenheizung** (bei Bedarf, ab 3 Tagen Aufenthalt): am **Boiler** unterhalb der Treppe den unteren Heizstab auf **30–40 Grad** stellen
+- **Fussbodenheizung** (bei Bedarf, ab 3 Tagen Aufenthalt): am **Boiler** unterhalb der Treppe den unteren Heizstab auf **30 Grad** stellen
 - Sie ist träge und verbraucht viel Strom, für kürzere Aufenthalte lohnt sie sich nicht
 
 ## 1. Stock

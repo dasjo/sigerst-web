@@ -1,5 +1,5 @@
 # Orte und Wege für die Sigerst-Karte (Seite /karte/ und eingebettete Ausschnitte).
-# thema: anreise | haus  ·  typ: haus | parkplatz | verboten | bus | info | abfall | recycling | hotpot | holz | ausflug
+# thema: anreise | haus | essen  ·  typ: haus | parkplatz | verboten | bus | info | abfall | recycling | hotpot | holz | ausflug | essen | bar | laden
 # Koordinaten aus der früheren Google-My-Maps-Karte «Sigerst Wildhaus» übernommen (29.12.2026).
 orte:
   - id: haus
@@ -96,6 +96,115 @@ orte:
     typ: ausflug
     koordinaten: [47.20539, 9.37908]
     text: "Kleiner Streichelzoo beim Brüggli."
+  # Essen & Einkaufen: Koordinaten aus OpenStreetMap, swisstopo-Adresssuche und Google Maps (29.12.2026)
+  - id: alpenrose
+    name: "Stump's Alpenrose Wildhaus"
+    thema: essen
+    typ: essen
+    koordinaten: [47.19007, 9.32832]
+    web: "https://www.google.com/maps/search/?api=1&query=Stump%27s+Alpenrose+Wildhaus"
+  - id: hirschen
+    name: "Hirschen Stube Gourmet & Beiz Wildhaus"
+    thema: essen
+    typ: essen
+    koordinaten: [47.20342, 9.35006]
+    web: "https://www.google.com/maps/search/?api=1&query=Hirschen+Stube+Gourmet+%26+Beiz+Wildhaus"
+  - id: frieda
+    name: "Restaurant Frieda Wildhaus"
+    thema: essen
+    typ: essen
+    koordinaten: [47.20082, 9.33991]
+    web: "https://www.google.com/maps/place/Restaurant+Frieda/data=!4m2!3m1!1s0x479b29452eb64835:0x41a18aae4c8ae8a0"
+  - id: eisbaerstuebli
+    name: "Restaurant Eisbärstübli"
+    thema: essen
+    typ: essen
+    koordinaten: [47.20083, 9.34319]
+    web: "https://www.google.com/maps/place/Restaurant+Eisb%C3%A4rst%C3%BCbli/data=!4m2!3m1!1s0x479b28ea062d88c9:0x40d8087c5e9d537e"
+  - id: hagbeizli
+    name: "Hagbeizli Familie Frei"
+    thema: essen
+    typ: essen
+    koordinaten: [47.20892, 9.33262]
+    web: "https://www.google.com/maps/place/Hagbeizli+Familie+Frei/data=!4m2!3m1!1s0x479b288da6ac47c1:0xe2dcc85f50988986"
+  - id: brueggli
+    name: "Besenbeiz Brüggli"
+    thema: essen
+    typ: essen
+    koordinaten: [47.20536, 9.37941]
+    web: "https://www.google.com/maps/place/Br%C3%BCggli+372,+9658+Wildhaus/data=!4m2!3m1!1s0x479b2f491d6aee2b:0xb1d32152a0fb3a25"
+  - id: saentis-lodge
+    name: "Restaurant Säntis Lodge Unterwasser"
+    thema: essen
+    typ: essen
+    koordinaten: [47.19633, 9.31332]
+    web: "https://www.google.com/maps/search/?api=1&query=Restaurant+S%C3%A4ntis+Lodge+Unterwasser"
+  - id: sternen
+    name: "Hotel Restaurant Sternen Unterwasser"
+    thema: essen
+    typ: essen
+    koordinaten: [47.19709, 9.31138]
+    web: "https://www.google.com/maps/search/?api=1&query=Hotel+Restaurant+Sternen+Unterwasser"
+  - id: fortuna
+    name: "Café Fortuna Unterwasser"
+    thema: essen
+    typ: essen
+    koordinaten: [47.19688, 9.30840]
+    web: "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Fortuna+Unterwasser"
+  - id: cafe-bar-bahnhof
+    name: "Café-Bar Bahnhof Unterwasser"
+    thema: essen
+    typ: essen
+    koordinaten: [47.19490, 9.30913]
+    web: "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9-Bar+Bahnhof+Unterwasser"
+  - id: gade
+    name: "Restaurant Gade – mini Beiz Unterwasser"
+    thema: essen
+    typ: essen
+    koordinaten: [47.19206, 9.32695]
+    web: "https://www.google.com/maps/search/?api=1&query=Restaurant+Gade+mini+Beiz+Unterwasser"
+  - id: roessli
+    name: "Restaurant Rössli Alt St. Johann"
+    thema: essen
+    typ: essen
+    koordinaten: [47.19377, 9.28455]
+    web: "https://www.google.com/maps/search/?api=1&query=Restaurant+R%C3%B6ssli+Alt+St.+Johann"
+  - id: bankk
+    name: "Bankk Bar"
+    thema: essen
+    typ: bar
+    koordinaten: [47.20221, 9.34427]
+    web: "https://www.google.com/maps/search/?api=1&query=Bankk+Bar"
+  - id: spar-wildhaus
+    name: "SPAR Supermarkt Wildhaus"
+    thema: essen
+    typ: laden
+    koordinaten: [47.20361, 9.35034]
+    web: "https://www.google.com/maps/search/?api=1&query=SPAR+Supermarkt+Wildhaus"
+  - id: coop-unterwasser
+    name: "Coop Supermarkt Unterwasser"
+    thema: essen
+    typ: laden
+    koordinaten: [47.19685, 9.31050]
+    web: "https://www.google.com/maps/search/?api=1&query=Coop+Supermarkt+Unterwasser"
+  - id: brothandwerk
+    name: "Toggenburger Brothandwerk"
+    thema: essen
+    typ: laden
+    koordinaten: [47.20226, 9.34453]
+    web: "https://www.google.com/maps/place/Toggenburger+Brothandwerk/data=!4m2!3m1!1s0x479b29ba70194299:0xc8012d08606effc1"
+  - id: toggenburgshop
+    name: "Toggenburgshop Unterwasser"
+    thema: essen
+    typ: laden
+    koordinaten: [47.19663, 9.31107]
+    web: "https://www.google.com/maps/search/?api=1&query=Toggenburgshop+Unterwasser"
+  - id: schenks
+    name: "Schenks Manufaktur GmbH"
+    thema: essen
+    typ: laden
+    koordinaten: [47.18964, 9.32998]
+    web: "https://www.google.com/maps/search/?api=1&query=Schenks+Manufaktur+GmbH"
 
 wege:
   - id: fussweg-baeren
