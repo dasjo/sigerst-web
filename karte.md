@@ -236,6 +236,28 @@ body_class: karte-fullscreen
     // Hintergrund (swisstopo, saisonal) und Orte/Wege kommen aus assets/js/sigerst-karte.js.
     var hintergrund = SigerstKarte.hintergrund(map, { position: "topright" });
     var orte = SigerstKarte.orte(map, window.SIGERST_KARTE, { baseurl: BASEURL });
+
+    // Kartenfenster nicht hinter Filterleiste oder Liste öffnen: deren Fläche
+    // wird beim automatischen Verschieben der Karte als Rand eingerechnet.
+    map.on("popupopen", function (ev) {
+      var k = map.getContainer().getBoundingClientRect();
+      var oben = 10, links = 10;
+      var f = document.getElementById("filter-pills");
+      if (f && f.offsetParent !== null) {
+        var fr = f.getBoundingClientRect();
+        if (fr.bottom > k.top && fr.top < k.bottom) oben = Math.max(oben, fr.bottom - k.top + 10);
+      }
+      var s = document.getElementById("karte-sidebar");
+      if (s && s.offsetParent !== null) {
+        var sr = s.getBoundingClientRect();
+        // Nur wenn die Liste seitlich über der Karte liegt (Desktop), nicht darunter (Handy).
+        if (sr.right > k.left && sr.left < k.left + k.width / 2 && sr.height > k.height / 2) links = Math.max(links, sr.right - k.left + 10);
+      }
+      var p = ev.popup;
+      p.options.autoPanPaddingTopLeft = L.point(links, oben);
+      p.options.autoPanPaddingBottomRight = L.point(10, 10);
+      if (p._adjustPan) p._adjustPan();
+    });
     var nurOrte = false; // true bei Direktlink auf ein Thema/einen Ort: Aktivitäten ausgeblendet
 
     var alleMarker = [];
