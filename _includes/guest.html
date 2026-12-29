@@ -1,0 +1,7 @@
+<script>
+  window.SIGERST_GUEST = {
+    param: {{ site.guest_link_param | jsonify }},
+    token: {{ site.guest_link_token | jsonify }}
+  };
+</script>
+<script src="{{ site.baseurl }}/assets/js/guest-access.js" defer></script>

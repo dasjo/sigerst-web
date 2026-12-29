@@ -42,6 +42,7 @@ Wir hoffen, ihr hattet eine schöne Zeit im Sigerst! Damit die Abreise reibungsl
 
 - Fenster schliessen und Lichter ausschalten, Vorhänge offen lassen
 - Alle Türen schliessen, die **Türen zur Werkstatt** (von draussen und von der Küche) abschliessen
+- **Aussenlampe** ausschalten (Schalter im Eingangsbereich)
 - Schlitten, Liegestühle usw. wieder versorgen
 - **Holzkorb** füllen und kleines Holz zum Anfeuern bereitlegen
 

@@ -110,6 +110,10 @@ Von Zürich via Rapperswil oder Wil könnt ihr auch über **Nesslau-Neu St. Joha
 Weitere Infos zur Anreise und Mobilität vor Ort: [Anreise & Mobilität – Toggenburg Tourismus](https://toggenburg.swiss/de/service/gaesteinformation/anreise-mobilitaet.html)
 
 
+<div class="guest-only" hidden>
+<p><strong>Für private Gäste:</strong> Anleitung zum <a href="{{ site.baseurl }}/raupenfahrzeug/">Raupenfahrzeug</a>.</p>
+</div>
+
 **Einkaufs-Tipp:** Vor dem Check-in im **Spar Wildhaus** Lebensmittel besorgen und gleich mitnehmen. In Unterwasser gibt es zudem einen Coop.
 
 **Adresse:** Ferienhaus Sigerst, Untere Schönenbodenstrasse 469, 9658 Wildhaus
@@ -117,3 +121,5 @@ Weitere Infos zur Anreise und Mobilität vor Ort: [Anreise & Mobilität – Togg
 ---
 
 Gute Anreise – wir freuen uns auf euch!
+
+{% include guest.html %}
