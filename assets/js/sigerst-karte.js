@@ -91,6 +91,8 @@
       // farbe und stil ("fest" = durchgezogen) sind optional, z. B. für die Anfahrt im Überblick
       L.polyline(w.punkte, { color: w.farbe || THEMA_FARBE[w.thema] || "#444", weight: 4, opacity: 0.95, dashArray: w.stil === "fest" ? null : "2 8", lineCap: "round", className: w.stil === "fest" ? "" : "weg-linie" })
         .bindTooltip(w.name, { sticky: true }).addTo(gruppe(w.thema));
+      // animiert: helle Striche laufen in Zeichenrichtung über die Linie (Punkte in Richtung Ziel angeben)
+      if (w.animiert) L.polyline(w.punkte, { color: "#fff", weight: 2, opacity: 0.95, dashArray: "5 15", lineCap: "round", interactive: false, className: "weg-fluss" }).addTo(gruppe(w.thema));
     });
     var naheOrte = []; // Orte, die erst ab einer Zoomstufe erscheinen (dicht am Haus)
     (daten.orte || []).forEach(function (o) {
@@ -170,6 +172,21 @@
     var themen = opts.themen || [];
     themen.forEach(function (t) { o.zeige(t, true); });
     var b = o.grenzen(themen);
+    // Umschalter über der Karte (Knöpfe mit data-thema): zeigt immer nur eines der Themen,
+    // der Ausschnitt bleibt gleich. Genutzt für «Mit dem Auto» / «Mit Zug und Bus».
+    var knoepfe = Array.prototype.slice.call(el.parentNode.querySelectorAll(".karte-modus button[data-thema]"));
+    if (knoepfe.length) {
+      var waehle = function (thema) {
+        knoepfe.forEach(function (k) {
+          o.zeige(k.dataset.thema, k.dataset.thema === thema);
+          k.setAttribute("aria-pressed", String(k.dataset.thema === thema));
+        });
+        var leg = el.parentNode.querySelectorAll(".karte-legende [data-thema]");
+        Array.prototype.forEach.call(leg, function (l) { l.hidden = l.dataset.thema !== thema; });
+      };
+      knoepfe.forEach(function (k) { k.addEventListener("click", function () { waehle(k.dataset.thema); }); });
+      waehle(knoepfe[0].dataset.thema);
+    }
     function einpassen() {
       map.invalidateSize();
       if (nah) { map.fitBounds([[47.20083, 9.37035], [47.20140, 9.37118]], { padding: [24, 24], maxZoom: 20, animate: false }); o.aktualisiere(); return; }

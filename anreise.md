@@ -13,9 +13,7 @@ Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Bli
 
 ## Überblick
 
-{% include karte-klein.html thema="ueberblick" link="nein" %}
-
-<p class="karte-legende"><span class="strich" style="background:#1f5f8b"></span>Zufahrt mit dem Auto, von Westen durchs Toggenburg und von Osten aus dem Rheintal; das Postauto fährt auf derselben Strasse. <span class="strich" style="background:#c99700"></span>Postauto 797 ab Bahnhof Buchs SG. Tippt auf ein Symbol für mehr Infos.</p>
+{% include karte-klein.html thema="ueberblick-auto,ueberblick-oev" link="nein" modus="anfahrt" %}
 
 Die nächsten Bahnhöfe sind **Buchs SG** im Osten und **Nesslau-Neu St. Johann** im Westen. Welcher Bus wann fährt, steht unter [Mobilität]({{ site.baseurl }}/mobilitaet/).
 

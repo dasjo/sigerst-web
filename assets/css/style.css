@@ -760,3 +760,11 @@ label.ist-leer { opacity: 0.5; }
 .ort-marker.ort-bahn svg, .ort-marker.ort-auto svg { display: block; }
 .karte-legende { font-size: 0.9rem; color: var(--color-muted, #666); margin-top: 0.3rem; }
 .karte-legende .strich { display: inline-block; width: 1.6em; height: 4px; border-radius: 2px; vertical-align: middle; margin-right: 0.3em; }
+.weg-fluss { animation: weg-fluss 1.1s linear infinite; }
+@keyframes weg-fluss { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .weg-fluss { animation: none; } }
+.karte-modus { display: flex; gap: 0.5rem; margin-bottom: 0.5rem; }
+.karte-modus button { font: inherit; font-size: 0.95rem; padding: 0.4rem 0.9rem; border: 1px solid #cfcfc8; border-radius: 999px; background: #fff; cursor: pointer; }
+.karte-modus button[aria-pressed="true"] { background: var(--color-link); border-color: var(--color-link); color: #fff; }
+.karte-legende .strich { margin-left: 0.5em; }
+.karte-legende span:first-child > .strich:first-child { margin-left: 0; }

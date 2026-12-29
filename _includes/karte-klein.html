@@ -2,11 +2,25 @@
   Eingebetteter Ausschnitt der Sigerst-Karte.
   Aufruf: {% include karte-klein.html thema="anreise" %}  (mehrere Themen mit Komma)
   Mit link="nein": ohne Link auf die grosse Karte.
+  Mit modus="anfahrt": Umschalter «Mit dem Auto» / «Mit Zug und Bus» (Themen ueberblick-auto, ueberblick-oev).
   Mit ansicht="haus": Nahansicht des Hauses auf dem Luftbild.
 {%- endcomment -%}
 {%- assign kid = include.thema | replace: ",", "-" | prepend: "karte-klein-" -%}
 <div class="karte-klein">
+  {%- if include.modus == "anfahrt" %}
+  <div class="karte-modus" role="group" aria-label="Art der Anreise">
+    <button type="button" data-thema="ueberblick-auto" aria-pressed="true">Mit dem Auto</button>
+    <button type="button" data-thema="ueberblick-oev" aria-pressed="false">Mit Zug und Bus</button>
+  </div>
+  {%- endif %}
   <div class="karte-klein-map" id="{{ kid }}"></div>
+  {%- if include.modus == "anfahrt" %}
+  <p class="karte-legende">
+    <span data-thema="ueberblick-auto"><span class="strich" style="background:#1b7f3b"></span>Autobahn <span class="strich" style="background:#1f5f8b"></span>Zufahrt ab der Ausfahrt nach Wildhaus</span>
+    <span data-thema="ueberblick-oev" hidden><span class="strich" style="background:#d0021b"></span>Bahn <span class="strich" style="background:#c99700"></span>Postauto 790 und 797</span>
+    · Tippt auf ein Symbol für mehr Infos.
+  </p>
+  {%- endif %}
   {%- unless include.link == "nein" %}
   <p class="karte-klein-link"><a href="{{ site.baseurl }}/karte/?thema={{ include.thema }}">Grosse Karte öffnen</a></p>
   {%- endunless %}
