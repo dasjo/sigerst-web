@@ -82,8 +82,8 @@
     (daten.orte || []).forEach(function (o) {
       var icon = L.divIcon({
         className: "",
-        html: '<span class="ort-marker ort-' + esc(o.typ) + '">' + (ZEICHEN[o.typ] || "•") + "</span>",
-        iconSize: [34, 34], iconAnchor: [17, 17], popupAnchor: [0, -17]
+        html: '<span class="ort-marker ort-' + esc(o.typ) + '">' + esc(o.zeichen || ZEICHEN[o.typ] || "•") + "</span>",
+        iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -15]
       });
       var html = '<div class="ort-popup"><strong>' + esc(o.name) + "</strong>" +
         (o.text ? "<p>" + esc(o.text) + "</p>" : "") +

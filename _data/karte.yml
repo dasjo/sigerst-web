@@ -15,18 +15,21 @@ orte:
     koordinaten: [47.19879, 9.37113]
     text: "Postauto-Linie 797 ab Buchs SG. Von hier rund 10 Minuten zu Fuss bergauf zum Haus."
   - id: parkplatz-sigerst
+    zeichen: P1
     name: "Parkplatz 1 «Sigerst»"
     thema: anreise
     typ: parkplatz
     koordinaten: [47.20227, 9.37181]
     text: "Der Parkplatz ganz rechts ist mit «Sigerst» angeschrieben und steht euch zur Verfügung. Alle anderen Plätze daneben sind Anwohner:innen vorbehalten."
   - id: parkplatz-linde
+    zeichen: P2
     name: "Parkplatz 2 «bei der Linde»"
     thema: anreise
     typ: parkplatz
     koordinaten: [47.20221, 9.37194]
     text: "An der Strasse bei der Linde haben zwei Autos Platz, eines längs und eines quer. Strasse und Zufahrten bitte frei lassen."
   - id: parkplatz-zaun
+    zeichen: P3
     name: "Zusätzliche Parkplätze «Zaun»"
     thema: anreise
     typ: parkplatz
