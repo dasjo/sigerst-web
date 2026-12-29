@@ -163,6 +163,13 @@ orte:
     typ: ausflug
     koordinaten: [47.18879, 9.32912]  # OpenStreetMap
     text: "Das Klanghaus am Vorderen Schwendisee, 2025 eröffnet: ein Haus, das wie ein begehbares Instrument gebaut ist. Gut zu verbinden mit dem Rundweg um die Schwendiseen."
+  - id: selunbahn
+    name: "Selunbahn (Kistenbahn)"
+    thema: ausflug
+    typ: ausflug
+    koordinaten: [47.18372, 9.25064]  # Talstation Starkenbach, OpenStreetMap
+    website: "https://wildmannli.ch/selunbahn"
+    text: "Offene Kistenbahn von Starkenbach auf die Alp Selun, mit Platz für vier Personen. Oben beginnen Wanderungen zum Selun und zum Wildmannlisloch, in der Nähe liegt die Alpwirtschaft Wildmannli. Die Bahn fährt nur im Sommer und zu festen Zeiten, im Winter steht sie still: Fahrplan vorher ansehen."
   # Essen & Einkaufen: Koordinaten aus OpenStreetMap, swisstopo-Adresssuche und Google Maps (29.12.2026)
   - id: alpenrose
     gruppe: "Wildhaus"
