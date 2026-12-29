@@ -10,20 +10,16 @@ Willkommen im Sigerst! So nehmt ihr das Haus nach der Ankunft in Betrieb.
 
 ## Store / Werkstatt
 
-- **Boiler** (unterhalb der Treppe): für die Fussbodenheizung den unteren Heizstab auf **30–40 Grad** stellen
-- Die Fussbodenheizung ist träge und verbraucht viel Strom. Für kürzere Aufenthalte lohnt es sich nicht, sie einzuschalten.
+- **Fussbodenheizung** (bei Bedarf, ab 3 Tagen Aufenthalt): am **Boiler** unterhalb der Treppe den unteren Heizstab auf **30–40 Grad** stellen
+- Sie ist träge und verbraucht viel Strom, für kürzere Aufenthalte lohnt sie sich nicht
 
 ## 1. Stock
 
 - **Stromkasten** (im Flur): Heizungsschalter (Drehschalter) auf **Nacht**, Hauptschalter Heizung **ein**
 
-## Feuer machen
+## Stube – Feuer machen
 
 - Holz, Anfeuern und Schwedenofen: siehe **[Heizung & Ofen]({{ site.baseurl }}/heizung/)**
-
-## 2. Stock
-
-- Bei Bedarf den Elektroofen einschalten und am Thermostat die Temperatur wählen
 
 ## Abfall & Recycling
 

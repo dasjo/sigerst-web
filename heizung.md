@@ -49,7 +49,7 @@ Mehr dazu: [Fair feuern (Ostluft)](https://www.ostluft.ch/auswirkung-handeln/fai
 
 ## Elektroöfen
 
-Bei Bedarf einschalten und am Thermostat die gewünschte Temperatur wählen. Im Bild ein Zimmer im 2. Stock.
+Bei Bedarf einschalten. Nur das Zimmer im 2. Stock (im Bild) hat ein **Thermostat**: dort die gewünschte Temperatur wählen. Die anderen Öfen funktionieren ohne Thermostat.
 
 <figure class="bild">
   <a class="foto " href="{{ site.baseurl }}/assets/images/haus/ofen-2-stock.jpg"><img src="{{ site.baseurl }}/assets/images/haus/ofen-2-stock.jpg" alt="Zimmer im 2. Stock: Thermostat links, Elektroofen unter dem Fenster" loading="lazy"></a>
