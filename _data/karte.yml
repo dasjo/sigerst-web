@@ -42,7 +42,7 @@ orte:
     thema: anreise
     typ: verboten
     koordinaten: [47.20186, 9.37235]
-    text: "Die Parkplätze direkt am Weg gehören zum Nachbarsferienhaus. Von hier führt der Fussweg rund 200 Meter bergab zum Haus."
+    text: "Die Parkplätze direkt am Weg gehören zum Nachbarshaus. Von hier führt der Fussweg rund 200 Meter bergab zum Haus."
   - id: wegzweigung
     name: Wegzweigung
     thema: anreise
