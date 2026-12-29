@@ -20,7 +20,7 @@ body_class: karte-fullscreen
       <div class="pill-dropdown">
         <fieldset class="filter-saison" data-saison="sommer">
           <legend>Sommer</legend>
-          {% for k in site.data.kategorien.kategorien %}{% if k.gruppe == "sommer" %}
+          {% for k in site.data.kategorien.kategorien %}{% if k.gruppe == "sommer" or k.auch_sommer %}
           <label><input type="checkbox" class="filter-kat" value="{{ k.id }}" autocomplete="off"> {{ k.name | escape }}</label>{% endif %}{% endfor %}
         </fieldset>
         <button type="button" class="saison-aus">Ganzes Jahr anzeigen</button>
@@ -665,7 +665,7 @@ body_class: karte-fullscreen
       eintraege.forEach(function (e) {
         var a = e.data;
         var sichtbar = a.kategorie === "huette"
-          ? (!nurOrte && (!huetteBox || huetteBox.checked) && (nurHuetten || aktiveKategorien.length === 0)) // Hütten nicht zwischen eine gewählte Kategorie mischen
+          ? (!nurOrte && (!huetteBox || huetteBox.checked) && (nurHuetten || aktiveKategorien.length === 0 || aktiveKategorien.indexOf("huette") !== -1)) // Hütten nicht zwischen eine andere gewählte Kategorie mischen
           : (!nurOrte && !nurHuetten &&
             (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
             (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&

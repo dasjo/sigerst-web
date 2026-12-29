@@ -1,6 +1,6 @@
 # Eine Ordnung für die Aktivitätenseite und die Karte.
 # Namen, Reihenfolge, Farben, Kachel-Texte und «Gut zu wissen» stehen nur hier.
-# gruppe: sommer | winter | allgemein  ·  auch_winter: erscheint auf der Karte auch im Winter-Filter
+# gruppe: sommer | winter | allgemein  ·  auch_sommer / auch_winter: erscheint auf der Karte auch in diesem Saison-Filter
 # info: Markdown für «Gut zu wissen»  ·  info_von: Info einer anderen Kategorie mitbenutzen
 
 kategorien:
@@ -158,6 +158,8 @@ kategorien:
   - id: huette
     name: Hütten
     gruppe: allgemein
+    auch_sommer: true   # auf der Karte zusätzlich in den Filtern Sommer und Winter
+    auch_winter: true
     farbe: "#6b4c3a"
     einheit: Hütten
     satz: Berghütten in der Umgebung, je mit einem Zustieg.
