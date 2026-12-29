@@ -12,12 +12,12 @@ saison:
   monate: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
   hinweis: "Am eindrucksvollsten bei Schneeschmelze (April–Juni) und nach Regen; im Winter Eiszapfen"
 gpx: /assets/gpx/thurwasserfaelle-graeppelensee.gpx
-gpx_quelle: BRouter (OSM-Wanderwegnetz), grob aufgelöst – Verlauf prüfen
+gpx_quelle: "BRouter (OSM-Wanderwegnetz), volle Auflösung; am 29.12.2026 mit dem Wanderwegnetz von swisstopo abgeglichen"
 start:
   name: Dorfzentrum Unterwasser
   koordinaten: [47.1995, 9.308]  # swisstopo, verifiziert
-distanz_km: 9   # Rundweg; Kurzbesuch deutlich kürzer
-hoehenmeter: 300
+distanz_km: 9.6  # Rundweg; Kurzbesuch deutlich kürzer
+hoehenmeter: 480
 familienfreundlich: true
 anreise: "Ab Ferienhaus: ca. 5–10 Min Fussweg zum Parkplatz, dann 7 Min Auto nach Unterwasser (oder Bus 790 ab Wildhaus Bären)"
 seite: /wandern-ausflugsziele/#thurwasserfälle-gräppelensee

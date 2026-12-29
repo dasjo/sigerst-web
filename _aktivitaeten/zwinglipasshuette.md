@@ -13,12 +13,12 @@ saison:
   monate: [6, 7, 8, 9, 10]
   hinweis: "Sommer–Herbst bewartet; Winterraum ganzjährig (Code). Reservation Pflicht"
 gpx: /assets/gpx/zwinglipasshuette.gpx
-gpx_quelle: BRouter (OSM-Wanderwegnetz), grob aufgelöst – Verlauf prüfen
+gpx_quelle: "BRouter (OSM-Wanderwegnetz), volle Auflösung; am 29.12.2026 mit dem Wanderwegnetz von swisstopo abgeglichen"
 start:
   name: Lisighaus, Wildhaus (via Gamplüt, familiengeeignet) oder via Mutschensattel (T3)
   koordinaten: [47.2013, 9.342]  # swisstopo, verifiziert
-distanz_km: null
-hoehenmeter: null
+distanz_km: 7.6  # ein Weg ab Lisighaus via Gamplüt
+hoehenmeter: 1090
 familienfreundlich: true
 anreise: "Ab Ferienhaus: ca. 5–10 Min Fussweg zum Parkplatz, dann 5 Min Auto zur Gamplütbahn-Talstation in Lisighaus (oder zu Fuß)"
 seite: /wandern-ausflugsziele/#berghütten-für-mehrtagestouren

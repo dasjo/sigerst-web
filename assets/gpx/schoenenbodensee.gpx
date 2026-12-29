@@ -1,21 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Ferienhaus Sigerst (BRouter/OSM)" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Ferienhaus – Badi Schönenbodensee</name>
-    <desc>Automatisch generierter Verlauf entlang des OSM-Wanderwegnetzes (BRouter, Profil hiking-mountain). Grobe Auflösung – vor Nutzung im Gelände prüfen.</desc>
+    <desc>Automatisch generierter Verlauf entlang des OSM-Wanderwegnetzes (BRouter, Profil hiking-mountain). Vor Nutzung im Gelände prüfen.</desc>
   </metadata>
-  <wpt lat="47.201" lon="9.36575"><name>Start: Ferienhaus Sigerst</name></wpt>
+  <wpt lat="47.201" lon="9.3709"><name>Start: Ferienhaus Sigerst</name></wpt>
   <wpt lat="47.2073" lon="9.3674"><name>Badi Schönenbodensee</name></wpt>
   <trk><name>Ferienhaus – Badi Schönenbodensee</name><trkseg>
-    <trkpt lat="47.202293" lon="9.365148"><ele>1028</ele></trkpt>
-    <trkpt lat="47.204843" lon="9.37566"><ele>1102</ele></trkpt>
-    <trkpt lat="47.205066" lon="9.374811"><ele>1108</ele></trkpt>
-    <trkpt lat="47.205704" lon="9.375242"><ele>1118</ele></trkpt>
-    <trkpt lat="47.205679" lon="9.375023"><ele>1117</ele></trkpt>
-    <trkpt lat="47.205631" lon="9.374566"><ele>1117</ele></trkpt>
-    <trkpt lat="47.205909" lon="9.374497"><ele>1118</ele></trkpt>
-    <trkpt lat="47.206612" lon="9.365834"><ele>1101</ele></trkpt>
-    <trkpt lat="47.206907" lon="9.3655"><ele>1100</ele></trkpt>
-    <trkpt lat="47.207508" lon="9.365961"><ele>1099</ele></trkpt>
-    <trkpt lat="47.207794" lon="9.366855"><ele>1100</ele></trkpt>
-  </trkseg></trk>
+      <trkpt lat="47.20099" lon="9.37095"><ele>1013</ele></trkpt>
+      <trkpt lat="47.20102" lon="9.37100"><ele>1014</ele></trkpt>
+      <trkpt lat="47.20091" lon="9.37135"><ele>1017</ele></trkpt>
+      <trkpt lat="47.20092" lon="9.37188"><ele>1024</ele></trkpt>
+      <trkpt lat="47.20181" lon="9.37234"><ele>1046</ele></trkpt>
+      <trkpt lat="47.20186" lon="9.37226"><ele>1046</ele></trkpt>
+      <trkpt lat="47.20193" lon="9.37234"><ele>1049</ele></trkpt>
+      <trkpt lat="47.20219" lon="9.37189"><ele>1048</ele></trkpt>
+      <trkpt lat="47.20286" lon="9.37195"><ele>1055</ele></trkpt>
+      <trkpt lat="47.20298" lon="9.37189"><ele>1056</ele></trkpt>
+      <trkpt lat="47.20316" lon="9.37134"><ele>1058</ele></trkpt>
+      <trkpt lat="47.20312" lon="9.37078"><ele>1058</ele></trkpt>
+      <trkpt lat="47.20329" lon="9.37097"><ele>1060</ele></trkpt>
+      <trkpt lat="47.20338" lon="9.37124"><ele>1062</ele></trkpt>
+      <trkpt lat="47.20335" lon="9.37200"><ele>1066</ele></trkpt>
+      <trkpt lat="47.20349" lon="9.37260"><ele>1072</ele></trkpt>
+      <trkpt lat="47.20353" lon="9.37343"><ele>1077</ele></trkpt>
+      <trkpt lat="47.20391" lon="9.37436"><ele>1084</ele></trkpt>
+      <trkpt lat="47.20392" lon="9.37626"><ele>1087</ele></trkpt>
+      <trkpt lat="47.20401" lon="9.37655"><ele>1088</ele></trkpt>
+      <trkpt lat="47.20411" lon="9.37666"><ele>1089</ele></trkpt>
+      <trkpt lat="47.20440" lon="9.37662"><ele>1092</ele></trkpt>
+      <trkpt lat="47.20484" lon="9.37566"><ele>1103</ele></trkpt>
+      <trkpt lat="47.20507" lon="9.37481"><ele>1108</ele></trkpt>
+      <trkpt lat="47.20548" lon="9.37505"><ele>1116</ele></trkpt>
+      <trkpt lat="47.20559" lon="9.37523"><ele>1118</ele></trkpt>
+      <trkpt lat="47.20570" lon="9.37524"><ele>1118</ele></trkpt>
+      <trkpt lat="47.20563" lon="9.37457"><ele>1117</ele></trkpt>
+      <trkpt lat="47.20591" lon="9.37450"><ele>1118</ele></trkpt>
+      <trkpt lat="47.20595" lon="9.37423"><ele>1118</ele></trkpt>
+      <trkpt lat="47.20591" lon="9.37260"><ele>1116</ele></trkpt>
+      <trkpt lat="47.20573" lon="9.37135"><ele>1113</ele></trkpt>
+      <trkpt lat="47.20567" lon="9.36923"><ele>1111</ele></trkpt>
+      <trkpt lat="47.20623" lon="9.36722"><ele>1105</ele></trkpt>
+      <trkpt lat="47.20641" lon="9.36680"><ele>1102</ele></trkpt>
+      <trkpt lat="47.20661" lon="9.36583"><ele>1101</ele></trkpt>
+      <trkpt lat="47.20691" lon="9.36550"><ele>1101</ele></trkpt>
+      <trkpt lat="47.20737" lon="9.36573"><ele>1099</ele></trkpt>
+      <trkpt lat="47.20758" lon="9.36600"><ele>1102</ele></trkpt>
+      <trkpt lat="47.20779" lon="9.36685"><ele>1100</ele></trkpt>
+    </trkseg></trk>
 </gpx>

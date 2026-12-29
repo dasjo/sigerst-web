@@ -12,12 +12,12 @@ saison:
   monate: [6, 7, 8]
   hinweis: "Badeanstalt im Sommer; Frühling/Herbst schön für Naturbeobachtung"
 gpx: /assets/gpx/schoenenbodensee.gpx
-gpx_quelle: BRouter (OSM-Wanderwegnetz), grob aufgelöst – Verlauf prüfen
+gpx_quelle: "BRouter (OSM-Wanderwegnetz), volle Auflösung; am 29.12.2026 mit dem Wanderwegnetz von swisstopo abgeglichen"
 start:
   name: Badi Schönenbodensee (zu Fuß vom Ferienhaus)
   koordinaten: [47.2073, 9.3674]  # swisstopo, verifiziert
-distanz_km: null
-hoehenmeter: null
+distanz_km: 2.1  # ein Weg ab Ferienhaus
+hoehenmeter: 105
 familienfreundlich: true
 anreise: "Ab Ferienhaus: ca. 15–20 Min zu Fuß durch Wildhaus"
 seite: /wandern-ausflugsziele/#schönenbodensee
