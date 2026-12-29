@@ -14,7 +14,8 @@ description: So heizt ihr das Ferienhaus Sigerst – Schwedenofen, Elektroöfen 
 
 ## Schwedenofen
 
-- Nur **trockenes Holz** verwenden, aus dem **Holzschuppen unter der Solarthermie**
+- Nur **trockenes Holz** verwenden, aus dem **rechten Abschnitt** des Holzschuppens unter der Solarthermie
+- Von oben nach unten anfeuern: [Anleitung beim Check-in]({{ site.baseurl }}/checkin/#anfeuern-von-oben-nach-unten)
 - Nicht überheizen und die Schublade geschlossen lassen
 - Den oberen Hebel in seiner Position lassen
 - **Luftzufuhr** mit dem unteren Schieber regulieren: zum Anfeuern ganz nach rechts, wenn das Feuer gut brennt in die Mitte
