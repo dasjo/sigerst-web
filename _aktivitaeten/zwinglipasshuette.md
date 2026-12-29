@@ -1,6 +1,6 @@
 ---
 title: Zwinglipasshütte SAC
-kategorie: wandern
+kategorie: huette
 dauer:
   von: 5     # Hüttenaufstieg hin & zurück
   bis: 16    # als 2-Tages-Tour mit Übernachtung
