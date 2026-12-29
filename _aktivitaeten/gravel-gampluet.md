@@ -10,10 +10,10 @@ schwierigkeit:
   einfach: mittel
 saison:
   monate: [5, 6, 7, 8, 9, 10]
-gpx: null
+gpx: /assets/gpx/gravel-gampluet.gpx
 start:
-  name: "Wildhaus"
-  koordinaten: [47.205, 9.3522]  # Ortszentrum, ungefähr
+  name: "Wildhaus, Dorf"
+  koordinaten: [47.2034, 9.3507]
 distanz_km: 23.6
 hoehenmeter: 840
 familienfreundlich: false

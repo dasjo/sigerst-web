@@ -10,9 +10,10 @@ schwierigkeit:
   einfach: mittel
 saison:
   monate: [5, 6, 7, 8, 9, 10]
-gpx: null
+gpx: /assets/gpx/mtb-torloch.gpx
 start:
-  name: "Torloch-Tour (Start laut Tourenportal)"
+  name: "Unterwasser, Post"
+  koordinaten: [47.1971, 9.3086]
 distanz_km: 24.4
 hoehenmeter: 879
 familienfreundlich: false

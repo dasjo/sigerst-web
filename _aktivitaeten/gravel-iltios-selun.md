@@ -10,10 +10,10 @@ schwierigkeit:
   einfach: mittel
 saison:
   monate: [5, 6, 7, 8, 9, 10]
-gpx: null
+gpx: /assets/gpx/gravel-iltios-selun.gpx
 start:
-  name: "Unterwasser"
-  koordinaten: [47.1958, 9.3086]  # Ortszentrum, ungefähr
+  name: "Unterwasser, Dorf"
+  koordinaten: [47.1970, 9.3086]
 distanz_km: 21.8
 hoehenmeter: 750
 familienfreundlich: false
