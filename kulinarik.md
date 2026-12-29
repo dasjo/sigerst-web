@@ -15,6 +15,7 @@ Essen, trinken und einkaufen in Wildhaus, Unterwasser und Alt St. Johann. Die Li
 - [Restaurant Frieda Wildhaus](https://www.google.com/maps/place/Restaurant+Frieda/data=!4m2!3m1!1s0x479b29452eb64835:0x41a18aae4c8ae8a0)
 - [Restaurant Eisbärstübli](https://www.google.com/maps/place/Restaurant+Eisb%C3%A4rst%C3%BCbli/data=!4m2!3m1!1s0x479b28ea062d88c9:0x40d8087c5e9d537e)
 - [Hagbeizli Familie Frei](https://www.google.com/maps/place/Hagbeizli+Familie+Frei/data=!4m2!3m1!1s0x479b288da6ac47c1:0xe2dcc85f50988986)
+- [Besenbeiz Brüggli](https://www.google.com/maps/place/Br%C3%BCggli+372,+9658+Wildhaus/data=!4m2!3m1!1s0x479b2f491d6aee2b:0xb1d32152a0fb3a25), Brüggli 372 – geführt von Lisa und Köbi Hofstetter ([Bericht im W&O](https://www.wundo.ch/artikel/eine-besondere-freude-ehepaar-hofstetter-fuehrt-eine-besenbeiz/))
 
 ## Unterwasser
 
