@@ -16,6 +16,8 @@ familienfreundlich: true
 anreise: "Ab Ferienhaus zu Fuss oder mit Postauto bzw. Skibus"
 seite: /winteraktivitaeten/#schlitteln
 links:
+  - titel: Variante via Stalde auf toggenburg.swiss
+    url: https://toggenburg.swiss/de/tourenportal.html?ipd=54572902
   - titel: Tour auf toggenburg.swiss
     url: https://toggenburg.swiss/de/tourenportal.html?ipd=801518573
   - titel: Gamplüt Winter
@@ -24,4 +26,4 @@ bild: /assets/images/aktivitaeten/commons-schafberg.jpg
 bild_quelle: "Umgebungsbild Wildhaus – Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
 ---
 
-Ca. 4,2 km präparierter Schlittelweg zurück ins Dorf. Hoch mit der Gondelbahn, Verleih an der Bergstation.
+Ca. 4,2 km präparierter Schlittelweg über Steinrüti zurück ins Dorf. Kürzere, direktere Variante via Stalde (ca. 1,5 km), nahe der Bahntrasse. Hoch mit der Gondelbahn, Verleih an der Bergstation.

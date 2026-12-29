@@ -60,4 +60,93 @@
       <trkpt lat="47.20723" lon="9.35704"></trkpt>
     </trkseg>
   </trk>
+  <trk>
+    <name>Schlittelweg Gamplüt Wildhaus via Stalde</name>
+    <trkseg>
+      <trkpt lat="47.21330" lon="9.34358"></trkpt>
+      <trkpt lat="47.21327" lon="9.34369"></trkpt>
+      <trkpt lat="47.21330" lon="9.34382"></trkpt>
+      <trkpt lat="47.21337" lon="9.34400"></trkpt>
+      <trkpt lat="47.21343" lon="9.34417"></trkpt>
+      <trkpt lat="47.21349" lon="9.34444"></trkpt>
+      <trkpt lat="47.21354" lon="9.34463"></trkpt>
+      <trkpt lat="47.21360" lon="9.34478"></trkpt>
+      <trkpt lat="47.21367" lon="9.34491"></trkpt>
+      <trkpt lat="47.21377" lon="9.34502"></trkpt>
+      <trkpt lat="47.21377" lon="9.34502"></trkpt>
+      <trkpt lat="47.21369" lon="9.34519"></trkpt>
+      <trkpt lat="47.21360" lon="9.34532"></trkpt>
+      <trkpt lat="47.21343" lon="9.34550"></trkpt>
+      <trkpt lat="47.21333" lon="9.34565"></trkpt>
+      <trkpt lat="47.21330" lon="9.34579"></trkpt>
+      <trkpt lat="47.21329" lon="9.34593"></trkpt>
+      <trkpt lat="47.21323" lon="9.34601"></trkpt>
+      <trkpt lat="47.21320" lon="9.34601"></trkpt>
+      <trkpt lat="47.21312" lon="9.34601"></trkpt>
+      <trkpt lat="47.21305" lon="9.34614"></trkpt>
+      <trkpt lat="47.21296" lon="9.34632"></trkpt>
+      <trkpt lat="47.21283" lon="9.34650"></trkpt>
+      <trkpt lat="47.21273" lon="9.34667"></trkpt>
+      <trkpt lat="47.21261" lon="9.34680"></trkpt>
+      <trkpt lat="47.21251" lon="9.34694"></trkpt>
+      <trkpt lat="47.21242" lon="9.34707"></trkpt>
+      <trkpt lat="47.21233" lon="9.34721"></trkpt>
+      <trkpt lat="47.21229" lon="9.34737"></trkpt>
+      <trkpt lat="47.21222" lon="9.34757"></trkpt>
+      <trkpt lat="47.21217" lon="9.34776"></trkpt>
+      <trkpt lat="47.21210" lon="9.34797"></trkpt>
+      <trkpt lat="47.21204" lon="9.34820"></trkpt>
+      <trkpt lat="47.21199" lon="9.34842"></trkpt>
+      <trkpt lat="47.21193" lon="9.34862"></trkpt>
+      <trkpt lat="47.21182" lon="9.34885"></trkpt>
+      <trkpt lat="47.21174" lon="9.34907"></trkpt>
+      <trkpt lat="47.21168" lon="9.34933"></trkpt>
+      <trkpt lat="47.21160" lon="9.34968"></trkpt>
+      <trkpt lat="47.21150" lon="9.35008"></trkpt>
+      <trkpt lat="47.21144" lon="9.35029"></trkpt>
+      <trkpt lat="47.21138" lon="9.35047"></trkpt>
+      <trkpt lat="47.21136" lon="9.35063"></trkpt>
+      <trkpt lat="47.21132" lon="9.35073"></trkpt>
+      <trkpt lat="47.21131" lon="9.35076"></trkpt>
+      <trkpt lat="47.21120" lon="9.35084"></trkpt>
+      <trkpt lat="47.21113" lon="9.35084"></trkpt>
+      <trkpt lat="47.21101" lon="9.35074"></trkpt>
+      <trkpt lat="47.21099" lon="9.35072"></trkpt>
+      <trkpt lat="47.21099" lon="9.35067"></trkpt>
+      <trkpt lat="47.21103" lon="9.35054"></trkpt>
+      <trkpt lat="47.21105" lon="9.35044"></trkpt>
+      <trkpt lat="47.21102" lon="9.35036"></trkpt>
+      <trkpt lat="47.21096" lon="9.35033"></trkpt>
+      <trkpt lat="47.21090" lon="9.35039"></trkpt>
+      <trkpt lat="47.21087" lon="9.35043"></trkpt>
+      <trkpt lat="47.21080" lon="9.35053"></trkpt>
+      <trkpt lat="47.21065" lon="9.35075"></trkpt>
+      <trkpt lat="47.21052" lon="9.35092"></trkpt>
+      <trkpt lat="47.21036" lon="9.35107"></trkpt>
+      <trkpt lat="47.21027" lon="9.35121"></trkpt>
+      <trkpt lat="47.21021" lon="9.35135"></trkpt>
+      <trkpt lat="47.21008" lon="9.35161"></trkpt>
+      <trkpt lat="47.20995" lon="9.35186"></trkpt>
+      <trkpt lat="47.20985" lon="9.35200"></trkpt>
+      <trkpt lat="47.20978" lon="9.35205"></trkpt>
+      <trkpt lat="47.20965" lon="9.35214"></trkpt>
+      <trkpt lat="47.20945" lon="9.35226"></trkpt>
+      <trkpt lat="47.20928" lon="9.35237"></trkpt>
+      <trkpt lat="47.20917" lon="9.35238"></trkpt>
+      <trkpt lat="47.20916" lon="9.35238"></trkpt>
+      <trkpt lat="47.20904" lon="9.35234"></trkpt>
+      <trkpt lat="47.20896" lon="9.35234"></trkpt>
+      <trkpt lat="47.20887" lon="9.35237"></trkpt>
+      <trkpt lat="47.20871" lon="9.35244"></trkpt>
+      <trkpt lat="47.20859" lon="9.35249"></trkpt>
+      <trkpt lat="47.20829" lon="9.35398"></trkpt>
+      <trkpt lat="47.20810" lon="9.35464"></trkpt>
+      <trkpt lat="47.20772" lon="9.35532"></trkpt>
+      <trkpt lat="47.20734" lon="9.35582"></trkpt>
+      <trkpt lat="47.20721" lon="9.35638"></trkpt>
+      <trkpt lat="47.20738" lon="9.35685"></trkpt>
+      <trkpt lat="47.20742" lon="9.35714"></trkpt>
+      <trkpt lat="47.20742" lon="9.35714"></trkpt>
+    </trkseg>
+  </trk>
 </gpx>
