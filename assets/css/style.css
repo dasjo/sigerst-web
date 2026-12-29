@@ -150,6 +150,7 @@ a:hover { color: var(--color-link-hover); }
   display: grid;
   gap: var(--spacing);
 }
+@media (min-width: 600px) { .home-blocks { grid-template-columns: 1fr 1fr; } }
 .home-block {
   background: var(--color-card);
   border: 1px solid #eee;
