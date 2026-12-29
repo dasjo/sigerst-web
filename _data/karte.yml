@@ -65,7 +65,7 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200956, 9.370732]  # aus dem Luftbild swisstopo abgelesen
-    text: "Unterhalb des Hauses, links. Vorbereitung, Anfeuern und Rückbau sind auf der Hotpot-Seite beschrieben."
+    text: "Holzbeheiztes Bad im Freien. Plant 3 bis 5 Stunden zum Aufheizen ein; bei starkem Wind bleibt der Ofen aus. Vorbereitung, Anfeuern und Rückbau stehen in der Anleitung."
     link: /hotpot/
   - id: holzschuppen
     name: "Holzschuppen (mit Solarthermie)"
@@ -74,7 +74,7 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200882, 9.371013]  # aus dem Luftbild swisstopo abgelesen
-    text: "Unterhalb des Hauses, rechts. Das trockene Brennholz liegt im rechten Abschnitt."
+    text: "Brennholz für Schwedenofen, Hotpot und Feuerstelle. Nehmt das trockene Holz aus dem rechten Abschnitt; das Holz weiter links ist noch am Trocknen."
     link: /heizung/
   - id: trampolin
     name: Trampolin
@@ -83,7 +83,7 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200993, 9.370715]  # aus dem Luftbild swisstopo abgelesen
-    text: "Oberhalb des Hotpots. Die Nutzung des Trampolins erfolgt auf eigene Gefahr."
+    text: "Zum Springen und Austoben. Die Nutzung des Trampolins erfolgt auf eigene Gefahr."
   - id: feuerstelle
     name: Feuerstelle
     thema: haus
@@ -91,7 +91,7 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.201065, 9.370757]  # aus dem Luftbild swisstopo abgelesen
-    text: "Links oberhalb des Hauses. Ein Dreibein gibt es in der Werkstatt."
+    text: "Zum Grillieren und für das Lagerfeuer am Abend. Ein Dreibein zum Kochen über dem Feuer gibt es in der Werkstatt, das Holz im Holzschuppen."
   - id: linde
     name: Linde
     thema: haus
@@ -99,7 +99,7 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200954, 9.371037]  # aus dem Luftbild swisstopo abgelesen
-    text: "Der grosse Baum rechts vom Haus."
+    text: "Schattenplatz an warmen Tagen, gleich neben dem Pizzaofen."
   - id: pizzaofen
     name: Pizzaofen
     thema: haus
@@ -107,7 +107,7 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200954, 9.371110]  # aus dem Luftbild geschätzt: neben der Linde
-    text: "Rechts vom Haus, neben der Linde. Die Utensilien für den Pizzaofen findet ihr auf der Südseite des Schuppens."
+    text: "Holzofen für Pizza. Die Utensilien für den Pizzaofen findet ihr auf der Südseite des Schuppens, das Holz im Holzschuppen."
   - id: schuppen-klein
     name: "Kleiner Schuppen (Motorkarette)"
     thema: haus
@@ -116,7 +116,7 @@ orte:
     gast: true  # nur im Gäste-Modus sichtbar
     ab_zoom: 18
     koordinaten: [47.201015, 9.370771]  # aus dem Luftbild swisstopo abgelesen
-    text: "Links am Haus. Hier steht die Motorkarette für private Gäste."
+    text: "Hier steht die Motorkarette für private Gäste, um Gepäck und Material zum Haus zu bringen. Die Bedienung steht in der Anleitung."
     link: /motorkarette/
   - id: molok
     name: "Molok (Hauskehricht)"
