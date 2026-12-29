@@ -38,6 +38,7 @@ orte:
     koordinaten: [47.20137, 9.37519]
     text: "Beim Nachbarhaus «Zaun», rechts an der Strasse, nicht beschriftet. Bitte von links nach rechts parkieren."
   - id: wegbeginn
+    route: false  # kein Link «Route hierhin»: hier soll niemand hinfahren
     name: "Wegbeginn – hier nicht parkieren"
     thema: anreise
     typ: verboten

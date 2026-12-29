@@ -88,9 +88,11 @@
       });
       var html = '<div class="ort-popup"><strong>' + esc(o.name) + "</strong>" +
         (o.text ? "<p>" + esc(o.text) + "</p>" : "") +
-        '<p class="ort-links">' +
-        (o.link ? '<a href="' + esc(baseurl + o.link) + '">Mehr dazu</a> · ' : "") +
-        '<a href="' + routeLink(o.koordinaten) + '" target="_blank" rel="noopener">Route hierhin</a></p></div>';
+        ((o.link || o.route !== false) ? '<p class="ort-links">' +
+          (o.link ? '<a href="' + esc(baseurl + o.link) + '">Mehr dazu</a>' : "") +
+          (o.link && o.route !== false ? " · " : "") +
+          (o.route !== false ? '<a href="' + routeLink(o.koordinaten) + '" target="_blank" rel="noopener">Route hierhin</a>' : "") +
+          "</p>" : "") + "</div>";
       var m = L.marker(o.koordinaten, { icon: icon, title: o.name, zIndexOffset: o.typ === "haus" ? 1000 : 500 }).bindPopup(html);
       m.addTo(gruppe(o.thema));
       marker[o.id] = { marker: m, thema: o.thema };
