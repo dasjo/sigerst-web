@@ -65,8 +65,6 @@ Postauto, Skibus, myBuxi und Bergbahnen: siehe [Mobilität]({{ site.baseurl }}/m
 </section>
 {% endif %}{% endfor %}
 
-<p class="akt-alt">Die bisherigen Übersichtsseiten gibt es vorläufig noch: <a href="{{ site.baseurl }}/skifahren/">Skifahren</a> · <a href="{{ site.baseurl }}/winteraktivitaeten/">Winteraktivitäten</a> · <a href="{{ site.baseurl }}/wandern-ausflugsziele/">Wandern &amp; Ausflüge</a> · <a href="{{ site.baseurl }}/mountainbike/">Mountainbike</a></p>
-
 <p><a href="{{ site.baseurl }}/">← Zurück zur Startseite</a></p>
 
 <script>
