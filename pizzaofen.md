@@ -21,7 +21,7 @@ Der Holzofen steht neben der Linde. So gehen wir vor.
 ## Aufheizen und vorbereiten
 
 1. Den Ofen gut aufheizen lassen.
-2. In der Zwischenzeit Schaufel und Schieber aus dem kleinen Schuppen neben dem Trampolin holen. Dort liegt auch ein schweres Tuch.
+2. In der Zwischenzeit Schaufel und Schieber aus dem Holzschuppen holen. Dort liegt auch ein schweres Tuch.
 3. Wenn das Feuer sehr heiss und der Ofen warm ist: das restliche brennende Holz auf die Seite schieben.
 4. Das Tuch nass machen und damit die Asche von der Backfläche putzen.
 

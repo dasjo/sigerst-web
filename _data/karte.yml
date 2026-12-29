@@ -74,7 +74,7 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200882, 9.371013]  # aus dem Luftbild swisstopo abgelesen
-    text: "Brennholz für Schwedenofen, Hotpot und Feuerstelle. Nehmt das trockene Holz aus dem rechten Abschnitt; das Holz weiter links ist noch am Trocknen."
+    text: "Brennholz für Schwedenofen, Hotpot, Pizzaofen und Feuerstelle. Nehmt das trockene Holz aus dem rechten Abschnitt; das Holz weiter links ist noch am Trocknen. Hier liegen auch die Anleitung zum Hotpot sowie Schaufel und Schieber für den Pizzaofen."
     link: /heizung/
   - id: trampolin
     name: Trampolin
@@ -116,10 +116,10 @@ orte:
     route: false
     ab_zoom: 18
     koordinaten: [47.200954, 9.371110]  # aus dem Luftbild geschätzt: neben der Linde
-    text: "Holzofen für Pizza. Schaufel und Schieber findet ihr im kleinen Schuppen neben dem Trampolin, das Holz im Holzschuppen."
+    text: "Holzofen für Pizza. Holz, Schaufel und Schieber findet ihr im Holzschuppen."
     link: /pizzaofen/
   - id: schuppen-klein
-    name: "Kleiner Schuppen (Motorkarette)"
+    name: "Metallschuppen (Motorkarette)"
     thema: haus
     typ: schuppen
     route: false
