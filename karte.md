@@ -63,13 +63,13 @@ body_class: karte-fullscreen
           {% for t in site.data.kategorien.themen %}{% if t.gruppe == "allgemein" %}{% assign n = orte_sichtbar | where: "thema", t.id | size %}
           <label><input type="checkbox" class="filter-thema" value="{{ t.id }}" autocomplete="off"> {{ t.name | escape }}<span class="filter-anzahl"> ({{ n }})</span></label>{% endif %}{% endfor %}
           {% assign n = site.aktivitaeten | where: "kategorie", "huette" | size %}
-          <label><input type="checkbox" class="filter-huette" autocomplete="off" checked> Hütten<span class="filter-anzahl"> ({{ n }})</span></label>
+          <label><input type="checkbox" class="filter-huette" autocomplete="off"> Hütten<span class="filter-anzahl"> ({{ n }})</span></label>
         </fieldset>
       </div>
     </div>
 
     <div class="pill" data-filter="haus">
-      <button type="button" class="pill-btn">Haus &amp; Anreise <span class="pill-count"></span></button>
+      <button type="button" class="pill-btn orte-toggle" aria-pressed="false">Haus &amp; Anreise <span class="pill-count"></span><span class="saison-caret" title="Orte wählen">▾</span></button>
       <div class="pill-dropdown">
         <fieldset class="filter-orte">
           <legend>Haus &amp; Anreise</legend>
@@ -656,7 +656,16 @@ body_class: karte-fullscreen
     var saison = null;
     var huetteBox = document.querySelector(".filter-huette"); // Hütten: eigener Schalter unter «Allgemein»
     var nurHuetten = false; // true bei Direktlink /karte/?kategorie=huette
-    var orteModus = false; // true nach Klick auf «Orte»: nur Orte, keine Touren
+    // «Orte» und «Haus & Anreise» sind wie Sommer und Winter je ein eigener Modus.
+    // orteModus ist das gewählte Filter-Element (.pill) oder null: dann nur dessen Orte, keine Touren.
+    var orteModus = null;
+    var orteKnoepfe = []; // wird weiter unten gesetzt
+    // Alle Schalter eines Orte-Filters (Themen und Hütten); nichts angehakt heisst: alle zeigen.
+    function orteBoxen(pill) {
+      pill = pill || orteModus;
+      return pill ? Array.prototype.slice.call(pill.querySelectorAll(".filter-thema, .filter-huette")) : [];
+    }
+    function orteKeineWahl(pill) { return !orteBoxen(pill).some(function (c) { return c.checked; }); }
     var katInfoEl = document.getElementById("kat-info");
 
     function anwendenFilter() {
@@ -666,7 +675,7 @@ body_class: karte-fullscreen
       eintraege.forEach(function (e) {
         var a = e.data;
         var sichtbar = a.kategorie === "huette"
-          ? ((!huetteBox || huetteBox.checked) && (nurOrte ? orteModus : (nurHuetten || aktiveKategorien.length === 0 || aktiveKategorien.indexOf("huette") !== -1))) // Hütten nicht zwischen eine andere gewählte Kategorie mischen
+          ? (nurOrte ? (!!orteModus && orteModus.contains(huetteBox) && (orteKeineWahl() || huetteBox.checked)) : (nurHuetten || aktiveKategorien.length === 0 || aktiveKategorien.indexOf("huette") !== -1)) // Hütten nicht zwischen eine andere gewählte Kategorie mischen
           : (!nurOrte && !nurHuetten &&
             (aktiveKategorien.length === 0 || aktiveKategorien.indexOf(a.kategorie) !== -1) &&
             (schwierigkeit === "alle" || a.schwierigkeit_einfach === schwierigkeit) &&
@@ -766,8 +775,9 @@ body_class: karte-fullscreen
       saison = neu;
       nurOrte = false;
       nurHuetten = false;
-      orteModus = false;
-      if (typeof aktualisiereOrteKnopf === "function") aktualisiereOrteKnopf();
+      if (orteModus) orteBoxen().forEach(function (c) { c.checked = false; }); // Orte-Auswahl verwerfen
+      orteModus = null;
+      if (orteKnoepfe.length) { aktualisiereOrteKnopf(); anwendenThemen(); }
       document.getElementById("karte-sidebar").style.display = "";
       hintergrund.setSaison(neu);
       katCheckboxen.forEach(function (c) { c.checked = false; });
@@ -775,7 +785,7 @@ body_class: karte-fullscreen
       anwendenFilter();
     }
     katCheckboxen.forEach(function (c) { c.addEventListener("change", function () { nurHuetten = false; anwendenFilter(); }); });
-    if (huetteBox) huetteBox.addEventListener("change", anwendenFilter);
+    if (huetteBox) huetteBox.addEventListener("change", function () { anwendenFilter(); anwendenThemen(); });
     schwierigkeitRadios.forEach(function (r) { r.addEventListener("change", anwendenFilter); });
     saisonButtons.forEach(function (b) {
       b.addEventListener("click", function (ev) {
@@ -801,14 +811,17 @@ body_class: karte-fullscreen
     // Orte: Themen ein-/ausblenden; Direktlinks /karte/?thema=anreise und /karte/?ort=molok
     var themaBoxen = Array.prototype.slice.call(document.querySelectorAll(".filter-thema"));
     function anwendenThemen() {
-      themaBoxen.forEach(function (c) { orte.zeige(c.value, c.checked); });
+      var alleOrte = !!orteModus && orteKeineWahl();
+      themaBoxen.forEach(function (c) {
+        orte.zeige(c.value, c.checked || (alleOrte && orteModus.contains(c)));
+      });
       Array.prototype.forEach.call(document.querySelectorAll(".filter-orte"), function (fs) {
-        var n = fs.querySelectorAll(".filter-thema:checked").length;
+        var n = fs.querySelectorAll(".filter-thema:checked, .filter-huette:checked").length;
         var sp = fs.closest(".pill").querySelector(".pill-count");
         if (sp) sp.textContent = n ? "(" + n + ")" : "";
       });
     }
-    themaBoxen.forEach(function (c) { c.addEventListener("change", anwendenThemen); });
+    themaBoxen.forEach(function (c) { c.addEventListener("change", function () { anwendenThemen(); anwendenFilter(); }); });
     // Die Orte ums Haus erscheinen erst ab Zoom 18: beim Einschalten direkt zum Haus fliegen.
     var HAUS_GRENZEN = [[47.20083, 9.37035], [47.20140, 9.37118]];
     themaBoxen.forEach(function (c) {
@@ -818,32 +831,32 @@ body_class: karte-fullscreen
       });
     });
 
-    // «Orte» ist wie Sommer und Winter ein eigener Modus: Ein Klick auf den Namen zeigt
-    // nur die Orte (Sommer und Winter sind dann abgewählt), der Pfeil öffnet bloss die Auswahl.
-    var orteKnopf = document.querySelector(".orte-toggle");
-    function aktualisiereOrteKnopf() { if (orteKnopf) orteKnopf.setAttribute("aria-pressed", String(orteModus)); }
-    function setzeOrteModus(an) {
-      var boxen = themaBoxen.filter(function (c) { return orteKnopf.parentNode.contains(c); });
-      setzeSaison(null);
-      if (an) {
-        orteModus = true;
+    // «Orte» verhält sich wie Sommer und Winter: Ein Klick zeigt nur die Orte, und zwar alle;
+    // wer einzelne anhakt, sieht nur diese. Sommer und Winter sind dann abgewählt.
+    orteKnoepfe = Array.prototype.slice.call(document.querySelectorAll(".orte-toggle"));
+    function aktualisiereOrteKnopf() {
+      orteKnoepfe.forEach(function (k) { k.setAttribute("aria-pressed", String(orteModus === k.parentNode)); });
+    }
+    function setzeOrteModus(pill) {
+      setzeSaison(null); // verwirft auch die Auswahl eines anderen Orte-Filters
+      if (pill) {
+        orteModus = pill;
         nurOrte = true;
         document.getElementById("karte-sidebar").style.display = "none";
-        if (!boxen.some(function (c) { return c.checked; })) boxen.forEach(function (c) { c.checked = true; });
-      } else {
-        boxen.forEach(function (c) { c.checked = false; });
       }
       aktualisiereOrteKnopf();
       anwendenFilter();
       anwendenThemen();
-      if (an) {
-        var g = orte.grenzen(boxen.filter(function (c) { return c.checked; }).map(function (c) { return c.value; }));
+      if (pill) {
+        var g = orte.grenzen(themaBoxen.filter(function (c) { return pill.contains(c); }).map(function (c) { return c.value; }));
         if (g.isValid()) flug(g, { padding: [60, 60], maxZoom: 15 });
       }
     }
-    if (orteKnopf) orteKnopf.addEventListener("click", function (ev) {
-      if (!orteModus) setzeOrteModus(true);
-      else if (!ev.target.classList.contains("saison-caret")) { setzeOrteModus(false); schliesseAllePills(); }
+    orteKnoepfe.forEach(function (knopf) {
+      knopf.addEventListener("click", function (ev) {
+        if (orteModus !== knopf.parentNode) setzeOrteModus(knopf.parentNode);
+        else if (!ev.target.classList.contains("saison-caret")) { setzeOrteModus(null); schliesseAllePills(); }
+      });
     });
     var params = new URLSearchParams(window.location.search);
     var wunschThemen = (params.get("thema") || "").split(",").filter(Boolean);
@@ -862,6 +875,15 @@ body_class: karte-fullscreen
         var grenzen = orte.grenzen(wunschThemen);
         if (wunschThemen.length === 1 && wunschThemen[0] === "haus") { map.fitBounds(HAUS_GRENZEN, { padding: [60, 60], maxZoom: 19 }); orte.aktualisiere(); }
         else if (grenzen.isValid()) map.fitBounds(grenzen, { padding: [60, 60], maxZoom: 17 });
+      }
+      // Direktlink auf ein Thema: derselbe Modus wie nach einem Klick auf den Filter
+      var linkBox = themaBoxen.filter(function (c) { return c.checked; })[0];
+      if (linkBox) {
+        setzeSaison(null); // Sommer und Winter abwählen, wie nach einem Klick auf den Filter
+        nurOrte = true;
+        document.getElementById("karte-sidebar").style.display = "none";
+        orteModus = linkBox.closest(".pill");
+        aktualisiereOrteKnopf(); anwendenFilter(); anwendenThemen();
       }
     }
 
