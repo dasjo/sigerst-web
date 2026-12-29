@@ -8,7 +8,7 @@ description: Restaurants, Cafés, Bar und Einkaufen rund um das Ferienhaus Siger
 
 Essen, trinken und einkaufen in Wildhaus, Unterwasser und Alt St. Johann. Die Links führen zur Karte. Im Fenster jedes Ortes findet ihr die Route und den Eintrag auf Google Maps – prüft dort die Öffnungszeiten, bevor ihr losgeht.
 
-{% include karte-klein.html thema="essen" %}
+{% include karte-klein.html thema="kulinarik,einkaufen" %}
 
 ## Wildhaus
 
@@ -45,12 +45,13 @@ Essen, trinken und einkaufen in Wildhaus, Unterwasser und Alt St. Johann. Die Li
 
 - [Bankk Bar]({{ site.baseurl }}/karte/?ort=bankk)
 
-## Einkaufen
+## Einkaufen & Entsorgen
 
 - [SPAR Supermarkt Wildhaus]({{ site.baseurl }}/karte/?ort=spar-wildhaus) · [Website](https://www.spar.ch/standorte/detail/sm-wildhaus)
 - [Coop Supermarkt Unterwasser]({{ site.baseurl }}/karte/?ort=coop-unterwasser)
 - [Toggenburger Brothandwerk]({{ site.baseurl }}/karte/?ort=brothandwerk)
 - [Toggenburgshop Unterwasser]({{ site.baseurl }}/karte/?ort=toggenburgshop) – rund um die Uhr einkaufen
 - [Schenks Manufaktur GmbH]({{ site.baseurl }}/karte/?ort=schenks), Vordere Schwendistrasse 70, Wildhaus
+- [Molok (Hauskehricht)]({{ site.baseurl }}/karte/?ort=molok) und [Sammelstelle MZG Chuchitobel]({{ site.baseurl }}/karte/?ort=sammelstelle) – Details auf der Seite [Abfall]({{ site.baseurl }}/abfall/)
 
 [Aktivitäten]({{ site.baseurl }}/aktivitaeten/) · [Anreise]({{ site.baseurl }}/anreise/)

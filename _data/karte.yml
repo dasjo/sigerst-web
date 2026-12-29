@@ -129,14 +129,14 @@ orte:
     link: /motorkarette/
   - id: molok
     name: "Molok (Hauskehricht)"
-    thema: haus
+    thema: einkaufen
     typ: abfall
     koordinaten: [47.20056, 9.36073]
     text: "Nächster Unterflurbehälter für den Hauskehricht. Die weisse Abfall-Karte erhaltet ihr von uns."
     link: /abfall/
   - id: sammelstelle
     name: "Sammelstelle MZG Chuchitobel (Recycling)"
-    thema: haus
+    thema: einkaufen
     typ: recycling
     koordinaten: [47.20479, 9.35176]  # Gebäude MZG Chuchitobel, Steinrütistrasse 2 (OpenStreetMap)
     text: "Glas, Papier, Karton, Alu und weitere Recyclingmaterialien. Offen Montag 07:00 bis Samstag 16:00, an Sonn- und Feiertagen geschlossen."
@@ -151,115 +151,115 @@ orte:
   - id: alpenrose
     website: "https://www.stumps-alpenrose.ch/"  # aus OpenStreetMap
     name: "Stump's Alpenrose Wildhaus"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.19007, 9.32832]
     web: "https://www.google.com/maps/search/?api=1&query=Stump%27s+Alpenrose+Wildhaus"
   - id: hirschen
     website: "https://www.hirschen-wildhaus.ch/"  # aus OpenStreetMap
     name: "Hirschen Stube Gourmet & Beiz Wildhaus"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.20342, 9.35006]
     web: "https://www.google.com/maps/search/?api=1&query=Hirschen+Stube+Gourmet+%26+Beiz+Wildhaus"
   - id: frieda
     name: "Restaurant Frieda Wildhaus"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.20082, 9.33991]
     web: "https://www.google.com/maps/place/Restaurant+Frieda/data=!4m2!3m1!1s0x479b29452eb64835:0x41a18aae4c8ae8a0"
   - id: eisbaerstuebli
     name: "Restaurant Eisbärstübli"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.20083, 9.34319]
     web: "https://www.google.com/maps/place/Restaurant+Eisb%C3%A4rst%C3%BCbli/data=!4m2!3m1!1s0x479b28ea062d88c9:0x40d8087c5e9d537e"
   - id: hagbeizli
     name: "Hagbeizli Familie Frei"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.20892, 9.33262]
     web: "https://www.google.com/maps/place/Hagbeizli+Familie+Frei/data=!4m2!3m1!1s0x479b288da6ac47c1:0xe2dcc85f50988986"
   - id: brueggli
     name: "Besenbeiz Brüggli"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.20536, 9.37941]
     text: "Unser Geheimtipp: Besenbeiz, geführt von Lisa und Köbi Hofstetter. Öffnungszeiten: im Sommer zumeist am Wochenende."
   - id: saentis-lodge
     website: "https://www.bergundbett.ch"  # aus OpenStreetMap
     name: "Restaurant Säntis Lodge Unterwasser"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.19633, 9.31332]
     web: "https://www.google.com/maps/search/?api=1&query=Restaurant+S%C3%A4ntis+Lodge+Unterwasser"
   - id: sternen
     website: "http://www.sternen.biz"  # aus OpenStreetMap
     name: "Hotel Restaurant Sternen Unterwasser"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.19709, 9.31138]
     web: "https://www.google.com/maps/search/?api=1&query=Hotel+Restaurant+Sternen+Unterwasser"
   - id: fortuna
     website: "https://www.cafefortuna.ch/"  # aus OpenStreetMap
     name: "Café Fortuna Unterwasser"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.19688, 9.30840]
     web: "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Fortuna+Unterwasser"
   - id: cafe-bar-bahnhof
     name: "Café-Bar Bahnhof Unterwasser"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.19490, 9.30913]
     web: "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9-Bar+Bahnhof+Unterwasser"
   - id: gade
     website: "https://www.gadelodge.ch"  # aus OpenStreetMap
     name: "Restaurant Gade – mini Beiz Unterwasser"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.19206, 9.32695]
     web: "https://www.google.com/maps/search/?api=1&query=Restaurant+Gade+mini+Beiz+Unterwasser"
   - id: roessli
     name: "Restaurant Rössli Alt St. Johann"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.19377, 9.28455]
     web: "https://www.google.com/maps/search/?api=1&query=Restaurant+R%C3%B6ssli+Alt+St.+Johann"
   - id: bankk
     name: "Bankk Bar"
-    thema: essen
+    thema: kulinarik
     typ: bar
     koordinaten: [47.20221, 9.34427]
     web: "https://www.google.com/maps/search/?api=1&query=Bankk+Bar"
   - id: spar-wildhaus
     website: "https://www.spar.ch/standorte/detail/sm-wildhaus"  # aus OpenStreetMap
     name: "SPAR Supermarkt Wildhaus"
-    thema: essen
+    thema: einkaufen
     typ: laden
     koordinaten: [47.20361, 9.35034]
     web: "https://www.google.com/maps/search/?api=1&query=SPAR+Supermarkt+Wildhaus"
   - id: coop-unterwasser
     name: "Coop Supermarkt Unterwasser"
-    thema: essen
+    thema: einkaufen
     typ: laden
     koordinaten: [47.19685, 9.31050]
     web: "https://www.google.com/maps/search/?api=1&query=Coop+Supermarkt+Unterwasser"
   - id: brothandwerk
     name: "Toggenburger Brothandwerk"
-    thema: essen
+    thema: einkaufen
     typ: laden
     koordinaten: [47.20226, 9.34453]
     web: "https://www.google.com/maps/place/Toggenburger+Brothandwerk/data=!4m2!3m1!1s0x479b29ba70194299:0xc8012d08606effc1"
   - id: toggenburgshop
     name: "Toggenburgshop Unterwasser"
-    thema: essen
+    thema: einkaufen
     typ: laden
     koordinaten: [47.19663, 9.31107]
     web: "https://www.google.com/maps/search/?api=1&query=Toggenburgshop+Unterwasser"
   - id: schenks
     name: "Schenks Manufaktur GmbH"
-    thema: essen
+    thema: einkaufen
     typ: laden
     koordinaten: [47.18964, 9.32998]
     web: "https://www.google.com/maps/search/?api=1&query=Schenks+Manufaktur+GmbH"
@@ -267,7 +267,7 @@ orte:
   # Berggasthäuser: Koordinaten und Websites aus OpenStreetMap (29.12.2026), Websites nicht einzeln geprüft
   - id: oberdorf
     name: "Berggasthaus Oberdorf"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.1922, 9.34497]
     text: "Bei der Bergstation der Sesselbahn Wildhaus–Oberdorf, auch zu Fuss erreichbar. Mit Sonnenterrasse und Kinderspielplatz."
@@ -275,7 +275,7 @@ orte:
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Oberdorf+Wildhaus"
   - id: gampluet
     name: "Bergrestaurant Gamplüt"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.2131, 9.34351]
     text: "Auf 1357 m oberhalb von Wildhaus, mit der Gondelbahn Gamplüt oder zu Fuss erreichbar."
@@ -283,7 +283,7 @@ orte:
     web: "https://www.google.com/maps/search/?api=1&query=Bergrestaurant+Gampl%C3%BCt+Wildhaus"
   - id: gamsalp
     name: "Berggasthaus Gamsalp"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.1727, 9.33957]
     text: "Im Skigebiet Wildhaus, oberhalb von Oberdorf."
@@ -291,21 +291,21 @@ orte:
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Gamsalp+Wildhaus"
   - id: iltios
     name: "Bergrestaurant Iltios"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.18521, 9.31239]
     text: "Bei der Bergstation der Standseilbahn Unterwasser–Iltios."
     web: "https://www.google.com/maps/search/?api=1&query=Bergrestaurant+Iltios+Unterwasser"
   - id: stoefeli
     name: "Berggasthaus Stöfeli"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.17165, 9.31237]
     text: "Im Skigebiet Chäserrugg, oberhalb von Iltios."
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+St%C3%B6feli+Unterwasser"
   - id: chaeserrugg
     name: "Gipfelrestaurant Chäserrugg"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.15505, 9.31238]
     text: "Auf dem Gipfel des Chäserrugg, mit der Luftseilbahn ab Iltios erreichbar."
@@ -313,7 +313,7 @@ orte:
     web: "https://www.google.com/maps/search/?api=1&query=Gipfelrestaurant+Ch%C3%A4serrugg+Unterwasser"
   - id: sellamatt
     name: "Berggasthaus Sellamatt"
-    thema: essen
+    thema: kulinarik
     typ: essen
     koordinaten: [47.18248, 9.29696]
     text: "Auf der Alp Sellamatt oberhalb von Alt St. Johann, mit der Bergbahn erreichbar."
