@@ -6,7 +6,7 @@ description: So findet ihr zu unserem Ferienhaus in Wildhaus – mit ÖV oder Au
 
 # Anreise
 
-Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Blick ins Grüne und die umliegende Berglandschaft. Der letzte Abschnitt führt zu Fuss über einen schmalen Weg durchs Grüne: **300 Meter bergauf** von der Bushaltestelle Wildhaus Bären oder **200 Meter bergab** vom Parkplatz zum Haus. Der Weg kann Kraft kosten, dafür seid ihr dann für euch abseits vom Trubel.
+Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Blick ins Grüne und die umliegende Berglandschaft. Der letzte Abschnitt führt zu Fuss über einen schmalen Weg durchs Grüne: **300 Meter bergauf** von der Bushaltestelle Wildhaus Bären oder **250 Meter bergab** vom Parkplatz zum Haus. Der Weg kann Kraft kosten, dafür seid ihr dann für euch abseits vom Trubel.
 
 
 ---
@@ -14,7 +14,7 @@ Unser Ferienhaus liegt abseits der Strasse, eingebettet in die Natur – mit Bli
 ## Gut zu wissen
 
 - **Busstation 300 m unterhalb**, Weg führt durch freies Gelände am Bach bergauf 
-- **Keine Zufahrt** direkt ans Haus – Parkplatz ca. 300 m oberhalb
+- **Keine Zufahrt** direkt ans Haus – Parkplatz ca. 250 m oberhalb
 - **Fussweg ist abschüssig** und führt über die Wiese
 - **Feste Schuhe** einpacken (bei Nässe oder Schnee kann der Weg rutschig sein)
 - **Hausschuhe oder warme Socken** (im Haus der Boden kann kühl sein)

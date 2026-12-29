@@ -62,7 +62,7 @@ Das **Ferienhaus Sigerst** ist ein traditionelles, liebevoll saniertes Toggenbur
 
 ## Zugang (wichtig)
 
-- **Keine direkte Zufahrt** zum Haus – Parkplatz liegt ca. 300 m oberhalb
+- **Keine direkte Zufahrt** zum Haus – Parkplatz liegt ca. 250 m oberhalb
 - Zugang nur zu Fuß (ca. 5–10 Min bergab)
 - Im Winter feste Schuhe empfohlen
 - Nicht barrierefrei
