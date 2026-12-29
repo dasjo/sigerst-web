@@ -128,6 +128,7 @@ orte:
     text: "Hier steht die Motorkarette für private Gäste, um Gepäck und Material zum Haus zu bringen. Die Bedienung steht in der Anleitung."
     link: /motorkarette/
   - id: molok
+    gruppe: "Einkaufen & Entsorgen"
     name: "Molok (Hauskehricht)"
     thema: einkaufen
     typ: abfall
@@ -135,6 +136,7 @@ orte:
     text: "Nächster Unterflurbehälter für den Hauskehricht. Die weisse Abfall-Karte erhaltet ihr von uns."
     link: /abfall/
   - id: sammelstelle
+    gruppe: "Einkaufen & Entsorgen"
     name: "Sammelstelle MZG Chuchitobel (Recycling)"
     thema: einkaufen
     typ: recycling
@@ -149,6 +151,8 @@ orte:
     text: "Kleiner Streichelzoo beim Brüggli."
   # Essen & Einkaufen: Koordinaten aus OpenStreetMap, swisstopo-Adresssuche und Google Maps (29.12.2026)
   - id: alpenrose
+    gruppe: "Wildhaus"
+    bild: /assets/images/kulinarik/alpenrose.jpg
     website: "https://www.stumps-alpenrose.ch/"  # aus OpenStreetMap
     name: "Stump's Alpenrose Wildhaus"
     thema: kulinarik
@@ -156,6 +160,8 @@ orte:
     koordinaten: [47.19007, 9.32832]
     web: "https://www.google.com/maps/search/?api=1&query=Stump%27s+Alpenrose+Wildhaus"
   - id: hirschen
+    gruppe: "Wildhaus"
+    bild: /assets/images/kulinarik/hirschen.jpg
     website: "https://www.hirschen-wildhaus.ch/"  # aus OpenStreetMap
     name: "Hirschen Stube Gourmet & Beiz Wildhaus"
     thema: kulinarik
@@ -163,30 +169,36 @@ orte:
     koordinaten: [47.20342, 9.35006]
     web: "https://www.google.com/maps/search/?api=1&query=Hirschen+Stube+Gourmet+%26+Beiz+Wildhaus"
   - id: frieda
+    gruppe: "Wildhaus"
     name: "Restaurant Frieda Wildhaus"
     thema: kulinarik
     typ: essen
     koordinaten: [47.20082, 9.33991]
     web: "https://www.google.com/maps/place/Restaurant+Frieda/data=!4m2!3m1!1s0x479b29452eb64835:0x41a18aae4c8ae8a0"
   - id: eisbaerstuebli
+    gruppe: "Wildhaus"
     name: "Restaurant Eisbärstübli"
     thema: kulinarik
     typ: essen
     koordinaten: [47.20083, 9.34319]
     web: "https://www.google.com/maps/place/Restaurant+Eisb%C3%A4rst%C3%BCbli/data=!4m2!3m1!1s0x479b28ea062d88c9:0x40d8087c5e9d537e"
   - id: hagbeizli
+    gruppe: "Wildhaus"
     name: "Hagbeizli Familie Frei"
     thema: kulinarik
     typ: essen
     koordinaten: [47.20892, 9.33262]
     web: "https://www.google.com/maps/place/Hagbeizli+Familie+Frei/data=!4m2!3m1!1s0x479b288da6ac47c1:0xe2dcc85f50988986"
   - id: brueggli
+    gruppe: "Wildhaus"
     name: "Besenbeiz Brüggli"
     thema: kulinarik
     typ: essen
     koordinaten: [47.20536, 9.37941]
     text: "Unser Geheimtipp: Besenbeiz, geführt von Lisa und Köbi Hofstetter. Öffnungszeiten: im Sommer zumeist am Wochenende."
   - id: saentis-lodge
+    gruppe: "Unterwasser"
+    bild: /assets/images/kulinarik/saentis-lodge.jpg
     website: "https://www.bergundbett.ch"  # aus OpenStreetMap
     name: "Restaurant Säntis Lodge Unterwasser"
     thema: kulinarik
@@ -194,6 +206,8 @@ orte:
     koordinaten: [47.19633, 9.31332]
     web: "https://www.google.com/maps/search/?api=1&query=Restaurant+S%C3%A4ntis+Lodge+Unterwasser"
   - id: sternen
+    gruppe: "Unterwasser"
+    bild: /assets/images/kulinarik/sternen.jpg
     website: "http://www.sternen.biz"  # aus OpenStreetMap
     name: "Hotel Restaurant Sternen Unterwasser"
     thema: kulinarik
@@ -201,6 +215,7 @@ orte:
     koordinaten: [47.19709, 9.31138]
     web: "https://www.google.com/maps/search/?api=1&query=Hotel+Restaurant+Sternen+Unterwasser"
   - id: fortuna
+    gruppe: "Unterwasser"
     website: "https://www.cafefortuna.ch/"  # aus OpenStreetMap
     name: "Café Fortuna Unterwasser"
     thema: kulinarik
@@ -208,12 +223,16 @@ orte:
     koordinaten: [47.19688, 9.30840]
     web: "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Fortuna+Unterwasser"
   - id: cafe-bar-bahnhof
+    gruppe: "Unterwasser"
+    text: "Frühweidstrasse 8, bei der Talstation der Iltiosbahn."
     name: "Café-Bar Bahnhof Unterwasser"
     thema: kulinarik
     typ: essen
     koordinaten: [47.19490, 9.30913]
     web: "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9-Bar+Bahnhof+Unterwasser"
   - id: gade
+    gruppe: "Unterwasser"
+    bild: /assets/images/kulinarik/gade.jpg
     website: "https://www.gadelodge.ch"  # aus OpenStreetMap
     name: "Restaurant Gade – mini Beiz Unterwasser"
     thema: kulinarik
@@ -221,18 +240,22 @@ orte:
     koordinaten: [47.19206, 9.32695]
     web: "https://www.google.com/maps/search/?api=1&query=Restaurant+Gade+mini+Beiz+Unterwasser"
   - id: roessli
+    gruppe: "Alt St. Johann"
     name: "Restaurant Rössli Alt St. Johann"
     thema: kulinarik
     typ: essen
     koordinaten: [47.19377, 9.28455]
     web: "https://www.google.com/maps/search/?api=1&query=Restaurant+R%C3%B6ssli+Alt+St.+Johann"
   - id: bankk
+    gruppe: "Bar"
     name: "Bankk Bar"
     thema: kulinarik
     typ: bar
     koordinaten: [47.20221, 9.34427]
     web: "https://www.google.com/maps/search/?api=1&query=Bankk+Bar"
   - id: spar-wildhaus
+    gruppe: "Einkaufen & Entsorgen"
+    bild: /assets/images/kulinarik/spar-wildhaus.jpg
     website: "https://www.spar.ch/standorte/detail/sm-wildhaus"  # aus OpenStreetMap
     name: "SPAR Supermarkt Wildhaus"
     thema: einkaufen
@@ -240,24 +263,30 @@ orte:
     koordinaten: [47.20361, 9.35034]
     web: "https://www.google.com/maps/search/?api=1&query=SPAR+Supermarkt+Wildhaus"
   - id: coop-unterwasser
+    gruppe: "Einkaufen & Entsorgen"
     name: "Coop Supermarkt Unterwasser"
     thema: einkaufen
     typ: laden
     koordinaten: [47.19685, 9.31050]
     web: "https://www.google.com/maps/search/?api=1&query=Coop+Supermarkt+Unterwasser"
   - id: brothandwerk
+    gruppe: "Einkaufen & Entsorgen"
     name: "Toggenburger Brothandwerk"
     thema: einkaufen
-    typ: laden
+    typ: brot
     koordinaten: [47.20226, 9.34453]
     web: "https://www.google.com/maps/place/Toggenburger+Brothandwerk/data=!4m2!3m1!1s0x479b29ba70194299:0xc8012d08606effc1"
   - id: toggenburgshop
+    gruppe: "Einkaufen & Entsorgen"
+    text: "Rund um die Uhr einkaufen."
     name: "Toggenburgshop Unterwasser"
     thema: einkaufen
     typ: laden
     koordinaten: [47.19663, 9.31107]
     web: "https://www.google.com/maps/search/?api=1&query=Toggenburgshop+Unterwasser"
   - id: schenks
+    gruppe: "Einkaufen & Entsorgen"
+    text: "Vordere Schwendistrasse 70, Wildhaus."
     name: "Schenks Manufaktur GmbH"
     thema: einkaufen
     typ: laden
@@ -266,6 +295,8 @@ orte:
 
   # Berggasthäuser: Koordinaten und Websites aus OpenStreetMap (29.12.2026), Websites nicht einzeln geprüft
   - id: oberdorf
+    gruppe: "Berggasthäuser"
+    bild: /assets/images/kulinarik/oberdorf.jpg
     name: "Berggasthaus Oberdorf"
     thema: kulinarik
     typ: essen
@@ -274,6 +305,8 @@ orte:
     website: "https://wildhaus.ch/de/bergsommer/gastronomie/berggasthaus-oberdorf.html"
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Oberdorf+Wildhaus"
   - id: gampluet
+    gruppe: "Berggasthäuser"
+    bild: /assets/images/kulinarik/gampluet.jpg
     name: "Bergrestaurant Gamplüt"
     thema: kulinarik
     typ: essen
@@ -282,6 +315,8 @@ orte:
     website: "https://www.xn--gamplt-7ya.ch/bergrestaurant-gampluet/"
     web: "https://www.google.com/maps/search/?api=1&query=Bergrestaurant+Gampl%C3%BCt+Wildhaus"
   - id: gamsalp
+    gruppe: "Berggasthäuser"
+    bild: /assets/images/kulinarik/gamsalp.jpg
     name: "Berggasthaus Gamsalp"
     thema: kulinarik
     typ: essen
@@ -290,6 +325,8 @@ orte:
     website: "https://wildhaus.ch/de/bergsommer/gastronomie/berggasthaus-gamsalp.html"
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Gamsalp+Wildhaus"
   - id: iltios
+    gruppe: "Berggasthäuser"
+    website: "https://www.chaeserrugg.ch/de/geniessen/restaurants/bergrestaurant-iltios"
     name: "Bergrestaurant Iltios"
     thema: kulinarik
     typ: essen
@@ -297,6 +334,8 @@ orte:
     text: "Bei der Bergstation der Standseilbahn Unterwasser–Iltios."
     web: "https://www.google.com/maps/search/?api=1&query=Bergrestaurant+Iltios+Unterwasser"
   - id: stoefeli
+    gruppe: "Berggasthäuser"
+    website: "https://www.chaeserrugg.ch/de/geniessen/restaurants/berggasthaus-stoefeli"
     name: "Berggasthaus Stöfeli"
     thema: kulinarik
     typ: essen
@@ -304,14 +343,18 @@ orte:
     text: "Im Skigebiet Chäserrugg, oberhalb von Iltios."
     web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+St%C3%B6feli+Unterwasser"
   - id: chaeserrugg
+    gruppe: "Berggasthäuser"
+    bild: /assets/images/kulinarik/chaeserrugg.jpg
+    website: "https://www.chaeserrugg.ch/de/geniessen/restaurants/gipfelrestaurant-chaeserrugg"
     name: "Gipfelrestaurant Chäserrugg"
     thema: kulinarik
     typ: essen
     koordinaten: [47.15505, 9.31238]
     text: "Auf dem Gipfel des Chäserrugg, mit der Luftseilbahn ab Iltios erreichbar."
-    website: "https://www.chaeserrugg.ch"
     web: "https://www.google.com/maps/search/?api=1&query=Gipfelrestaurant+Ch%C3%A4serrugg+Unterwasser"
   - id: sellamatt
+    gruppe: "Berggasthäuser"
+    bild: /assets/images/kulinarik/sellamatt.jpg
     name: "Berggasthaus Sellamatt"
     thema: kulinarik
     typ: essen
