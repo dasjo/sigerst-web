@@ -636,6 +636,11 @@ body_class: karte-fullscreen
       });
     });
     aktualisierePillCounts();
+
+    // Saison beim Öffnen passend zum aktuellen Monat vorwählen; April und November zeigen alles.
+    var jetzt = new Date().getMonth() + 1;
+    var start = [12, 1, 2, 3].indexOf(jetzt) !== -1 ? "winter" : (jetzt >= 5 && jetzt <= 10 ? "sommer" : null);
+    if (start) document.querySelector('.saison-toggle[data-saison="' + start + '"]').click();
   }
 
   try {
