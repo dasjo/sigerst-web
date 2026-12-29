@@ -45,11 +45,19 @@ orte:
     koordinaten: [47.20186, 9.37235]
     text: "Die Parkplätze direkt am Weg gehören zum Nachbarshaus. Von hier führt der Fussweg rund 200 Meter bergab zum Haus."
   - id: wegzweigung
-    name: Wegzweigung
+    name: "Fussweg von oben (ab den Parkplätzen)"
     thema: anreise
     typ: info
+    route: false
     koordinaten: [47.20090, 9.37185]
-    text: "Kurz vor den Treppen zum Nachbarhaus quert ihr die Wiese zum Ferienhaus."
+    text: "Vom Wegbeginn geht ihr den steilen, geteerten Pfad entlang den Strommasten bergab, rund 200 Meter. Kurz vor den Treppen zum Nachbarhaus quert ihr die Wiese zum Ferienhaus."
+  - id: weg-von-unten
+    name: "Fussweg von unten (ab Haltestelle Bären)"
+    thema: anreise
+    typ: info
+    route: false
+    koordinaten: [47.19969, 9.37062]
+    text: "Von der Haltestelle Bären folgt ihr der Strasse bis kurz vor den Bauernhof. Dort geht ihr rechts der Wiese entlang und folgt dem Weg am Bach bis hoch zum Haus."
   - id: molok
     name: "Molok (Hauskehricht)"
     thema: haus
