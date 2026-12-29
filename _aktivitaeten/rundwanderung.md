@@ -2,8 +2,8 @@
 title: Rundwanderung
 kategorie: wandern
 dauer:
-  von: 1.5
-  bis: 2
+  von: 1.25
+  bis: 1.5
 schwierigkeit:
   skala: SAC-T
   wert: T2

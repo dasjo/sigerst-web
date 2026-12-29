@@ -629,6 +629,22 @@ body_class: karte-fullscreen
     // Zeigt im Pill-Button an, wie stark ein Filter vom Standard (kein Filter)
     // abweicht, z.B. "Kategorie (2)" bei 2 gewählten. Keine Auswahl = alle Kategorien.
     function aktualisierePillCounts() {
+      // Anzahl Treffer pro Kategorie direkt im Filter, passend zu Saison und Schwierigkeit.
+      var schw = schwierigkeitRadios.filter(function (r) { return r.checked; })[0].value;
+      katCheckboxen.forEach(function (c) {
+        var fs = c.closest(".filter-saison");
+        var s = fs ? fs.dataset.saison : null;
+        var n = eintraege.filter(function (e) {
+          var a = e.data;
+          return a.kategorie === c.value &&
+            (schw === "alle" || a.schwierigkeit_einfach === schw) &&
+            (!s || a.kategorie === "huette" || (a.saison_monate || []).some(function (m) { return SAISON_MONATE[s].indexOf(m) !== -1; }));
+        }).length;
+        var sp = c.parentNode.querySelector(".filter-anzahl");
+        if (!sp) { sp = document.createElement("span"); sp.className = "filter-anzahl"; c.parentNode.appendChild(sp); }
+        sp.textContent = " (" + n + ")";
+        c.parentNode.classList.toggle("ist-leer", n === 0);
+      });
       var anzahl = katCheckboxen.filter(function (c) { return c.checked; }).length;
       saisonButtons.forEach(function (b) {
         b.querySelector(".pill-count").textContent = b.dataset.saison === saison && anzahl ? "(" + anzahl + ")" : "";

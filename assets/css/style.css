@@ -719,3 +719,7 @@ body.karte-fullscreen .chat-widget { bottom: 4.5rem; }
 .weg-linie { animation: weg-laufen 1.2s linear infinite; }
 @keyframes weg-laufen { from { stroke-dashoffset: 10; } to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .weg-linie, .track-aktiv { animation: none; } }
+
+/* Karte: Anzahl Treffer in den Filtern */
+.filter-anzahl { color: #777; font-size: 0.9em; }
+label.ist-leer { opacity: 0.5; }
