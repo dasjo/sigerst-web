@@ -138,8 +138,14 @@
     var themen = opts.themen || [];
     themen.forEach(function (t) { o.zeige(t, true); });
     var b = o.grenzen(themen);
-    if (b.isValid()) map.fitBounds(b, { padding: [30, 30], maxZoom: 17 });
-    else map.setView([47.201, 9.3709], 16);
+    function einpassen() {
+      map.invalidateSize();
+      if (b.isValid()) map.fitBounds(b, { padding: [30, 30], maxZoom: 17 });
+      else map.setView([47.201, 9.3709], 16);
+    }
+    einpassen();
+    // Nochmals, sobald das Seitenlayout steht (Inhaltsverzeichnis, Schriften).
+    window.addEventListener("load", einpassen);
     return map;
   }
 
