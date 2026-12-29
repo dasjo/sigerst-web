@@ -1,6 +1,6 @@
 ---
 title: Wildhuser Schafberg (2'373 m)
-kategorie: wandern
+kategorie: bergtour
 dauer:
   von: 5
   bis: 7

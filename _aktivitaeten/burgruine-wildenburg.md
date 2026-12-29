@@ -1,6 +1,6 @@
 ---
 title: Wanderung zur Burgruine Wildenburg
-kategorie: wandern
+kategorie: spazieren
 dauer:
   von: 0.75
   bis: 1

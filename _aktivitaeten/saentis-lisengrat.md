@@ -1,6 +1,6 @@
 ---
 title: Säntis von Wildhaus über den Lisengrat
-kategorie: wandern
+kategorie: bergtour
 dauer:
   von: 4.5
   bis: 5.5

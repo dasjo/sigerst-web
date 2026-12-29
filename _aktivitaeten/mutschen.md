@@ -1,6 +1,6 @@
 ---
 title: Mutschen
-kategorie: wandern
+kategorie: bergtour
 dauer:
   von: 7
   bis: 8

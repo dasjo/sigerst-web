@@ -1,6 +1,6 @@
 ---
 title: Alpstein-Rundtour zum Chreialpfirst
-kategorie: wandern
+kategorie: bergtour
 dauer:
   von: 6
   bis: 7

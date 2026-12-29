@@ -1,6 +1,6 @@
 ---
 title: Gamsalp – Chäserrugg
-kategorie: wandern
+kategorie: bergtour
 dauer:
   von: 2
   bis: 3

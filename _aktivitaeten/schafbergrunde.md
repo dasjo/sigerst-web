@@ -1,6 +1,6 @@
 ---
 title: SchafbergRunde (Wildhuser Schafberg & Altmann)
-kategorie: wandern
+kategorie: bergtour
 dauer:
   von: 5
   bis: 6

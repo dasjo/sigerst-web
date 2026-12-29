@@ -1,6 +1,6 @@
 ---
 title: Altmann (2'435 m)
-kategorie: wandern
+kategorie: bergtour
 dauer:
   von: 7
   bis: 8

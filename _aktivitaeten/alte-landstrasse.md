@@ -1,6 +1,6 @@
 ---
 title: Alte Landstrasse
-kategorie: wandern
+kategorie: spazieren
 dauer:
   von: 0.25
   bis: 0.5
