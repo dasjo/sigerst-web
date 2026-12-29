@@ -17,7 +17,7 @@ Essen, trinken und einkaufen in Wildhaus, Unterwasser und Alt St. Johann. Die Li
 - [Restaurant Frieda Wildhaus]({{ site.baseurl }}/karte/?ort=frieda)
 - [Restaurant Eisbärstübli]({{ site.baseurl }}/karte/?ort=eisbaerstuebli)
 - [Hagbeizli Familie Frei]({{ site.baseurl }}/karte/?ort=hagbeizli)
-- [Besenbeiz Brüggli]({{ site.baseurl }}/karte/?ort=brueggli), Brüggli 372 – geführt von Lisa und Köbi Hofstetter, Öffnungszeiten: im Sommer zumeist am Wochenende ([Bericht im W&O](https://www.wundo.ch/artikel/eine-besondere-freude-ehepaar-hofstetter-fuehrt-eine-besenbeiz/))
+- [Besenbeiz Brüggli]({{ site.baseurl }}/karte/?ort=brueggli), Brüggli 372 – **unser Geheimtipp**, geführt von Lisa und Köbi Hofstetter, Öffnungszeiten: im Sommer zumeist am Wochenende ([Bericht im W&O](https://www.wundo.ch/artikel/eine-besondere-freude-ehepaar-hofstetter-fuehrt-eine-besenbeiz/))
 
 ## Unterwasser
 
@@ -30,6 +30,16 @@ Essen, trinken und einkaufen in Wildhaus, Unterwasser und Alt St. Johann. Die Li
 ## Alt St. Johann
 
 - [Restaurant Rössli Alt St. Johann]({{ site.baseurl }}/karte/?ort=roessli)
+
+## Berggasthäuser
+
+- [Berggasthaus Oberdorf]({{ site.baseurl }}/karte/?ort=oberdorf) · [Website](https://www.wildhaus.ch/sommer/essen-trinken/berggasthaus-oberdorf.html) – Bei der Bergstation der Sesselbahn Wildhaus–Oberdorf, auch zu Fuss erreichbar. Mit Sonnenterrasse und Kinderspielplatz.
+- [Bergrestaurant Gamplüt]({{ site.baseurl }}/karte/?ort=gampluet) · [Website](https://www.xn--gamplt-7ya.ch/bergrestaurant-gampluet/) – Auf 1357 m oberhalb von Wildhaus, mit der Gondelbahn Gamplüt oder zu Fuss erreichbar.
+- [Berggasthaus Gamsalp]({{ site.baseurl }}/karte/?ort=gamsalp) · [Website](https://www.wildhaus.ch/winter/schlafen-am-berg/berggasthaus-gamsalp.html) – Im Skigebiet Wildhaus, oberhalb von Oberdorf.
+- [Bergrestaurant Iltios]({{ site.baseurl }}/karte/?ort=iltios) – Bei der Bergstation der Standseilbahn Unterwasser–Iltios.
+- [Berggasthaus Stöfeli]({{ site.baseurl }}/karte/?ort=stoefeli) – Im Skigebiet Chäserrugg, oberhalb von Iltios.
+- [Gipfelrestaurant Chäserrugg]({{ site.baseurl }}/karte/?ort=chaeserrugg) · [Website](https://www.chaeserrugg.ch) – Auf dem Gipfel des Chäserrugg, mit der Luftseilbahn ab Iltios erreichbar.
+- [Berggasthaus Sellamatt]({{ site.baseurl }}/karte/?ort=sellamatt) · [Website](https://www.sellamatt.ch) – Auf der Alp Sellamatt oberhalb von Alt St. Johann, mit der Bergbahn erreichbar.
 
 ## Bar
 

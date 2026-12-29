@@ -176,7 +176,7 @@ orte:
     thema: essen
     typ: essen
     koordinaten: [47.20536, 9.37941]
-    text: "Besenbeiz, geführt von Lisa und Köbi Hofstetter. Öffnungszeiten: im Sommer zumeist am Wochenende."
+    text: "Unser Geheimtipp: Besenbeiz, geführt von Lisa und Köbi Hofstetter. Öffnungszeiten: im Sommer zumeist am Wochenende."
   - id: saentis-lodge
     website: "https://www.bergundbett.ch"  # aus OpenStreetMap
     name: "Restaurant Säntis Lodge Unterwasser"
@@ -254,6 +254,62 @@ orte:
     typ: laden
     koordinaten: [47.18964, 9.32998]
     web: "https://www.google.com/maps/search/?api=1&query=Schenks+Manufaktur+GmbH"
+
+  # Berggasthäuser: Koordinaten und Websites aus OpenStreetMap (29.12.2026), Websites nicht einzeln geprüft
+  - id: oberdorf
+    name: "Berggasthaus Oberdorf"
+    thema: essen
+    typ: essen
+    koordinaten: [47.1922, 9.34497]
+    text: "Bei der Bergstation der Sesselbahn Wildhaus–Oberdorf, auch zu Fuss erreichbar. Mit Sonnenterrasse und Kinderspielplatz."
+    website: "https://www.wildhaus.ch/sommer/essen-trinken/berggasthaus-oberdorf.html"
+    web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Oberdorf+Wildhaus"
+  - id: gampluet
+    name: "Bergrestaurant Gamplüt"
+    thema: essen
+    typ: essen
+    koordinaten: [47.2131, 9.34351]
+    text: "Auf 1357 m oberhalb von Wildhaus, mit der Gondelbahn Gamplüt oder zu Fuss erreichbar."
+    website: "https://www.xn--gamplt-7ya.ch/bergrestaurant-gampluet/"
+    web: "https://www.google.com/maps/search/?api=1&query=Bergrestaurant+Gampl%C3%BCt+Wildhaus"
+  - id: gamsalp
+    name: "Berggasthaus Gamsalp"
+    thema: essen
+    typ: essen
+    koordinaten: [47.1727, 9.33957]
+    text: "Im Skigebiet Wildhaus, oberhalb von Oberdorf."
+    website: "https://www.wildhaus.ch/winter/schlafen-am-berg/berggasthaus-gamsalp.html"
+    web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Gamsalp+Wildhaus"
+  - id: iltios
+    name: "Bergrestaurant Iltios"
+    thema: essen
+    typ: essen
+    koordinaten: [47.18521, 9.31239]
+    text: "Bei der Bergstation der Standseilbahn Unterwasser–Iltios."
+    web: "https://www.google.com/maps/search/?api=1&query=Bergrestaurant+Iltios+Unterwasser"
+  - id: stoefeli
+    name: "Berggasthaus Stöfeli"
+    thema: essen
+    typ: essen
+    koordinaten: [47.17165, 9.31237]
+    text: "Im Skigebiet Chäserrugg, oberhalb von Iltios."
+    web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+St%C3%B6feli+Unterwasser"
+  - id: chaeserrugg
+    name: "Gipfelrestaurant Chäserrugg"
+    thema: essen
+    typ: essen
+    koordinaten: [47.15505, 9.31238]
+    text: "Auf dem Gipfel des Chäserrugg, mit der Luftseilbahn ab Iltios erreichbar."
+    website: "https://www.chaeserrugg.ch"
+    web: "https://www.google.com/maps/search/?api=1&query=Gipfelrestaurant+Ch%C3%A4serrugg+Unterwasser"
+  - id: sellamatt
+    name: "Berggasthaus Sellamatt"
+    thema: essen
+    typ: essen
+    koordinaten: [47.18248, 9.29696]
+    text: "Auf der Alp Sellamatt oberhalb von Alt St. Johann, mit der Bergbahn erreichbar."
+    website: "https://www.sellamatt.ch"
+    web: "https://www.google.com/maps/search/?api=1&query=Berggasthaus+Sellamatt+Alt+St.+Johann"
 
 wege:
   - id: fussweg-baeren
