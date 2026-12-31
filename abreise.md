@@ -20,7 +20,7 @@ Wir hoffen, ihr hattet eine schöne Zeit im Sigerst! Damit die Abreise reibungsl
 - Kühlschrank und Gefrierfach vollständig leeren – der Kühlschrank bleibt eingeschaltet
 - Wassertank und Kaffeekapselbehälter der Kaffeemaschine leeren
 - Offene Lebensmittel, die bleiben dürfen, in Kisten oder im Backofen verstauen, andere in den Schubladen
-- Abfall entsorgen (siehe [Abfall & Recycling]({{ site.baseurl }}/abfall/)), auch die Mülleimer in den Bädern leeren
+- Abfall einsammeln, auch die Mülleimer in den Bädern leeren (siehe [Entsorgung](#entsorgung))
 
 ### 2. Stock
 
@@ -45,6 +45,18 @@ Wir hoffen, ihr hattet eine schöne Zeit im Sigerst! Damit die Abreise reibungsl
 - **Aussenlampe** ausschalten (Schalter im Eingangsbereich)
 - Schlitten, Liegestühle usw. wieder versorgen
 - **Holzkorb** füllen und kleines Holz zum Anfeuern bereitlegen
+
+### Entsorgung
+
+Bitte nehmt euren Abfall beim Gehen mit, im Haus bleibt nichts zurück.
+
+- **Hauskehricht:** im Abfallsack in den **Molok** werfen. Der [nächste Molok]({{ site.baseurl }}/karte/?ort=molok) steht bei der Busstation, gegenüber vom Campingplatz Schafbergblick. Ihr braucht dafür die **weisse Abfall-Karte**, die ihr von uns erhalten habt.
+- **Asche** aus Schwedenofen, Hotpot und Feuerstelle nur **erkaltet** in den Abfallsack geben.
+- **Glas, Papier, Karton und Alu:** zur [Sammelstelle MZG Chuchitobel]({{ site.baseurl }}/karte/?ort=sammelstelle). Sie ist von **Samstag 16 Uhr bis Montag 7 Uhr** sowie an Sonn- und Feiertagen geschlossen. Wer am Wochenende abreist, bringt das Recycling also vorher hin.
+- **PET-Flaschen:** im Laden zurückgeben, zum Beispiel im Spar.
+- **Kunststoffe:** im Supersack sammeln.
+
+Wie der Molok funktioniert und alle Details stehen unter [Abfall & Recycling]({{ site.baseurl }}/abfall/).
 
 ---
 
