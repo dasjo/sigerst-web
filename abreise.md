@@ -52,11 +52,11 @@ Bitte nehmt euren Abfall beim Gehen mit, im Haus bleibt nichts zurück.
 
 - **Hauskehricht:** im Abfallsack in den **Molok** werfen. Der [nächste Molok]({{ site.baseurl }}/karte/?ort=molok) steht bei der Busstation, gegenüber vom Campingplatz Schafbergblick. Ihr braucht dafür die **weisse Abfall-Karte**, die ihr von uns erhalten habt.
 - **Asche** aus Schwedenofen, Hotpot und Feuerstelle nur **erkaltet** in den Abfallsack geben.
-- **Glas, Papier, Karton und Alu:** zur [Sammelstelle MZG Chuchitobel]({{ site.baseurl }}/karte/?ort=sammelstelle). Sie ist von **Samstag 16 Uhr bis Montag 7 Uhr** sowie an Sonn- und Feiertagen geschlossen. Wer am Wochenende abreist, bringt das Recycling also vorher hin.
+- **Glas, Papier, Karton, Alu und Kaffeekapseln:** zur [Sammelstelle MZG Chuchitobel]({{ site.baseurl }}/karte/?ort=sammelstelle). Sie ist von **Samstag 16 Uhr bis Montag 7 Uhr** sowie an Sonn- und Feiertagen geschlossen. Wer am Wochenende abreist, bringt das Recycling also vorher hin. Bei Schneefall ist sie zudem von 17 bis 7 Uhr zu.
 - **PET-Flaschen:** im Laden zurückgeben, zum Beispiel im Spar.
-- **Kunststoffe:** im Supersack sammeln.
+- **Kunststoffe:** im Supersack sammeln und bei der Sammelstelle abgeben.
 
-Wie der Molok funktioniert und alle Details stehen unter [Abfall & Recycling]({{ site.baseurl }}/abfall/).
+Was wohin kommt und wie der Molok funktioniert, steht unter [Abfall & Recycling]({{ site.baseurl }}/abfall/).
 
 ---
 
