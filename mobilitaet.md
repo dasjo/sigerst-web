@@ -52,7 +52,8 @@ Betriebszeiten und Preise der Bahnen ändern sich mit der Saison:
 
 myBuxi ist ein Bus auf Bestellung in den Gemeinden Wildhaus und Nesslau. Er fährt ohne festen Fahrplan dorthin, wo keine Linie hinkommt, zum Beispiel zum Klanghaus am Schwendisee.
 
-- **Betriebszeiten:** laut myBuxi von 6.30 bis 0.30 Uhr.
+- **Betriebszeiten:** täglich von 6.30 bis 0.30 Uhr.
+- **Buchung:** über die App von myBuxi.
 - **Preise:** Einzelfahrt in einer Zone 10 Franken, ermässigt 5 Franken; Kinder bis 16 Jahre fahren in Begleitung Erwachsener gratis.
 - **Billette:** im Fahrzeug oder im Webshop von myBuxi. Billette des öffentlichen Verkehrs gelten laut myBuxi noch nicht.
 
@@ -71,7 +72,7 @@ In der Region gibt es zwei Carsharing-Angebote. Beide setzen eine Anmeldung vora
 
 Der Bus 412 fährt von **Grabs, Post** über den Grabserberg zum **Kurhaus Voralp** beim Voralpsee.
 
-- **Nur im Sommerhalbjahr:** 2025 fuhr er von Mitte Mai bis Mitte Oktober bis Voralp, in der übrigen Zeit nur bis zum Grabserberg.
+- **Nur im Sommerhalbjahr:** 2026 fuhr er vom 10. Mai bis 19. Oktober bis Voralp, in der übrigen Zeit nur bis Grabserberg, Lehn.
 - **Nur wenige Kurse pro Tag:** Plant die Rückfahrt, bevor ihr losgeht.
 - **Ab dem Haus:** mit dem Postauto 797 bis **Grabs, Post**, dort umsteigen.
 

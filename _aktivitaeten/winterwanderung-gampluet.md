@@ -28,4 +28,6 @@ bild: /assets/images/aktivitaeten/commons-schafberg.jpg
 bild_quelle: "Umgebungsbild Wildhaus – Paebi, CC BY-SA 4.0, Wikimedia Commons: WildhuserSchafberg01.JPG"
 ---
 
-In rund einer Stunde über die Lisigweid zum Hochplateau Gamplüt mit Bergrestaurant, weiter zur Alp Fros. Alternativ hoch mit der Gondelbahn.
+Bis zum Hochplateau Gamplüt mit Bergrestaurant sind es rund 1¼ Stunden. Die ganze Runde über die Alp Fros und zurück nach Wildhaus dauert 2¾ Stunden (7 km, 360 Höhenmeter).
+
+Mit Kindern reicht der Aufstieg bis Gamplüt: hinunter geht es mit der Gondelbahn oder mit dem Schlitten. Die Gondelbahn bringt euch auch hinauf.
