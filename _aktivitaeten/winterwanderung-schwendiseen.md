@@ -1,6 +1,9 @@
 ---
 title: Winterrunde Schwendiseen
 kategorie: winterwanderung
+dauer:
+  von: 1.5
+  bis: 1.5  # bergwelten.com, ungeprüft
 schwierigkeit:
   skala: keine
   einfach: leicht
@@ -12,6 +15,7 @@ start:
   name: "Oberdorf"
   koordinaten: [47.1918, 9.3455]
 distanz_km: 4.3
+hoehenmeter: 70  # bergwelten.com «Rund um die Schwendiseen» (4,3 km); ungeprüft
 familienfreundlich: true
 anreise: "Ab Ferienhaus zu Fuss oder mit Postauto bzw. Skibus"
 seite: /winteraktivitaeten/#winterwandern--schneeschuhlaufen

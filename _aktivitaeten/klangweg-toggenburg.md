@@ -17,7 +17,7 @@ start:
   name: Alp Sellamatt (Bergbahn ab Alt St. Johann) oder Iltios (ab Unterwasser)
   koordinaten: [47.1824, 9.297]  # swisstopo, verifiziert
 distanz_km: 6
-hoehenmeter: null
+hoehenmeter: 120  # Aufstieg Sellamatt–Iltios–Oberdorf (bergwelten.com: 31 + 86 Hm), Abstieg ca. 280 Hm; reine Gehzeit ca. 2.5 Std.
 familienfreundlich: true
 anreise: "Ab Ferienhaus: ca. 5–10 Min Fussweg zum Parkplatz, dann 9 Min Auto zur Sellamattbahn-Talstation in Alt St. Johann (oder Iltiosbahn Unterwasser)"
 seite: /wandern-ausflugsziele/#klangweg-toggenburg

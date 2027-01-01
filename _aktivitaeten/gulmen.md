@@ -16,7 +16,7 @@ gpx_quelle: "Echter GPX-Export von Komoot-Tour 3049213133 (96 Punkte, downgesamp
 start:
   name: Ferienhaus Sigerst
   koordinaten: [47.201, 9.37096]  # Gebäude Nr. 469 (GWR)
-distanz_km: null
+distanz_km: 6.8  # ein Weg ab Haus bis Gipfel, aus der GPX-Linie gemessen (vereinfacht, eher etwas mehr)
 hoehenmeter: 900
 familienfreundlich: false
 anreise: "Ab Ferienhaus: zu Fuß durchs Flüretobel, oder mit dem Auto zur Gamplüt-Talstation (5 Min) und von dort weiter aufsteigen"

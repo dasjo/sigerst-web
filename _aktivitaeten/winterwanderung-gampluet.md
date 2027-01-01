@@ -1,6 +1,9 @@
 ---
 title: Winterwanderung Wildhaus – Gamplüt
 kategorie: winterwanderung
+dauer:
+  von: 2.75
+  bis: 2.75  # 2 h 45 min laut SchweizMobil Nr. 153
 schwierigkeit:
   skala: keine
   einfach: leicht
@@ -12,6 +15,7 @@ start:
   name: "Wildhaus"
   koordinaten: [47.2133, 9.3435]
 distanz_km: 7.7
+hoehenmeter: 360  # Wildhaus-Gamplüt-Weg Nr. 153 (SchweizMobil / MySwitzerland)
 familienfreundlich: true
 anreise: "Ab Ferienhaus zu Fuss oder mit Postauto bzw. Skibus"
 seite: /winteraktivitaeten/#winterwandern--schneeschuhlaufen
